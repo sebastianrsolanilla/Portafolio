@@ -1270,7 +1270,7 @@
 
       track.innerHTML = items.map((project, index) => `
         <article class="orbit-card orbit-card-${project.tone}" data-project-index="${index}" aria-label="${project.title}" tabindex="0">
-          ${project.title === "Be Your Packer" ? `<a class="orbit-card-link" href="/work/be-your-packer/">` : project.title === "Donuts" ? `<a class="orbit-card-link" href="/work/donuts/">` : project.title === "Luxenter" ? `<a class="orbit-card-link" href="/work/luxenter/">` : ""}
+          ${project.title === "Be Your Packer" ? `<a class="orbit-card-link" href="/work/be-your-packer/">` : project.title === "Donuts" ? `<a class="orbit-card-link" href="/work/donuts/">` : project.title === "Luxenter" ? `<a class="orbit-card-link" href="/work/luxenter/">` : project.title === "SÜSS" ? `<a class="orbit-card-link" href="/work/suss/">` : ""}
             <div class="orbit-card-media">
               ${project.cover ? `<picture>${project.mobileCover ? `<source media="(max-width: 700px)" srcset="${project.mobileCover}" />` : ""}<img src="${project.cover}" alt="${project.title}" loading="lazy" decoding="async" /></picture>` : ""}
             </div>
@@ -1279,7 +1279,7 @@
               <span class="orbit-card-name">${project.title}</span>
               <span class="orbit-card-bracket">]</span>
             </strong>
-          ${project.title === "Be Your Packer" || project.title === "Donuts" || project.title === "Luxenter" ? `</a>` : ""}
+          ${project.title === "Be Your Packer" || project.title === "Donuts" || project.title === "Luxenter" || project.title === "SÜSS" ? `</a>` : ""}
         </article>
       `).join("");
 
@@ -1304,7 +1304,8 @@
       const projectRoutes = {
         "Be Your Packer": { slug: "be-your-packer", path: "/work/be-your-packer/" },
         "Donuts": { slug: "donuts", path: "/work/donuts/" },
-        "Luxenter": { slug: "luxenter", path: "/work/luxenter/" }
+        "Luxenter": { slug: "luxenter", path: "/work/luxenter/" },
+        "SÜSS": { slug: "suss", path: "/work/suss/" }
       };
       const pushProjectHistory = (project, returnUrl) => {
         const route = projectRoutes[project?.title];

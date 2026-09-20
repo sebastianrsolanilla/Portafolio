@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SÜSS — Sebastian Solanilla</title>
+    <link rel="canonical" href="https://sebastiansolanilla.com/work/suss/" />
+    <meta name="description" content="SÜSS — building a bold visual identity through typography, colour and graphic elements designed to give the brand a distinctive personality." />
+    <meta property="og:title" content="SÜSS — Sebastian Solanilla" />
+    <meta property="og:description" content="Building a bold visual identity through typography, colour and graphic elements designed to give the brand a distinctive personality." />
+    <meta property="og:image" content="https://sebastiansolanilla.com/images/suss/20_suss_product_design_portada.png" />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://sebastiansolanilla.com/work/suss/" />
+    <link rel="icon" href="/images/ss-logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/css/style.css" />
+    <style>
+      .project-page { min-height: 100vh; background: #0d2f2a; color: #f6d087; }
+      .project-page .site-header { position: relative; color: #f6d087; }
+      .project-page .site-header a { color: inherit; }
+      .project-page-main { padding: clamp(110px, 15vh, 180px) clamp(24px, 7vw, 112px) 80px; }
+      .project-page-intro { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(260px, .8fr); gap: clamp(32px, 8vw, 140px); align-items: end; margin-bottom: clamp(56px, 10vw, 140px); }
+      .project-page-kicker { margin: 0 0 14px; font: 600 12px/1 var(--font-ui); letter-spacing: .12em; text-transform: uppercase; }
+      .project-page h1 { max-width: 9ch; margin: 0; font: 800 clamp(72px, 14vw, 220px)/.78 var(--font-display); letter-spacing: -.04em; text-transform: uppercase; }
+      .project-page-meta { margin: 0; font: 600 clamp(14px, 1.4vw, 20px)/1.25 var(--font-ui); }
+      .project-page-description { max-width: 440px; margin: 18px 0 0; color: #f4e8d0; font: 400 clamp(15px, 1.4vw, 20px)/1.35 var(--font-ui); }
+      .project-page-cover { width: 100%; height: auto; display: block; margin-bottom: clamp(36px, 7vw, 100px); }
+      .project-page-cover img { width: 100%; height: auto; display: block; }
+      .project-page-gallery { display: block; overflow: visible; }
+      .project-page-gallery img, .project-page-gallery iframe, .project-page-gallery .project-gallery-video-placeholder { display: block; width: 100%; height: auto; margin: 0; border: 0; background: #000; }
+      .project-page-gallery .project-gallery-video-placeholder { min-height: 220px; }
+      .project-page-gallery.project-view-visual { position: static; inset: auto; z-index: auto; min-height: 0; overflow: visible; font-size: 0; }
+      .project-page-gallery.project-view-visual::after { display: none; }
+      .project-page-gallery.project-view-visual.is-gallery { overflow: visible; }
+      .project-page-gallery.project-view-visual.is-gallery img:first-child { opacity: 1; }
+      .project-page-footer { display: flex; justify-content: space-between; gap: 24px; margin-top: clamp(48px, 9vw, 120px); font: 600 12px/1 var(--font-ui); letter-spacing: .12em; text-transform: uppercase; }
+      .project-page-footer a { color: inherit; text-decoration: none; }
+      .project-page-footer a:hover, .project-page-footer a:focus-visible { text-decoration: underline; }
+      @media (max-width: 700px) {
+        .project-page-main { padding: 96px 20px 48px; }
+        .project-page-intro { display: block; margin-bottom: 52px; }
+        .project-page h1 { font-size: clamp(72px, 25vw, 130px); }
+        .project-page-meta { margin-top: 28px; }
+        .project-page-cover { margin-bottom: 36px; }
+        .project-page-footer { font-size: 10px; }
+      }
+    </style>
+  </head>
+  <body class="project-page">
+    <header class="site-header">
+      <a class="brand brand-mark" href="/" aria-label="Sebastian Solanilla"><span class="brand-logo-bracket" aria-hidden="true">[</span><span class="brand-logo-s" aria-hidden="true">S</span><span class="brand-logo-bracket" aria-hidden="true">]</span></a>
+      <nav id="main-navigation" aria-label="Main navigation">
+        <a href="/#work">PROJECTS</a>
+        <a href="/#about">ABOUT ME</a>
+        <a href="/#experience">EXP.</a>
+        <a href="/#contact">GET IN TOUCH</a>
+      </nav>
+    </header>
+    <main class="project-page-main">
+      <section class="project-page-intro" aria-labelledby="project-title">
+        <div>
+          <p class="project-page-kicker">Product Design</p>
+          <h1 id="project-title">SÜSS</h1>
+        </div>
+        <div>
+          <p class="project-page-meta">Product Design</p>
+          <p class="project-page-description">Building a bold visual identity through typography, colour and graphic elements designed to give the brand a distinctive personality.</p>
+        </div>
+      </section>
+      <picture class="project-page-cover">
+        <source media="(max-width: 700px)" srcset="/images/mobile-covers/suss.jpg" />
+        <img src="/images/suss/20_suss_product_design_portada.png" alt="SÜSS product design" />
+      </picture>
+      <section class="project-page-gallery project-view-visual is-gallery is-suss-gallery" aria-label="SÜSS project gallery">
+        <img src="/images/suss/1_suss_product_design.png" alt="SÜSS — imagen 1" loading="eager" decoding="async" />
+        <img src="/images/suss/2_suss_product_design.png" alt="SÜSS — imagen 2" loading="lazy" decoding="async" />
+        <img class="gallery-pair-image" src="/images/suss/3_suss_product_design.png" alt="SÜSS — imagen 3" loading="lazy" decoding="async" />
+        <img class="gallery-pair-image" src="/images/suss/4_suss_product_design.png" alt="SÜSS — imagen 4" loading="lazy" decoding="async" />
+        <img src="/images/suss/5_suss_product_design.png" alt="SÜSS — imagen 5" loading="lazy" decoding="async" />
+        <img src="/images/suss/6_suss_product_design.png" alt="SÜSS — imagen 6" loading="lazy" decoding="async" />
+        <img src="/images/suss/7_suss_product_design.png" alt="SÜSS — imagen 7" loading="lazy" decoding="async" />
+        <img src="/images/suss/8_suss_product_design.png" alt="SÜSS — imagen 8" loading="lazy" decoding="async" />
+        <img class="gallery-pair-image" src="/images/suss/9_suss_product_design.png" alt="SÜSS — imagen 9" loading="lazy" decoding="async" />
+        <img class="gallery-pair-image" src="/images/suss/10_suss_product_design.png" alt="SÜSS — imagen 10" loading="lazy" decoding="async" />
+        <img src="/images/suss/11_suss_product_design.png" alt="SÜSS — imagen 11" loading="lazy" decoding="async" />
+        <img class="gallery-pair-image" src="/images/suss/12_suss_product_design.png" alt="SÜSS — imagen 12" loading="lazy" decoding="async" />
+        <img class="gallery-pair-image" src="/images/suss/13_suss_product_design.png" alt="SÜSS — imagen 13" loading="lazy" decoding="async" />
+        <img src="/images/suss/14_suss_product_design.png" alt="SÜSS — imagen 14" loading="lazy" decoding="async" />
+        <img src="/images/suss/15_suss_product_design.png" alt="SÜSS — imagen 15" loading="lazy" decoding="async" />
+        <img src="/images/suss/16_suss_product_design.png" alt="SÜSS — imagen 16" loading="lazy" decoding="async" />
+        <img src="/images/suss/17_suss_product_design.png" alt="SÜSS — imagen 17" loading="lazy" decoding="async" />
+        <img src="/images/suss/18_suss_product_design.png" alt="SÜSS — imagen 18" loading="lazy" decoding="async" />
+      </section>
+      <nav class="project-page-footer" aria-label="Project navigation">
+        <a href="/work/luxenter/">PREVIOUS</a>
+        <a href="/work/ciento-dieciocho/">NEXT</a>
+        <a href="/">BACK TO HOME</a>
+      </nav>
+    </main>
+    <script type="module" src="/js/project-page.js"></script>
+  </body>
+</html>
