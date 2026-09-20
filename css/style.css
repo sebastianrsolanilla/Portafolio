@@ -1294,6 +1294,13 @@ body.is-loaded .intro-panel:not(.intro-panel-ink) {
     padding: 12px 0;
     touch-action: manipulation;
   }
+
+  .project-view-close {
+    min-height: 44px;
+    margin: -14px 0 -14px -14px;
+    padding: 14px 0 14px 14px;
+    justify-content: flex-end;
+  }
 }
 
 .project-view-visual.is-suss-gallery { font-size: 0; }
@@ -1384,6 +1391,37 @@ body.is-loaded .intro-panel:not(.intro-panel-ink) {
 
 .gallery-collage img:nth-child(-n + 4) { grid-column: span 3; }
 .gallery-collage img:nth-child(n + 5) { grid-column: span 4; }
+
+@media (max-width: 800px) {
+  .project-view-visual.is-gallery img.gallery-pair-image,
+  .project-view-visual.is-gallery img.gallery-trio-image {
+    display: block;
+    width: 100%;
+  }
+
+  .project-view-visual.is-suss-gallery img[src*="3_suss_product_design"],
+  .project-view-visual.is-suss-gallery img[src*="4_suss_product_design"],
+  .project-view-visual.is-suss-gallery img[src*="12_suss_product_design"],
+  .project-view-visual.is-suss-gallery img[src*="13_suss_product_design"] {
+    width: 100%;
+    height: auto;
+    object-fit: initial;
+  }
+
+  .gallery-collage {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-rows: none;
+    min-height: 0;
+  }
+
+  .gallery-collage img,
+  .gallery-collage img:nth-child(-n + 4),
+  .gallery-collage img:nth-child(n + 5) {
+    grid-column: span 1;
+    height: auto;
+    aspect-ratio: 4 / 3;
+  }
+}
 
 body.is-project-open { overflow: hidden; }
 
