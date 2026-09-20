@@ -3552,6 +3552,12 @@ main,
     aspect-ratio:4 / 5;
   }
 
+  .orbit-card-packer .orbit-card-media img {
+    inset:0;
+    width:100%;
+    transform:translate3d(calc(var(--image-shift-x, 0px) + var(--cover-parallax-x, 0%)), var(--image-shift-y, 0px), 0) scale(1);
+  }
+
   .projects-active-description {
     top:60px;
     right:24px;
