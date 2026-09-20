@@ -1362,6 +1362,23 @@
         content?.style.setProperty("--gallery-title-progress", "0");
       };
 
+      const destroyProjectGallery = (overlay) => {
+        const visual = overlay?.querySelector(".project-view-visual");
+        if (!visual) return;
+
+        if (visual._overlayChromeFrame) {
+          cancelAnimationFrame(visual._overlayChromeFrame);
+          visual._overlayChromeFrame = 0;
+        }
+        if (visual._overlayChromeHandler) {
+          visual.removeEventListener("scroll", visual._overlayChromeHandler);
+          visual._overlayChromeHandler = null;
+        }
+        visual.replaceChildren();
+        visual.scrollTop = 0;
+        overlay?.querySelector(".project-view-content")?.style.setProperty("--gallery-title-progress", "0");
+      };
+
       const populateProjectOverlay = (overlay, index) => {
         const project = items[index];
         const card = cards[index];
@@ -1369,6 +1386,7 @@
         if (!project || !media) return false;
 
         const visual = overlay.querySelector(".project-view-visual");
+        destroyProjectGallery(overlay);
         overlay.querySelector(".project-view-close").classList.remove("is-closing");
         overlay.querySelector(".project-view-prev").disabled = index <= 0;
         overlay.querySelector(".project-view-next").disabled = index >= cards.length - 1;
@@ -1425,17 +1443,15 @@
             button.dataset.contrast = luminance === null || luminance < .54 ? "light" : "dark";
           });
         };
-        let overlayScrollFrame = 0;
         const updateOverlayChrome = () => {
-          overlayScrollFrame = 0;
+          visual._overlayChromeFrame = 0;
           updateGalleryTitle();
           updateNavigationContrast();
         };
         const requestOverlayChrome = () => {
-          if (overlayScrollFrame) return;
-          overlayScrollFrame = requestAnimationFrame(updateOverlayChrome);
+          if (visual._overlayChromeFrame) return;
+          visual._overlayChromeFrame = requestAnimationFrame(updateOverlayChrome);
         };
-        visual.removeEventListener("scroll", visual._overlayChromeHandler);
         visual._overlayChromeHandler = requestOverlayChrome;
         visual.addEventListener("scroll", requestOverlayChrome, { passive: true });
         galleryImages.forEach((image) => {
@@ -1593,6 +1609,7 @@
           projectOriginCard = null;
           projectOriginIndex = null;
           isProjectTransitioning = false;
+          destroyProjectGallery(projectOverlay);
           projectOverlay.querySelector(".project-view-visual")?.classList.remove("is-ready");
         };
 
