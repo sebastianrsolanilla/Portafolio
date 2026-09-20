@@ -179,10 +179,10 @@
           </div>
           <div class="sago-experience-test__summary">
             <p class="sago-experience-test__intro">Led the end-to-end redesign of the company's B2B digital platform, transforming information architecture, user experience, branding, and content structure to create a scalable and intuitive customer experience.</p>
-            <a class="sago-experience-test__company" href="#work" data-project-title="Sago Packaging Solutions">
+            <span class="sago-experience-test__company">
               <span class="sago-experience-test__company-preview" aria-hidden="true"><img src="images/beyourpacker/portada%20beyourpacke.jpg" alt="" /></span>
               <span class="sago-experience-test__company-label">Sago Packaging Solutions</span>
-            </a>
+            </span>
           </div>
         </header>
         <div class="sago-experience-test__keywords" aria-label="Sago Packaging Solutions responsibilities"></div>
@@ -562,9 +562,7 @@
             location: "Madrid",
             country: "Spain.",
             tag: "Digital product",
-            projectTitle: "Sago Packaging Solutions",
             cover: "images/beyourpacker/portada beyourpacke.jpg",
-            linkLabel: "[View project]",
             lead: "Led the end-to-end redesign of the company's B2B digital platform, transforming information architecture, user experience, branding, and content structure to create a scalable and intuitive customer experience.",
             details: [
               "Modernized the company's visual identity and digital presence to strengthen its positioning in the premium B2B packaging market.",
@@ -654,7 +652,9 @@
                 </div>
               </div>
               <div class="xp-slide__media" aria-hidden="true"><img src="${item.cover}" alt="" loading="lazy" decoding="async" /></div>
-              <a class="xp-slide__link" href="#work" data-project-title="${item.projectTitle}">${item.linkLabel}</a>
+              ${item.projectTitle && item.linkLabel
+                ? `<a class="xp-slide__link" href="#work" data-project-title="${item.projectTitle}">${item.linkLabel}</a>`
+                : ""}
             </article>
           `).join("");
 
@@ -719,7 +719,7 @@
 
               gsap.set(panelContent, { autoAlpha: 0, y: 36 });
               gsap.set(panelMedia, { autoAlpha: 0, x: 42 });
-              gsap.set(panelLinks, { autoAlpha: 0, y: 18 });
+              gsap.set(panelLinks.filter(Boolean), { autoAlpha: 0, y: 18 });
 
               const introHold = 0.65;
               const panelStep = 2.1;
@@ -738,7 +738,7 @@
                 // moves. This prevents the first panel from settling itself
                 // as soon as the Experience section enters the viewport.
                 const at = introHold + (index * panelStep);
-                timeline
+                const panelTimeline = timeline
                 .set(panelYears[index], { xPercent: 0, yPercent: 0, scale: 1, transformOrigin: "left bottom" }, 0)
                 .to(panelYears[index], {
                   yPercent: 47,
@@ -747,12 +747,12 @@
                   transformOrigin: "left bottom"
                 }, at)
                 .to(panelContent[index], { autoAlpha: 1, y: 0 }, at + 0.22)
-                .to(panelMedia[index], { autoAlpha: 1, x: 0 }, at + 0.32)
-                .to(panelLinks[index], { autoAlpha: 1, y: 0 }, at + 0.42);
+                .to(panelMedia[index], { autoAlpha: 1, x: 0 }, at + 0.32);
+                if (panelLinks[index]) panelTimeline.to(panelLinks[index], { autoAlpha: 1, y: 0 }, at + 0.42);
 
                 if (index < panels.length - 1) {
                   timeline
-                    .to([panelContent[index], panelMedia[index], panelLinks[index]], { autoAlpha: 0, duration: 0.18 }, at + 1.15)
+                    .to([panelContent[index], panelMedia[index], panelLinks[index]].filter(Boolean), { autoAlpha: 0, duration: 0.18 }, at + 1.15)
                     .to(panel, { xPercent: 108, duration: 0.85 }, at + 1.15);
                 }
               });
@@ -788,7 +788,7 @@
       if (sagoExperienceTest) {
         const sagoExperiences = [
           {
-            period: "24’–26’", role: "Product Designer", company: "Sago Packaging Solutions", projectTitle: "Sago Packaging Solutions", preview: "images/beyourpacker/portada%20beyourpacke.jpg", background: "#CA4C50", theme: "sago",
+            period: "24’–26’", role: "Product Designer", company: "Sago Packaging Solutions", preview: "images/beyourpacker/portada%20beyourpacke.jpg", background: "#CA4C50", theme: "sago",
             intro: "Led the end-to-end redesign of the company's B2B digital platform, transforming information architecture, user experience, branding, and content structure to create a scalable and intuitive customer experience.",
             items: [
               { keyword: "Designed", descriptor: "Responsive<br>interfaces", description: "Designed responsive interfaces, user flows and reusable UI components to streamline the quotation request experience.", row: 2 },
@@ -884,7 +884,15 @@
           periodControl.setAttribute("aria-label", `Show ${nextExperience.company} project`);
           role.textContent = experience.role;
           intro.textContent = experience.intro;
-          company.dataset.projectTitle = experience.projectTitle;
+          if (experience.projectTitle) {
+            company.dataset.projectTitle = experience.projectTitle;
+            company.setAttribute("role", "link");
+            company.tabIndex = 0;
+          } else {
+            company.removeAttribute("data-project-title");
+            company.removeAttribute("role");
+            company.removeAttribute("tabindex");
+          }
           companyLabel.textContent = experience.company;
           companyPreview.src = experience.preview;
           keywordRoot.replaceChildren();
@@ -944,9 +952,11 @@
           renderSagoExperience(sagoExperiences[activeExperienceIndex], nextExperience, previousExperience, -1);
         });
         company.addEventListener("click", event => {
+          const projectTitle = event.currentTarget.dataset.projectTitle;
+          if (!projectTitle) return;
           event.preventDefault();
           window.dispatchEvent(new CustomEvent("portfolio:open-project", {
-            detail: { title: event.currentTarget.dataset.projectTitle }
+            detail: { title: projectTitle }
           }));
         });
         renderSagoExperience(sagoExperiences[activeExperienceIndex], sagoExperiences[1]);
