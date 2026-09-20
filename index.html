@@ -1270,7 +1270,7 @@
 
       track.innerHTML = items.map((project, index) => `
         <article class="orbit-card orbit-card-${project.tone}" data-project-index="${index}" aria-label="${project.title}" tabindex="0">
-          ${project.title === "Be Your Packer" ? `<a class="orbit-card-link" href="/work/be-your-packer/">` : ""}
+          ${project.title === "Be Your Packer" ? `<a class="orbit-card-link" href="/work/be-your-packer/">` : project.title === "Donuts" ? `<a class="orbit-card-link" href="/work/donuts/">` : ""}
             <div class="orbit-card-media">
               ${project.cover ? `<picture>${project.mobileCover ? `<source media="(max-width: 700px)" srcset="${project.mobileCover}" />` : ""}<img src="${project.cover}" alt="${project.title}" loading="lazy" decoding="async" /></picture>` : ""}
             </div>
@@ -1279,7 +1279,7 @@
               <span class="orbit-card-name">${project.title}</span>
               <span class="orbit-card-bracket">]</span>
             </strong>
-          ${project.title === "Be Your Packer" ? `</a>` : ""}
+          ${project.title === "Be Your Packer" || project.title === "Donuts" ? `</a>` : ""}
         </article>
       `).join("");
 
@@ -1301,13 +1301,19 @@
       let projectHistoryState = null;
 
       const projectClip = "inset(6% 5% 6% 5% round 12px)";
-      const pushProjectHistory = (returnUrl) => {
+      const projectRoutes = {
+        "Be Your Packer": { slug: "be-your-packer", path: "/work/be-your-packer/" },
+        "Donuts": { slug: "donuts", path: "/work/donuts/" }
+      };
+      const pushProjectHistory = (project, returnUrl) => {
+        const route = projectRoutes[project?.title];
+        if (!route) return;
         const state = {
-          portfolioProject: "be-your-packer",
+          portfolioProject: route.slug,
           returnUrl,
           returnScrollY: window.scrollY
         };
-        history.pushState(state, "", "/work/be-your-packer/");
+        history.pushState(state, "", route.path);
         projectHistoryState = state;
         projectHistoryEntry = true;
       };
@@ -1563,7 +1569,7 @@
         projectOriginCard = card;
         projectOriginIndex = index;
         projectScrollPosition = window.scrollY;
-        if (project.title === "Be Your Packer") pushProjectHistory("/#work");
+        pushProjectHistory(project, "/#work");
         const neighbours = getProjectNeighbours(index);
 
         const rect = media.getBoundingClientRect();
@@ -1636,7 +1642,7 @@
         projectOriginCard = card;
         projectOriginIndex = index;
         projectScrollPosition = window.scrollY;
-        if (title === "Be Your Packer") pushProjectHistory("/#experience");
+        pushProjectHistory(items[index], "/#experience");
         const overlay = getProjectOverlay();
         if (!populateProjectOverlay(overlay, index)) return;
 
@@ -1818,11 +1824,17 @@
           hideProjectDescription();
         });
         card.addEventListener("click", (event) => {
-          const projectLink = event.target.closest(".orbit-card-link");
-          if (projectLink && (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey)) return;
-          if (projectLink) {
-            event.preventDefault();
-          }
+          const card = event.currentTarget;
+          const link = card.querySelector(".orbit-card-link");
+          const isModifiedClick =
+            event.button === 1 ||
+            event.metaKey ||
+            event.ctrlKey ||
+            event.shiftKey ||
+            event.altKey;
+
+          if (isModifiedClick) return;
+          if (link) event.preventDefault();
           openProject(index);
         });
         card.addEventListener("keydown", (event) => {
