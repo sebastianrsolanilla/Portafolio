@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Luxenter — Sebastian Solanilla</title>
+    <link rel="canonical" href="https://sebastiansolanilla.com/work/luxenter/" />
+    <meta name="description" content="Luxenter — creating digital experiences and visual content for a jewellery brand across e-commerce, campaigns and editorial touchpoints." />
+    <meta property="og:title" content="Luxenter — Sebastian Solanilla" />
+    <meta property="og:description" content="Creating digital experiences and visual content for a jewellery brand across e-commerce, campaigns and editorial touchpoints." />
+    <meta property="og:image" content="https://sebastiansolanilla.com/images/luxenter/luxenter-cover.jpg" />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content="https://sebastiansolanilla.com/work/luxenter/" />
+    <link rel="icon" href="/images/ss-logo.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="/css/style.css" />
+    <style>
+      .project-page { min-height: 100vh; background: #0d2f2a; color: #f6d087; }
+      .project-page .site-header { position: relative; color: #f6d087; }
+      .project-page .site-header a { color: inherit; }
+      .project-page-main { padding: clamp(110px, 15vh, 180px) clamp(24px, 7vw, 112px) 80px; }
+      .project-page-intro { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(260px, .8fr); gap: clamp(32px, 8vw, 140px); align-items: end; margin-bottom: clamp(56px, 10vw, 140px); }
+      .project-page-kicker { margin: 0 0 14px; font: 600 12px/1 var(--font-ui); letter-spacing: .12em; text-transform: uppercase; }
+      .project-page h1 { max-width: 9ch; margin: 0; font: 800 clamp(72px, 14vw, 220px)/.78 var(--font-display); letter-spacing: -.04em; text-transform: uppercase; }
+      .project-page-meta { margin: 0; font: 600 clamp(14px, 1.4vw, 20px)/1.25 var(--font-ui); }
+      .project-page-description { max-width: 440px; margin: 18px 0 0; color: #f4e8d0; font: 400 clamp(15px, 1.4vw, 20px)/1.35 var(--font-ui); }
+      .project-page-cover { width: 100%; height: auto; display: block; margin-bottom: clamp(36px, 7vw, 100px); }
+      .project-page-cover img { width: 100%; height: auto; display: block; }
+      .project-page-gallery { display: block; overflow: visible; }
+      .project-page-gallery img, .project-page-gallery iframe, .project-page-gallery .project-gallery-video-placeholder { display: block; width: 100%; height: auto; margin: 0; border: 0; background: #000; }
+      .project-page-gallery .project-gallery-video-placeholder { min-height: 220px; }
+      .project-page-footer { display: flex; justify-content: space-between; gap: 24px; margin-top: clamp(48px, 9vw, 120px); font: 600 12px/1 var(--font-ui); letter-spacing: .12em; text-transform: uppercase; }
+      .project-page-footer a { color: inherit; text-decoration: none; }
+      .project-page-footer a:hover, .project-page-footer a:focus-visible { text-decoration: underline; }
+      @media (max-width: 700px) {
+        .project-page-main { padding: 96px 20px 48px; }
+        .project-page-intro { display: block; margin-bottom: 52px; }
+        .project-page h1 { font-size: clamp(72px, 25vw, 130px); }
+        .project-page-meta { margin-top: 28px; }
+        .project-page-cover { margin-bottom: 36px; }
+        .project-page-footer { font-size: 10px; }
+      }
+    </style>
+  </head>
+  <body class="project-page">
+    <header class="site-header">
+      <a class="brand brand-mark" href="/" aria-label="Sebastian Solanilla"><span class="brand-logo-bracket" aria-hidden="true">[</span><span class="brand-logo-s" aria-hidden="true">S</span><span class="brand-logo-bracket" aria-hidden="true">]</span></a>
+      <nav id="main-navigation" aria-label="Main navigation">
+        <a href="/#work">PROJECTS</a>
+        <a href="/#about">ABOUT ME</a>
+        <a href="/#experience">EXP.</a>
+        <a href="/#contact">GET IN TOUCH</a>
+      </nav>
+    </header>
+    <main class="project-page-main">
+      <section class="project-page-intro" aria-labelledby="project-title">
+        <div>
+          <p class="project-page-kicker">Web Design</p>
+          <h1 id="project-title">Luxenter</h1>
+        </div>
+        <div>
+          <p class="project-page-meta">Digital Design Intern · 23’<br />Luxenter</p>
+          <p class="project-page-description">Creating digital experiences and visual content for a jewellery brand across e-commerce, campaigns and editorial touchpoints.</p>
+        </div>
+      </section>
+      <picture class="project-page-cover">
+        <source media="(max-width: 700px)" srcset="/images/mobile-covers/luxenter.jpg" />
+        <img src="/images/luxenter/luxenter-cover.jpg" alt="Luxenter web design" />
+      </picture>
+      <section class="project-page-gallery" aria-label="Luxenter project gallery">
+        <img src="/images/luxenter/luxenter-web-1.jpg" alt="Luxenter — imagen 1" loading="eager" decoding="async" />
+        <img src="/images/luxenter/luxenter-web-2.jpg" alt="Luxenter — imagen 2" loading="lazy" decoding="async" />
+        <img src="/images/luxenter/luxenter-web-3.jpg" alt="Luxenter — imagen 3" loading="lazy" decoding="async" />
+      </section>
+      <nav class="project-page-footer" aria-label="Project navigation">
+        <a href="/work/donuts/">PREVIOUS</a>
+        <a href="/work/suss/">NEXT</a>
+        <a href="/">BACK TO HOME</a>
+      </nav>
+    </main>
+    <script type="module" src="/js/project-page.js"></script>
+  </body>
+</html>
