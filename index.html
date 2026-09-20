@@ -1270,7 +1270,7 @@
 
       track.innerHTML = items.map((project, index) => `
         <article class="orbit-card orbit-card-${project.tone}" data-project-index="${index}" aria-label="${project.title}" tabindex="0">
-          ${project.title === "Be Your Packer" ? `<a class="orbit-card-link" href="/work/be-your-packer/">` : project.title === "Donuts" ? `<a class="orbit-card-link" href="/work/donuts/">` : project.title === "Luxenter" ? `<a class="orbit-card-link" href="/work/luxenter/">` : project.title === "SÜSS" ? `<a class="orbit-card-link" href="/work/suss/">` : project.title === "CIENTO DIECIOCHO" ? `<a class="orbit-card-link" href="/work/ciento-dieciocho/">` : project.title === "KEO" ? `<a class="orbit-card-link" href="/work/keo/">` : ""}
+          ${project.title === "Be Your Packer" ? `<a class="orbit-card-link" href="/work/be-your-packer/">` : project.title === "Donuts" ? `<a class="orbit-card-link" href="/work/donuts/">` : project.title === "Luxenter" ? `<a class="orbit-card-link" href="/work/luxenter/">` : project.title === "SÜSS" ? `<a class="orbit-card-link" href="/work/suss/">` : project.title === "CIENTO DIECIOCHO" ? `<a class="orbit-card-link" href="/work/ciento-dieciocho/">` : project.title === "KEO" ? `<a class="orbit-card-link" href="/work/keo/">` : project.title === "Mi espacio cero" ? `<a class="orbit-card-link" href="/work/mi-espacio-cero/">` : ""}
             <div class="orbit-card-media">
               ${project.cover ? `<picture>${project.mobileCover ? `<source media="(max-width: 700px)" srcset="${project.mobileCover}" />` : ""}<img src="${project.cover}" alt="${project.title}" loading="lazy" decoding="async" /></picture>` : ""}
             </div>
@@ -1279,7 +1279,7 @@
               <span class="orbit-card-name">${project.title}</span>
               <span class="orbit-card-bracket">]</span>
             </strong>
-          ${project.title === "Be Your Packer" || project.title === "Donuts" || project.title === "Luxenter" || project.title === "SÜSS" || project.title === "CIENTO DIECIOCHO" || project.title === "KEO" ? `</a>` : ""}
+          ${project.title === "Be Your Packer" || project.title === "Donuts" || project.title === "Luxenter" || project.title === "SÜSS" || project.title === "CIENTO DIECIOCHO" || project.title === "KEO" || project.title === "Mi espacio cero" ? `</a>` : ""}
         </article>
       `).join("");
 
@@ -1307,7 +1307,8 @@
         "Luxenter": { slug: "luxenter", path: "/work/luxenter/" },
         "SÜSS": { slug: "suss", path: "/work/suss/" },
         "CIENTO DIECIOCHO": { slug: "ciento-dieciocho", path: "/work/ciento-dieciocho/" },
-        "KEO": { slug: "keo", path: "/work/keo/" }
+        "KEO": { slug: "keo", path: "/work/keo/" },
+        "Mi espacio cero": { slug: "mi-espacio-cero", path: "/work/mi-espacio-cero/" }
       };
       const pushProjectHistory = (project, returnUrl) => {
         const route = projectRoutes[project?.title];
