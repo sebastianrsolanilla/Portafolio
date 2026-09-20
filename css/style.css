@@ -2368,7 +2368,7 @@ main,
 .hero-editorial__background {
   position: absolute;
   z-index: 1;
-  inset: -62px -2px -2px;
+  inset: -62px 0 -2px;
   overflow: hidden;
   pointer-events: none;
   will-change: opacity;

@@ -24,6 +24,7 @@
       .project-page-meta { margin: 0; font: 600 clamp(14px, 1.4vw, 20px)/1.25 var(--font-ui); }
       .project-page-description { max-width: 440px; margin: 18px 0 0; color: #f4e8d0; font: 400 clamp(15px, 1.4vw, 20px)/1.35 var(--font-ui); }
       .project-page-cover { width: 100%; height: auto; display: block; margin-bottom: 0; }
+      .project-page-cover img { width: 100%; height: auto; display: block; }
       .project-page-gallery { display: block; overflow: visible; }
       .project-page-gallery img, .project-page-gallery iframe, .project-page-gallery .project-gallery-video-placeholder { display: block; width: 100%; height: auto; margin: 0; border: 0; background: #000; }
       .project-page-gallery .project-gallery-video-placeholder { min-height: 220px; }
@@ -64,7 +65,10 @@
           <p class="project-page-description">Led the digital redesign of Be Your Packer, transforming the spin-off into a more modern and intuitive e-commerce experience while aligning its digital presence with the brand’s commercial goals.</p>
         </div>
       </section>
-      <img class="project-page-cover" src="/images/be-your-packer-5-web-design-cover.png" alt="Be Your Packer web design" />
+      <picture class="project-page-cover">
+        <source media="(max-width: 700px)" srcset="/images/mobile-covers/be-your-packer.jpg" />
+        <img src="/images/be-your-packer-5-web-design-cover.png" alt="Be Your Packer web design" />
+      </picture>
       <section class="project-page-gallery" aria-label="Be Your Packer project gallery">
         <iframe class="project-gallery-video" src="https://player.vimeo.com/video/1135297527?badge=0&amp;autopause=0&amp;player_id=0&amp;app_id=58479&amp;autoplay=1&amp;muted=1&amp;loop=1&amp;controls=0&amp;background=1" title="Be Your Packer — vídeo 1" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" frameborder="0" sandbox="allow-same-origin allow-scripts allow-pointer-lock allow-forms allow-popups allow-popups-to-escape-sandbox" style="aspect-ratio: 2800 / 1602;"></iframe>
         <img src="/images/be-your-packer/case-study-1.jpg" alt="Be Your Packer — imagen 2" loading="eager" decoding="async" />
