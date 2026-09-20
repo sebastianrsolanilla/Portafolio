@@ -1345,6 +1345,13 @@
         return projectOverlay;
       };
 
+      const resetProjectViewScroll = (overlay) => {
+        const visual = overlay?.querySelector(".project-view-visual");
+        const content = overlay?.querySelector(".project-view-content");
+        if (visual) visual.scrollTop = 0;
+        content?.style.setProperty("--gallery-title-progress", "0");
+      };
+
       const populateProjectOverlay = (overlay, index) => {
         const project = items[index];
         const card = cards[index];
@@ -1379,6 +1386,7 @@
         });
         if (inCollage) galleryHtml += "</div>";
         visual.innerHTML = galleryHtml;
+        resetProjectViewScroll(overlay);
         visual.classList.toggle("is-suss-gallery", project.title === "SÜSS");
         visual.classList.toggle("is-ciento-gallery", project.title === "CIENTO DIECIOCHO");
         visual.querySelectorAll("img[data-gallery-group='pair']").forEach((img) => img.classList.add("gallery-pair-image"));
