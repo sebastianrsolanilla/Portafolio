@@ -1270,14 +1270,16 @@
 
       track.innerHTML = items.map((project, index) => `
         <article class="orbit-card orbit-card-${project.tone}" data-project-index="${index}" aria-label="${project.title}" tabindex="0">
-          <div class="orbit-card-media">
-            ${project.cover ? `<picture>${project.mobileCover ? `<source media="(max-width: 700px)" srcset="${project.mobileCover}" />` : ""}<img src="${project.cover}" alt="${project.title}" loading="lazy" decoding="async" /></picture>` : ""}
-          </div>
-          <strong class="orbit-card-title">
-            <span class="orbit-card-bracket">[</span>
-            <span class="orbit-card-name">${project.title}</span>
-            <span class="orbit-card-bracket">]</span>
-          </strong>
+          ${project.title === "Be Your Packer" ? `<a class="orbit-card-link" href="/work/be-your-packer/">` : ""}
+            <div class="orbit-card-media">
+              ${project.cover ? `<picture>${project.mobileCover ? `<source media="(max-width: 700px)" srcset="${project.mobileCover}" />` : ""}<img src="${project.cover}" alt="${project.title}" loading="lazy" decoding="async" /></picture>` : ""}
+            </div>
+            <strong class="orbit-card-title">
+              <span class="orbit-card-bracket">[</span>
+              <span class="orbit-card-name">${project.title}</span>
+              <span class="orbit-card-bracket">]</span>
+            </strong>
+          ${project.title === "Be Your Packer" ? `</a>` : ""}
         </article>
       `).join("");
 
@@ -1295,8 +1297,20 @@
       let projectTransitionClone = null;
       let projectTransitionTimeline = null;
       let isProjectTransitioning = false;
+      let projectHistoryEntry = false;
+      let projectHistoryState = null;
 
       const projectClip = "inset(6% 5% 6% 5% round 12px)";
+      const pushProjectHistory = (returnUrl) => {
+        const state = {
+          portfolioProject: "be-your-packer",
+          returnUrl,
+          returnScrollY: window.scrollY
+        };
+        history.pushState(state, "", "/work/be-your-packer/");
+        projectHistoryState = state;
+        projectHistoryEntry = true;
+      };
       const getProjectNeighbours = (index) => [cards[index - 1], cards[index + 1]].filter(Boolean);
       const luminanceCanvas = document.createElement("canvas");
       const sampleSize = 12;
@@ -1549,6 +1563,7 @@
         projectOriginCard = card;
         projectOriginIndex = index;
         projectScrollPosition = window.scrollY;
+        if (project.title === "Be Your Packer") pushProjectHistory("/#work");
         const neighbours = getProjectNeighbours(index);
 
         const rect = media.getBoundingClientRect();
@@ -1621,6 +1636,7 @@
         projectOriginCard = card;
         projectOriginIndex = index;
         projectScrollPosition = window.scrollY;
+        if (title === "Be Your Packer") pushProjectHistory("/#experience");
         const overlay = getProjectOverlay();
         if (!populateProjectOverlay(overlay, index)) return;
 
@@ -1632,13 +1648,17 @@
       };
       window.addEventListener("portfolio:open-project", openProjectFromExperience);
 
-      function closeProject() {
+      function closeProject({ fromPopState = false } = {}) {
         if (isProjectTransitioning || !projectOverlay || !projectOriginCard) return;
         const media = projectOriginCard.querySelector(".orbit-card-media");
         const sourceImage = media?.querySelector("img");
         if (!media || !sourceImage) return;
 
         isProjectTransitioning = true;
+        if (projectHistoryEntry && !fromPopState) {
+          projectHistoryEntry = false;
+          history.back();
+        }
         projectOverlay.querySelector(".project-view-close").classList.add("is-closing");
         window.scrollTo(0, projectScrollPosition);
         const rect = media.getBoundingClientRect();
@@ -1658,6 +1678,7 @@
           projectOriginCard = null;
           projectOriginIndex = null;
           isProjectTransitioning = false;
+          projectHistoryState = null;
           destroyProjectGallery(projectOverlay);
           projectOverlay.querySelector(".project-view-visual")?.classList.remove("is-ready");
         };
@@ -1691,6 +1712,14 @@
             ease: "power3.inOut"
           }, .28);
       }
+
+      window.addEventListener("popstate", () => {
+        if (projectOverlay?.getAttribute("aria-hidden") !== "false" || isProjectTransitioning) return;
+        if (!projectHistoryState) return;
+        projectHistoryEntry = false;
+        window.scrollTo(0, projectHistoryState.returnScrollY);
+        closeProject({ fromPopState: true });
+      });
 
       const handleProjectKeydown = (event) => {
         if (event.key === "Escape" && projectOverlay?.getAttribute("aria-hidden") === "false") closeProject();
@@ -1788,8 +1817,16 @@
           syncWorkHeading();
           hideProjectDescription();
         });
-        card.addEventListener("click", () => openProject(index));
+        card.addEventListener("click", (event) => {
+          const projectLink = event.target.closest(".orbit-card-link");
+          if (projectLink && (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey)) return;
+          if (projectLink) {
+            event.preventDefault();
+          }
+          openProject(index);
+        });
         card.addEventListener("keydown", (event) => {
+          if (event.target.closest(".orbit-card-link")) return;
           if (event.key === "Enter" || event.key === " ") {
             event.preventDefault();
             openProject(index);

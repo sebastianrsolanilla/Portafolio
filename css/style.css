@@ -953,6 +953,12 @@ body.is-loaded .intro-panel:not(.intro-panel-ink) {
   transition: transform 460ms cubic-bezier(.22,.8,.25,1), box-shadow 460ms cubic-bezier(.22,.8,.25,1);
 }
 
+.orbit-card-link {
+  display: contents;
+  color: inherit;
+  text-decoration: none;
+}
+
 .orbit-card-media::after {
   content: "";
   position: absolute;
