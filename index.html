@@ -1270,7 +1270,7 @@
 
       track.innerHTML = items.map((project, index) => `
         <article class="orbit-card orbit-card-${project.tone}" data-project-index="${index}" aria-label="${project.title}" tabindex="0">
-          ${project.title === "Be Your Packer" ? `<a class="orbit-card-link" href="/work/be-your-packer/">` : project.title === "Donuts" ? `<a class="orbit-card-link" href="/work/donuts/">` : project.title === "Luxenter" ? `<a class="orbit-card-link" href="/work/luxenter/">` : project.title === "SÜSS" ? `<a class="orbit-card-link" href="/work/suss/">` : project.title === "CIENTO DIECIOCHO" ? `<a class="orbit-card-link" href="/work/ciento-dieciocho/">` : project.title === "KEO" ? `<a class="orbit-card-link" href="/work/keo/">` : project.title === "Mi espacio cero" ? `<a class="orbit-card-link" href="/work/mi-espacio-cero/">` : project.title === "Bathroom Model 3D" ? `<a class="orbit-card-link" href="/work/bathroom-3d/">` : ""}
+          ${project.title === "Be Your Packer" ? `<a class="orbit-card-link" href="/work/be-your-packer/">` : project.title === "Donuts" ? `<a class="orbit-card-link" href="/work/donuts/">` : project.title === "Luxenter" ? `<a class="orbit-card-link" href="/work/luxenter/">` : project.title === "SÜSS" ? `<a class="orbit-card-link" href="/work/suss/">` : project.title === "CIENTO DIECIOCHO" ? `<a class="orbit-card-link" href="/work/ciento-dieciocho/">` : project.title === "KEO" ? `<a class="orbit-card-link" href="/work/keo/">` : project.title === "Mi espacio cero" ? `<a class="orbit-card-link" href="/work/mi-espacio-cero/">` : project.title === "Bathroom Model 3D" ? `<a class="orbit-card-link" href="/work/bathroom-3d/">` : project.title === "Bedroom Model 3D" ? `<a class="orbit-card-link" href="/work/bedroom-3d/">` : ""}
             <div class="orbit-card-media">
               ${project.cover ? `<picture>${project.mobileCover ? `<source media="(max-width: 700px)" srcset="${project.mobileCover}" />` : ""}<img src="${project.cover}" alt="${project.title}" loading="lazy" decoding="async" /></picture>` : ""}
             </div>
@@ -1279,7 +1279,7 @@
               <span class="orbit-card-name">${project.title}</span>
               <span class="orbit-card-bracket">]</span>
             </strong>
-          ${project.title === "Be Your Packer" || project.title === "Donuts" || project.title === "Luxenter" || project.title === "SÜSS" || project.title === "CIENTO DIECIOCHO" || project.title === "KEO" || project.title === "Mi espacio cero" || project.title === "Bathroom Model 3D" ? `</a>` : ""}
+          ${project.title === "Be Your Packer" || project.title === "Donuts" || project.title === "Luxenter" || project.title === "SÜSS" || project.title === "CIENTO DIECIOCHO" || project.title === "KEO" || project.title === "Mi espacio cero" || project.title === "Bathroom Model 3D" || project.title === "Bedroom Model 3D" ? `</a>` : ""}
         </article>
       `).join("");
 
@@ -1309,7 +1309,8 @@
         "CIENTO DIECIOCHO": { slug: "ciento-dieciocho", path: "/work/ciento-dieciocho/" },
         "KEO": { slug: "keo", path: "/work/keo/" },
         "Mi espacio cero": { slug: "mi-espacio-cero", path: "/work/mi-espacio-cero/" },
-        "Bathroom Model 3D": { slug: "bathroom-3d", path: "/work/bathroom-3d/" }
+        "Bathroom Model 3D": { slug: "bathroom-3d", path: "/work/bathroom-3d/" },
+        "Bedroom Model 3D": { slug: "bedroom-3d", path: "/work/bedroom-3d/" }
       };
       const pushProjectHistory = (project, returnUrl) => {
         const route = projectRoutes[project?.title];
