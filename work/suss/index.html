@@ -19,11 +19,11 @@
       .project-page .site-header a { color: inherit; }
       .project-page-main { padding: clamp(110px, 15vh, 180px) clamp(24px, 7vw, 112px) 80px; }
       .project-page-intro { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(260px, .8fr); gap: clamp(32px, 8vw, 140px); align-items: end; margin-bottom: clamp(56px, 10vw, 140px); }
-      .project-page-kicker { margin: 0 0 14px; font: 600 12px/1 var(--font-ui); letter-spacing: .12em; text-transform: uppercase; }
-      .project-page h1 { max-width: 9ch; margin: 0; font: 800 clamp(72px, 14vw, 220px)/.78 var(--font-display); letter-spacing: -.04em; text-transform: uppercase; }
+      .project-page-kicker { width: auto; align-self: flex-start; margin: 0 0 14px; padding-bottom: 5px; text-align: left; font: 600 12px/1 var(--font-ui); letter-spacing: .12em; text-transform: uppercase; }
+      .project-page h1 { max-width: 9ch; margin: 0; text-align: left; font: 800 clamp(72px, 14vw, 220px)/.78 var(--font-display); letter-spacing: -.01em; text-transform: uppercase; }
       .project-page-meta { margin: 0; font: 600 clamp(14px, 1.4vw, 20px)/1.25 var(--font-ui); }
       .project-page-description { max-width: 440px; margin: 18px 0 0; color: #f4e8d0; font: 400 clamp(15px, 1.4vw, 20px)/1.35 var(--font-ui); }
-      .project-page-cover { width: 100%; height: auto; display: block; margin-bottom: clamp(36px, 7vw, 100px); }
+      .project-page-cover { width: 100%; height: auto; display: block; margin-bottom: 0; }
       .project-page-cover img { width: 100%; height: auto; display: block; }
       .project-page-gallery { display: block; overflow: visible; }
       .project-page-gallery img, .project-page-gallery iframe, .project-page-gallery .project-gallery-video-placeholder { display: block; width: 100%; height: auto; margin: 0; border: 0; background: #000; }
@@ -40,8 +40,11 @@
         .project-page-intro { display: block; margin-bottom: 52px; }
         .project-page h1 { font-size: clamp(72px, 25vw, 130px); }
         .project-page-meta { margin-top: 28px; }
-        .project-page-cover { margin-bottom: 36px; }
+        .project-page-cover { margin-bottom: 0; }
         .project-page-footer { font-size: 10px; }
+      }
+      @media (min-width: 701px) {
+        .project-page-intro > div:first-child { display: flex; width: max-content; max-width: 100%; flex-direction: column; align-items: stretch; }
       }
     </style>
   </head>
