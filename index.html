@@ -1366,6 +1366,12 @@
         const visual = overlay?.querySelector(".project-view-visual");
         if (!visual) return;
 
+        visual._videoObserver?.disconnect();
+        visual._videoObserver = null;
+        if (visual._videoSetupFrame) {
+          cancelAnimationFrame(visual._videoSetupFrame);
+          visual._videoSetupFrame = 0;
+        }
         if (visual._overlayChromeFrame) {
           cancelAnimationFrame(visual._overlayChromeFrame);
           visual._overlayChromeFrame = 0;
@@ -1406,7 +1412,11 @@
           }
           if (typeof entry !== "string" && entry.type === "video") {
             const ratio = entry.width && entry.height ? `${entry.width} / ${entry.height}` : "16 / 9";
-            galleryHtml += `<iframe class="project-gallery-video" src="${src}" title="${project.title} — vídeo ${imageIndex + 1}" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" frameborder="0" sandbox="allow-same-origin allow-scripts allow-pointer-lock allow-forms allow-popups allow-popups-to-escape-sandbox" style="aspect-ratio: ${ratio};"></iframe>`;
+            if (imageIndex === 0) {
+              galleryHtml += `<iframe class="project-gallery-video" src="${src}" title="${project.title} — vídeo ${imageIndex + 1}" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" frameborder="0" sandbox="allow-same-origin allow-scripts allow-pointer-lock allow-forms allow-popups allow-popups-to-escape-sandbox" style="aspect-ratio: ${ratio};"></iframe>`;
+            } else {
+              galleryHtml += `<div class="project-gallery-video project-gallery-video-placeholder" data-video-src="${src}" data-video-title="${project.title} — vídeo ${imageIndex + 1}" style="aspect-ratio: ${ratio};" aria-hidden="true"></div>`;
+            }
           } else {
             const loading = imageIndex === 0 ? "eager" : "lazy";
             galleryHtml += `<img src="${src}" alt="${project.title} — imagen ${imageIndex + 1}" loading="${loading}" decoding="async" data-gallery-group="${group}" />`;
@@ -1415,6 +1425,41 @@
         if (inCollage) galleryHtml += "</div>";
         visual.innerHTML = galleryHtml;
         resetProjectViewScroll(overlay);
+        const createDeferredVideo = (placeholder) => {
+          const iframe = document.createElement("iframe");
+          iframe.className = "project-gallery-video";
+          iframe.src = placeholder.dataset.videoSrc;
+          iframe.title = placeholder.dataset.videoTitle;
+          iframe.loading = "lazy";
+          iframe.allow = "autoplay; fullscreen; picture-in-picture";
+          iframe.frameBorder = "0";
+          iframe.sandbox.add("allow-same-origin", "allow-scripts", "allow-pointer-lock", "allow-forms", "allow-popups", "allow-popups-to-escape-sandbox");
+          iframe.style.aspectRatio = placeholder.style.aspectRatio;
+          placeholder.replaceWith(iframe);
+        };
+        const deferredPlaceholders = Array.from(visual.querySelectorAll(".project-gallery-video-placeholder"));
+        let deferredVideosPrimed = false;
+        if (deferredPlaceholders.length) {
+          const setupDeferredVideos = () => {
+            visual._videoSetupFrame = 0;
+            if (!visual.isConnected) return;
+            if ("IntersectionObserver" in window) {
+              visual._videoObserver = new IntersectionObserver((entries, observer) => {
+                entries.forEach((entry) => {
+                  if (!entry.isIntersecting) return;
+                  createDeferredVideo(entry.target);
+                  observer.unobserve(entry.target);
+                });
+              }, { root: visual, rootMargin: "200px 0px" });
+              visual._videoObserver.observe(deferredPlaceholders[0]);
+            } else {
+              deferredPlaceholders.forEach(createDeferredVideo);
+            }
+          };
+          visual._videoSetupFrame = requestAnimationFrame(() => {
+            visual._videoSetupFrame = requestAnimationFrame(setupDeferredVideos);
+          });
+        }
         visual.classList.toggle("is-suss-gallery", project.title === "SÜSS");
         visual.classList.toggle("is-ciento-gallery", project.title === "CIENTO DIECIOCHO");
         visual.querySelectorAll("img[data-gallery-group='pair']").forEach((img) => img.classList.add("gallery-pair-image"));
@@ -1451,6 +1496,10 @@
         const requestOverlayChrome = () => {
           if (visual._overlayChromeFrame) return;
           visual._overlayChromeFrame = requestAnimationFrame(updateOverlayChrome);
+          if (visual._videoObserver && !deferredVideosPrimed && visual.scrollTop > 0) {
+            deferredVideosPrimed = true;
+            deferredPlaceholders.filter((placeholder) => placeholder.isConnected).forEach((placeholder) => visual._videoObserver.observe(placeholder));
+          }
         };
         visual._overlayChromeHandler = requestOverlayChrome;
         visual.addEventListener("scroll", requestOverlayChrome, { passive: true });
