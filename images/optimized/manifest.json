@@ -1,0 +1,2776 @@
+{
+  "generatedAt": "2026-09-22T17:03:37.058Z",
+  "entries": [
+    {
+      "original": "/images/about-hover/behind.png",
+      "originalWidth": 703,
+      "originalHeight": 879,
+      "originalBytes": 527659,
+      "variants": [],
+      "mainVariant": null,
+      "srcset": ""
+    },
+    {
+      "original": "/images/about-hover/curious.png",
+      "originalWidth": 1200,
+      "originalHeight": 857,
+      "originalBytes": 1518721,
+      "variants": [],
+      "mainVariant": null,
+      "srcset": ""
+    },
+    {
+      "original": "/images/about-hover/eye.png",
+      "originalWidth": 500,
+      "originalHeight": 500,
+      "originalBytes": 196252,
+      "variants": [],
+      "mainVariant": null,
+      "srcset": ""
+    },
+    {
+      "original": "/images/about-hover/product.png",
+      "originalWidth": 735,
+      "originalHeight": 1022,
+      "originalBytes": 609307,
+      "variants": [],
+      "mainVariant": null,
+      "srcset": ""
+    },
+    {
+      "original": "/images/about-hover/something.png",
+      "originalWidth": 627,
+      "originalHeight": 826,
+      "originalBytes": 538926,
+      "variants": [],
+      "mainVariant": null,
+      "srcset": ""
+    },
+    {
+      "original": "/images/about/foto-1-crop.png",
+      "originalWidth": 1024,
+      "originalHeight": 1254,
+      "originalBytes": 1451959,
+      "variants": [],
+      "mainVariant": null,
+      "srcset": ""
+    },
+    {
+      "original": "/images/about/foto-1.png",
+      "originalWidth": 1320,
+      "originalHeight": 1980,
+      "originalBytes": 1551459,
+      "variants": [],
+      "mainVariant": null,
+      "srcset": ""
+    },
+    {
+      "original": "/images/bathroom-3d/1_bathroom_3d_render.png",
+      "originalWidth": 1448,
+      "originalHeight": 1086,
+      "originalBytes": 2464615,
+      "variants": [],
+      "mainVariant": null,
+      "srcset": ""
+    },
+    {
+      "original": "/images/bathroom-3d/2_bathroom_3d_render.png",
+      "originalWidth": 1448,
+      "originalHeight": 1086,
+      "originalBytes": 2232400,
+      "variants": [],
+      "mainVariant": null,
+      "srcset": ""
+    },
+    {
+      "original": "/images/bathroom-3d/3_bathroom_3d_render.png",
+      "originalWidth": 1448,
+      "originalHeight": 1086,
+      "originalBytes": 2298972,
+      "variants": [],
+      "mainVariant": null,
+      "srcset": ""
+    },
+    {
+      "original": "/images/be-your-packer-1.jpg",
+      "originalWidth": 4781,
+      "originalHeight": 6741,
+      "originalBytes": 3136238,
+      "variants": [],
+      "mainVariant": null,
+      "srcset": ""
+    },
+    {
+      "original": "/images/be-your-packer-2.png",
+      "originalWidth": 5755,
+      "originalHeight": 3242,
+      "originalBytes": 14077048,
+      "variants": [],
+      "mainVariant": null,
+      "srcset": ""
+    },
+    {
+      "original": "/images/be-your-packer-3.jpg",
+      "originalWidth": 2270,
+      "originalHeight": 2630,
+      "originalBytes": 1207306,
+      "variants": [],
+      "mainVariant": null,
+      "srcset": ""
+    },
+    {
+      "original": "/images/be-your-packer-4.png",
+      "originalWidth": 5760,
+      "originalHeight": 967,
+      "originalBytes": 98102,
+      "variants": [],
+      "mainVariant": null,
+      "srcset": ""
+    },
+    {
+      "original": "/images/be-your-packer-5-web-design-cover.png",
+      "originalWidth": 3207,
+      "originalHeight": 1835,
+      "originalBytes": 743522,
+      "variants": [],
+      "mainVariant": null,
+      "srcset": ""
+    },
+    {
+      "original": "/images/be-your-packer/case-study-1.jpg",
+      "originalWidth": 3244,
+      "originalHeight": 10236,
+      "originalBytes": 1177020,
+      "variants": [],
+      "mainVariant": null,
+      "srcset": ""
+    },
+    {
+      "original": "/images/be-your-packer/case-study-2.jpg",
+      "originalWidth": 3244,
+      "originalHeight": 5108,
+      "originalBytes": 1485237,
+      "variants": [],
+      "mainVariant": null,
+      "srcset": ""
+    },
+    {
+      "original": "/images/be-your-packer/case-study-3.jpg",
+      "originalWidth": 3244,
+      "originalHeight": 9357,
+      "originalBytes": 1462671,
+      "variants": [],
+      "mainVariant": null,
+      "srcset": ""
+    },
+    {
+      "original": "/images/bedroom-3d/1_bedroom_3d_render.png",
+      "originalWidth": 1672,
+      "originalHeight": 941,
+      "originalBytes": 1792609,
+      "variants": [
+        {
+          "src": "/images/optimized/bedroom-3d/1_bedroom_3d_render-1280.webp",
+          "width": 1280,
+          "height": 720,
+          "bytes": 65446
+        },
+        {
+          "src": "/images/optimized/bedroom-3d/1_bedroom_3d_render-1672.webp",
+          "width": 1672,
+          "height": 941,
+          "bytes": 96166
+        }
+      ],
+      "mainVariant": "/images/optimized/bedroom-3d/1_bedroom_3d_render-1672.webp",
+      "srcset": "/images/optimized/bedroom-3d/1_bedroom_3d_render-1280.webp 1280w, /images/optimized/bedroom-3d/1_bedroom_3d_render-1672.webp 1672w"
+    },
+    {
+      "original": "/images/bedroom-3d/2_bedroom_3d_render.png",
+      "originalWidth": 1672,
+      "originalHeight": 941,
+      "originalBytes": 2156521,
+      "variants": [
+        {
+          "src": "/images/optimized/bedroom-3d/2_bedroom_3d_render-1280.webp",
+          "width": 1280,
+          "height": 720,
+          "bytes": 119770
+        },
+        {
+          "src": "/images/optimized/bedroom-3d/2_bedroom_3d_render-1672.webp",
+          "width": 1672,
+          "height": 941,
+          "bytes": 169158
+        }
+      ],
+      "mainVariant": "/images/optimized/bedroom-3d/2_bedroom_3d_render-1672.webp",
+      "srcset": "/images/optimized/bedroom-3d/2_bedroom_3d_render-1280.webp 1280w, /images/optimized/bedroom-3d/2_bedroom_3d_render-1672.webp 1672w"
+    },
+    {
+      "original": "/images/bedroom-3d/3_bedroom_3d_render.png",
+      "originalWidth": 1672,
+      "originalHeight": 941,
+      "originalBytes": 2610313,
+      "variants": [
+        {
+          "src": "/images/optimized/bedroom-3d/3_bedroom_3d_render-1280.webp",
+          "width": 1280,
+          "height": 720,
+          "bytes": 174664
+        },
+        {
+          "src": "/images/optimized/bedroom-3d/3_bedroom_3d_render-1672.webp",
+          "width": 1672,
+          "height": 941,
+          "bytes": 251600
+        }
+      ],
+      "mainVariant": "/images/optimized/bedroom-3d/3_bedroom_3d_render-1672.webp",
+      "srcset": "/images/optimized/bedroom-3d/3_bedroom_3d_render-1280.webp 1280w, /images/optimized/bedroom-3d/3_bedroom_3d_render-1672.webp 1672w"
+    },
+    {
+      "original": "/images/bedroom-3d/4_bedroom_3d_render.png",
+      "originalWidth": 1672,
+      "originalHeight": 941,
+      "originalBytes": 2675272,
+      "variants": [
+        {
+          "src": "/images/optimized/bedroom-3d/4_bedroom_3d_render-1280.webp",
+          "width": 1280,
+          "height": 720,
+          "bytes": 180574
+        },
+        {
+          "src": "/images/optimized/bedroom-3d/4_bedroom_3d_render-1672.webp",
+          "width": 1672,
+          "height": 941,
+          "bytes": 267568
+        }
+      ],
+      "mainVariant": "/images/optimized/bedroom-3d/4_bedroom_3d_render-1672.webp",
+      "srcset": "/images/optimized/bedroom-3d/4_bedroom_3d_render-1280.webp 1280w, /images/optimized/bedroom-3d/4_bedroom_3d_render-1672.webp 1672w"
+    },
+    {
+      "original": "/images/bedroom-3d/5_bedroom_3d_render.png",
+      "originalWidth": 1672,
+      "originalHeight": 941,
+      "originalBytes": 2320085,
+      "variants": [
+        {
+          "src": "/images/optimized/bedroom-3d/5_bedroom_3d_render-1280.webp",
+          "width": 1280,
+          "height": 720,
+          "bytes": 120668
+        },
+        {
+          "src": "/images/optimized/bedroom-3d/5_bedroom_3d_render-1672.webp",
+          "width": 1672,
+          "height": 941,
+          "bytes": 178696
+        }
+      ],
+      "mainVariant": "/images/optimized/bedroom-3d/5_bedroom_3d_render-1672.webp",
+      "srcset": "/images/optimized/bedroom-3d/5_bedroom_3d_render-1280.webp 1280w, /images/optimized/bedroom-3d/5_bedroom_3d_render-1672.webp 1672w"
+    },
+    {
+      "original": "/images/bedroom-3d/6_bedroom_3d_render.png",
+      "originalWidth": 941,
+      "originalHeight": 1672,
+      "originalBytes": 2480390,
+      "variants": [
+        {
+          "src": "/images/optimized/bedroom-3d/6_bedroom_3d_render-1280.webp",
+          "width": 720,
+          "height": 1280,
+          "bytes": 140240
+        },
+        {
+          "src": "/images/optimized/bedroom-3d/6_bedroom_3d_render-1672.webp",
+          "width": 941,
+          "height": 1672,
+          "bytes": 206980
+        }
+      ],
+      "mainVariant": "/images/optimized/bedroom-3d/6_bedroom_3d_render-1672.webp",
+      "srcset": "/images/optimized/bedroom-3d/6_bedroom_3d_render-1280.webp 720w, /images/optimized/bedroom-3d/6_bedroom_3d_render-1672.webp 941w"
+    },
+    {
+      "original": "/images/bedroom-3d/7_bedroom_3d_render.png",
+      "originalWidth": 1122,
+      "originalHeight": 1402,
+      "originalBytes": 2236822,
+      "variants": [
+        {
+          "src": "/images/optimized/bedroom-3d/7_bedroom_3d_render-1280.webp",
+          "width": 1024,
+          "height": 1280,
+          "bytes": 118132
+        },
+        {
+          "src": "/images/optimized/bedroom-3d/7_bedroom_3d_render-1402.webp",
+          "width": 1122,
+          "height": 1402,
+          "bytes": 137814
+        }
+      ],
+      "mainVariant": "/images/optimized/bedroom-3d/7_bedroom_3d_render-1402.webp",
+      "srcset": "/images/optimized/bedroom-3d/7_bedroom_3d_render-1280.webp 1024w, /images/optimized/bedroom-3d/7_bedroom_3d_render-1402.webp 1122w"
+    },
+    {
+      "original": "/images/bedroom-3d/8_bedroom_3d_render.png",
+      "originalWidth": 1086,
+      "originalHeight": 1448,
+      "originalBytes": 2190854,
+      "variants": [
+        {
+          "src": "/images/optimized/bedroom-3d/8_bedroom_3d_render-1280.webp",
+          "width": 960,
+          "height": 1280,
+          "bytes": 136988
+        },
+        {
+          "src": "/images/optimized/bedroom-3d/8_bedroom_3d_render-1448.webp",
+          "width": 1086,
+          "height": 1448,
+          "bytes": 163762
+        }
+      ],
+      "mainVariant": "/images/optimized/bedroom-3d/8_bedroom_3d_render-1448.webp",
+      "srcset": "/images/optimized/bedroom-3d/8_bedroom_3d_render-1280.webp 960w, /images/optimized/bedroom-3d/8_bedroom_3d_render-1448.webp 1086w"
+    },
+    {
+      "original": "/images/bedroom-3d/9_bedroom_3d_render.png",
+      "originalWidth": 1086,
+      "originalHeight": 1448,
+      "originalBytes": 2178474,
+      "variants": [
+        {
+          "src": "/images/optimized/bedroom-3d/9_bedroom_3d_render-1280.webp",
+          "width": 960,
+          "height": 1280,
+          "bytes": 131930
+        },
+        {
+          "src": "/images/optimized/bedroom-3d/9_bedroom_3d_render-1448.webp",
+          "width": 1086,
+          "height": 1448,
+          "bytes": 156602
+        }
+      ],
+      "mainVariant": "/images/optimized/bedroom-3d/9_bedroom_3d_render-1448.webp",
+      "srcset": "/images/optimized/bedroom-3d/9_bedroom_3d_render-1280.webp 960w, /images/optimized/bedroom-3d/9_bedroom_3d_render-1448.webp 1086w"
+    },
+    {
+      "original": "/images/beyourpacker/about project beyourpacker.png",
+      "originalWidth": 5760,
+      "originalHeight": 967,
+      "originalBytes": 98102,
+      "variants": [],
+      "mainVariant": null,
+      "srcset": ""
+    },
+    {
+      "original": "/images/beyourpacker/navidad-y-otras beyourpacke.jpg",
+      "originalWidth": 2270,
+      "originalHeight": 2630,
+      "originalBytes": 1207306,
+      "variants": [],
+      "mainVariant": null,
+      "srcset": ""
+    },
+    {
+      "original": "/images/beyourpacker/pagina-producto beyourpacker.jpg",
+      "originalWidth": 4781,
+      "originalHeight": 6741,
+      "originalBytes": 3136238,
+      "variants": [],
+      "mainVariant": null,
+      "srcset": ""
+    },
+    {
+      "original": "/images/beyourpacker/portada beyourpacke.jpg",
+      "originalWidth": 3207,
+      "originalHeight": 1835,
+      "originalBytes": 676775,
+      "variants": [],
+      "mainVariant": null,
+      "srcset": ""
+    },
+    {
+      "original": "/images/ciento-dieciocho/1_118_product_design.png",
+      "originalWidth": 1822,
+      "originalHeight": 863,
+      "originalBytes": 1416435,
+      "variants": [
+        {
+          "src": "/images/optimized/ciento-dieciocho/1_118_product_design-1280.webp",
+          "width": 1280,
+          "height": 606,
+          "bytes": 28946
+        },
+        {
+          "src": "/images/optimized/ciento-dieciocho/1_118_product_design-1822.webp",
+          "width": 1822,
+          "height": 863,
+          "bytes": 44676
+        }
+      ],
+      "mainVariant": "/images/optimized/ciento-dieciocho/1_118_product_design-1822.webp",
+      "srcset": "/images/optimized/ciento-dieciocho/1_118_product_design-1280.webp 1280w, /images/optimized/ciento-dieciocho/1_118_product_design-1822.webp 1822w"
+    },
+    {
+      "original": "/images/ciento-dieciocho/10_118_product_design.png",
+      "originalWidth": 1822,
+      "originalHeight": 863,
+      "originalBytes": 1355903,
+      "variants": [
+        {
+          "src": "/images/optimized/ciento-dieciocho/10_118_product_design-1280.webp",
+          "width": 1280,
+          "height": 606,
+          "bytes": 19580
+        },
+        {
+          "src": "/images/optimized/ciento-dieciocho/10_118_product_design-1822.webp",
+          "width": 1822,
+          "height": 863,
+          "bytes": 31286
+        }
+      ],
+      "mainVariant": "/images/optimized/ciento-dieciocho/10_118_product_design-1822.webp",
+      "srcset": "/images/optimized/ciento-dieciocho/10_118_product_design-1280.webp 1280w, /images/optimized/ciento-dieciocho/10_118_product_design-1822.webp 1822w"
+    },
+    {
+      "original": "/images/ciento-dieciocho/11_118_product_design.png",
+      "originalWidth": 1774,
+      "originalHeight": 887,
+      "originalBytes": 1664040,
+      "variants": [
+        {
+          "src": "/images/optimized/ciento-dieciocho/11_118_product_design-1280.webp",
+          "width": 1280,
+          "height": 640,
+          "bytes": 26190
+        },
+        {
+          "src": "/images/optimized/ciento-dieciocho/11_118_product_design-1774.webp",
+          "width": 1774,
+          "height": 887,
+          "bytes": 48574
+        }
+      ],
+      "mainVariant": "/images/optimized/ciento-dieciocho/11_118_product_design-1774.webp",
+      "srcset": "/images/optimized/ciento-dieciocho/11_118_product_design-1280.webp 1280w, /images/optimized/ciento-dieciocho/11_118_product_design-1774.webp 1774w"
+    },
+    {
+      "original": "/images/ciento-dieciocho/12_118_product_design.png",
+      "originalWidth": 1774,
+      "originalHeight": 887,
+      "originalBytes": 1549539,
+      "variants": [
+        {
+          "src": "/images/optimized/ciento-dieciocho/12_118_product_design-1280.webp",
+          "width": 1280,
+          "height": 640,
+          "bytes": 46376
+        },
+        {
+          "src": "/images/optimized/ciento-dieciocho/12_118_product_design-1774.webp",
+          "width": 1774,
+          "height": 887,
+          "bytes": 70172
+        }
+      ],
+      "mainVariant": "/images/optimized/ciento-dieciocho/12_118_product_design-1774.webp",
+      "srcset": "/images/optimized/ciento-dieciocho/12_118_product_design-1280.webp 1280w, /images/optimized/ciento-dieciocho/12_118_product_design-1774.webp 1774w"
+    },
+    {
+      "original": "/images/ciento-dieciocho/13_118_product_design.png",
+      "originalWidth": 1774,
+      "originalHeight": 887,
+      "originalBytes": 1611886,
+      "variants": [
+        {
+          "src": "/images/optimized/ciento-dieciocho/13_118_product_design-1280.webp",
+          "width": 1280,
+          "height": 640,
+          "bytes": 25740
+        },
+        {
+          "src": "/images/optimized/ciento-dieciocho/13_118_product_design-1774.webp",
+          "width": 1774,
+          "height": 887,
+          "bytes": 38770
+        }
+      ],
+      "mainVariant": "/images/optimized/ciento-dieciocho/13_118_product_design-1774.webp",
+      "srcset": "/images/optimized/ciento-dieciocho/13_118_product_design-1280.webp 1280w, /images/optimized/ciento-dieciocho/13_118_product_design-1774.webp 1774w"
+    },
+    {
+      "original": "/images/ciento-dieciocho/14_118_product_design.png",
+      "originalWidth": 1774,
+      "originalHeight": 887,
+      "originalBytes": 1609157,
+      "variants": [
+        {
+          "src": "/images/optimized/ciento-dieciocho/14_118_product_design-1280.webp",
+          "width": 1280,
+          "height": 640,
+          "bytes": 24170
+        },
+        {
+          "src": "/images/optimized/ciento-dieciocho/14_118_product_design-1774.webp",
+          "width": 1774,
+          "height": 887,
+          "bytes": 37860
+        }
+      ],
+      "mainVariant": "/images/optimized/ciento-dieciocho/14_118_product_design-1774.webp",
+      "srcset": "/images/optimized/ciento-dieciocho/14_118_product_design-1280.webp 1280w, /images/optimized/ciento-dieciocho/14_118_product_design-1774.webp 1774w"
+    },
+    {
+      "original": "/images/ciento-dieciocho/15_118_product_design.png",
+      "originalWidth": 1774,
+      "originalHeight": 887,
+      "originalBytes": 1949190,
+      "variants": [
+        {
+          "src": "/images/optimized/ciento-dieciocho/15_118_product_design-1280.webp",
+          "width": 1280,
+          "height": 640,
+          "bytes": 65940
+        },
+        {
+          "src": "/images/optimized/ciento-dieciocho/15_118_product_design-1774.webp",
+          "width": 1774,
+          "height": 887,
+          "bytes": 111884
+        }
+      ],
+      "mainVariant": "/images/optimized/ciento-dieciocho/15_118_product_design-1774.webp",
+      "srcset": "/images/optimized/ciento-dieciocho/15_118_product_design-1280.webp 1280w, /images/optimized/ciento-dieciocho/15_118_product_design-1774.webp 1774w"
+    },
+    {
+      "original": "/images/ciento-dieciocho/16_118_product_design.png",
+      "originalWidth": 1774,
+      "originalHeight": 887,
+      "originalBytes": 1798180,
+      "variants": [
+        {
+          "src": "/images/optimized/ciento-dieciocho/16_118_product_design-1280.webp",
+          "width": 1280,
+          "height": 640,
+          "bytes": 59694
+        },
+        {
+          "src": "/images/optimized/ciento-dieciocho/16_118_product_design-1774.webp",
+          "width": 1774,
+          "height": 887,
+          "bytes": 92206
+        }
+      ],
+      "mainVariant": "/images/optimized/ciento-dieciocho/16_118_product_design-1774.webp",
+      "srcset": "/images/optimized/ciento-dieciocho/16_118_product_design-1280.webp 1280w, /images/optimized/ciento-dieciocho/16_118_product_design-1774.webp 1774w"
+    },
+    {
+      "original": "/images/ciento-dieciocho/17_118_product_design.png",
+      "originalWidth": 1774,
+      "originalHeight": 887,
+      "originalBytes": 1668462,
+      "variants": [
+        {
+          "src": "/images/optimized/ciento-dieciocho/17_118_product_design-1280.webp",
+          "width": 1280,
+          "height": 640,
+          "bytes": 34998
+        },
+        {
+          "src": "/images/optimized/ciento-dieciocho/17_118_product_design-1774.webp",
+          "width": 1774,
+          "height": 887,
+          "bytes": 56698
+        }
+      ],
+      "mainVariant": "/images/optimized/ciento-dieciocho/17_118_product_design-1774.webp",
+      "srcset": "/images/optimized/ciento-dieciocho/17_118_product_design-1280.webp 1280w, /images/optimized/ciento-dieciocho/17_118_product_design-1774.webp 1774w"
+    },
+    {
+      "original": "/images/ciento-dieciocho/18_118_product_design.png",
+      "originalWidth": 1774,
+      "originalHeight": 887,
+      "originalBytes": 1524711,
+      "variants": [
+        {
+          "src": "/images/optimized/ciento-dieciocho/18_118_product_design-1280.webp",
+          "width": 1280,
+          "height": 640,
+          "bytes": 30520
+        },
+        {
+          "src": "/images/optimized/ciento-dieciocho/18_118_product_design-1774.webp",
+          "width": 1774,
+          "height": 887,
+          "bytes": 47604
+        }
+      ],
+      "mainVariant": "/images/optimized/ciento-dieciocho/18_118_product_design-1774.webp",
+      "srcset": "/images/optimized/ciento-dieciocho/18_118_product_design-1280.webp 1280w, /images/optimized/ciento-dieciocho/18_118_product_design-1774.webp 1774w"
+    },
+    {
+      "original": "/images/ciento-dieciocho/19_118_product_design.png",
+      "originalWidth": 1774,
+      "originalHeight": 887,
+      "originalBytes": 1333532,
+      "variants": [
+        {
+          "src": "/images/optimized/ciento-dieciocho/19_118_product_design-1280.webp",
+          "width": 1280,
+          "height": 640,
+          "bytes": 29966
+        },
+        {
+          "src": "/images/optimized/ciento-dieciocho/19_118_product_design-1774.webp",
+          "width": 1774,
+          "height": 887,
+          "bytes": 45954
+        }
+      ],
+      "mainVariant": "/images/optimized/ciento-dieciocho/19_118_product_design-1774.webp",
+      "srcset": "/images/optimized/ciento-dieciocho/19_118_product_design-1280.webp 1280w, /images/optimized/ciento-dieciocho/19_118_product_design-1774.webp 1774w"
+    },
+    {
+      "original": "/images/ciento-dieciocho/2_118_product_design.png",
+      "originalWidth": 1822,
+      "originalHeight": 863,
+      "originalBytes": 1263324,
+      "variants": [
+        {
+          "src": "/images/optimized/ciento-dieciocho/2_118_product_design-1280.webp",
+          "width": 1280,
+          "height": 606,
+          "bytes": 13746
+        },
+        {
+          "src": "/images/optimized/ciento-dieciocho/2_118_product_design-1822.webp",
+          "width": 1822,
+          "height": 863,
+          "bytes": 21602
+        }
+      ],
+      "mainVariant": "/images/optimized/ciento-dieciocho/2_118_product_design-1822.webp",
+      "srcset": "/images/optimized/ciento-dieciocho/2_118_product_design-1280.webp 1280w, /images/optimized/ciento-dieciocho/2_118_product_design-1822.webp 1822w"
+    },
+    {
+      "original": "/images/ciento-dieciocho/20_118_product_design.png",
+      "originalWidth": 1774,
+      "originalHeight": 887,
+      "originalBytes": 1731585,
+      "variants": [
+        {
+          "src": "/images/optimized/ciento-dieciocho/20_118_product_design-1280.webp",
+          "width": 1280,
+          "height": 640,
+          "bytes": 65292
+        },
+        {
+          "src": "/images/optimized/ciento-dieciocho/20_118_product_design-1774.webp",
+          "width": 1774,
+          "height": 887,
+          "bytes": 106572
+        }
+      ],
+      "mainVariant": "/images/optimized/ciento-dieciocho/20_118_product_design-1774.webp",
+      "srcset": "/images/optimized/ciento-dieciocho/20_118_product_design-1280.webp 1280w, /images/optimized/ciento-dieciocho/20_118_product_design-1774.webp 1774w"
+    },
+    {
+      "original": "/images/ciento-dieciocho/21_118_product_design_portada.jpg",
+      "originalWidth": 3872,
+      "originalHeight": 2592,
+      "originalBytes": 673679,
+      "variants": [
+        {
+          "src": "/images/optimized/ciento-dieciocho/21_118_product_design_portada-1280.webp",
+          "width": 1280,
+          "height": 857,
+          "bytes": 120526
+        },
+        {
+          "src": "/images/optimized/ciento-dieciocho/21_118_product_design_portada-1920.webp",
+          "width": 1920,
+          "height": 1285,
+          "bytes": 215690
+        },
+        {
+          "src": "/images/optimized/ciento-dieciocho/21_118_product_design_portada-2560.webp",
+          "width": 2560,
+          "height": 1714,
+          "bytes": 312500
+        }
+      ],
+      "mainVariant": "/images/optimized/ciento-dieciocho/21_118_product_design_portada-2560.webp",
+      "srcset": "/images/optimized/ciento-dieciocho/21_118_product_design_portada-1280.webp 1280w, /images/optimized/ciento-dieciocho/21_118_product_design_portada-1920.webp 1920w, /images/optimized/ciento-dieciocho/21_118_product_design_portada-2560.webp 2560w"
+    },
+    {
+      "original": "/images/ciento-dieciocho/22_118_product_design.png",
+      "originalWidth": 1448,
+      "originalHeight": 1086,
+      "originalBytes": 1982175,
+      "variants": [
+        {
+          "src": "/images/optimized/ciento-dieciocho/22_118_product_design-1280.webp",
+          "width": 1280,
+          "height": 960,
+          "bytes": 82400
+        },
+        {
+          "src": "/images/optimized/ciento-dieciocho/22_118_product_design-1448.webp",
+          "width": 1448,
+          "height": 1086,
+          "bytes": 101832
+        }
+      ],
+      "mainVariant": "/images/optimized/ciento-dieciocho/22_118_product_design-1448.webp",
+      "srcset": "/images/optimized/ciento-dieciocho/22_118_product_design-1280.webp 1280w, /images/optimized/ciento-dieciocho/22_118_product_design-1448.webp 1448w"
+    },
+    {
+      "original": "/images/ciento-dieciocho/23_118_product_design.png",
+      "originalWidth": 1448,
+      "originalHeight": 1086,
+      "originalBytes": 1567844,
+      "variants": [
+        {
+          "src": "/images/optimized/ciento-dieciocho/23_118_product_design-1280.webp",
+          "width": 1280,
+          "height": 960,
+          "bytes": 37552
+        },
+        {
+          "src": "/images/optimized/ciento-dieciocho/23_118_product_design-1448.webp",
+          "width": 1448,
+          "height": 1086,
+          "bytes": 43868
+        }
+      ],
+      "mainVariant": "/images/optimized/ciento-dieciocho/23_118_product_design-1448.webp",
+      "srcset": "/images/optimized/ciento-dieciocho/23_118_product_design-1280.webp 1280w, /images/optimized/ciento-dieciocho/23_118_product_design-1448.webp 1448w"
+    },
+    {
+      "original": "/images/ciento-dieciocho/24_118_product_design.png",
+      "originalWidth": 1448,
+      "originalHeight": 1086,
+      "originalBytes": 1750156,
+      "variants": [
+        {
+          "src": "/images/optimized/ciento-dieciocho/24_118_product_design-1280.webp",
+          "width": 1280,
+          "height": 960,
+          "bytes": 59730
+        },
+        {
+          "src": "/images/optimized/ciento-dieciocho/24_118_product_design-1448.webp",
+          "width": 1448,
+          "height": 1086,
+          "bytes": 71200
+        }
+      ],
+      "mainVariant": "/images/optimized/ciento-dieciocho/24_118_product_design-1448.webp",
+      "srcset": "/images/optimized/ciento-dieciocho/24_118_product_design-1280.webp 1280w, /images/optimized/ciento-dieciocho/24_118_product_design-1448.webp 1448w"
+    },
+    {
+      "original": "/images/ciento-dieciocho/25_118_product_design.png",
+      "originalWidth": 1448,
+      "originalHeight": 1086,
+      "originalBytes": 1482961,
+      "variants": [
+        {
+          "src": "/images/optimized/ciento-dieciocho/25_118_product_design-1280.webp",
+          "width": 1280,
+          "height": 960,
+          "bytes": 37654
+        },
+        {
+          "src": "/images/optimized/ciento-dieciocho/25_118_product_design-1448.webp",
+          "width": 1448,
+          "height": 1086,
+          "bytes": 43596
+        }
+      ],
+      "mainVariant": "/images/optimized/ciento-dieciocho/25_118_product_design-1448.webp",
+      "srcset": "/images/optimized/ciento-dieciocho/25_118_product_design-1280.webp 1280w, /images/optimized/ciento-dieciocho/25_118_product_design-1448.webp 1448w"
+    },
+    {
+      "original": "/images/ciento-dieciocho/26_118_product_design.png",
+      "originalWidth": 1448,
+      "originalHeight": 1086,
+      "originalBytes": 1642275,
+      "variants": [
+        {
+          "src": "/images/optimized/ciento-dieciocho/26_118_product_design-1280.webp",
+          "width": 1280,
+          "height": 960,
+          "bytes": 37622
+        },
+        {
+          "src": "/images/optimized/ciento-dieciocho/26_118_product_design-1448.webp",
+          "width": 1448,
+          "height": 1086,
+          "bytes": 45064
+        }
+      ],
+      "mainVariant": "/images/optimized/ciento-dieciocho/26_118_product_design-1448.webp",
+      "srcset": "/images/optimized/ciento-dieciocho/26_118_product_design-1280.webp 1280w, /images/optimized/ciento-dieciocho/26_118_product_design-1448.webp 1448w"
+    },
+    {
+      "original": "/images/ciento-dieciocho/27_118_product_design.png",
+      "originalWidth": 1448,
+      "originalHeight": 1086,
+      "originalBytes": 1482252,
+      "variants": [
+        {
+          "src": "/images/optimized/ciento-dieciocho/27_118_product_design-1280.webp",
+          "width": 1280,
+          "height": 960,
+          "bytes": 34344
+        },
+        {
+          "src": "/images/optimized/ciento-dieciocho/27_118_product_design-1448.webp",
+          "width": 1448,
+          "height": 1086,
+          "bytes": 41848
+        }
+      ],
+      "mainVariant": "/images/optimized/ciento-dieciocho/27_118_product_design-1448.webp",
+      "srcset": "/images/optimized/ciento-dieciocho/27_118_product_design-1280.webp 1280w, /images/optimized/ciento-dieciocho/27_118_product_design-1448.webp 1448w"
+    },
+    {
+      "original": "/images/ciento-dieciocho/28_118_product_design.png",
+      "originalWidth": 1448,
+      "originalHeight": 1086,
+      "originalBytes": 1688850,
+      "variants": [
+        {
+          "src": "/images/optimized/ciento-dieciocho/28_118_product_design-1280.webp",
+          "width": 1280,
+          "height": 960,
+          "bytes": 55362
+        },
+        {
+          "src": "/images/optimized/ciento-dieciocho/28_118_product_design-1448.webp",
+          "width": 1448,
+          "height": 1086,
+          "bytes": 64528
+        }
+      ],
+      "mainVariant": "/images/optimized/ciento-dieciocho/28_118_product_design-1448.webp",
+      "srcset": "/images/optimized/ciento-dieciocho/28_118_product_design-1280.webp 1280w, /images/optimized/ciento-dieciocho/28_118_product_design-1448.webp 1448w"
+    },
+    {
+      "original": "/images/ciento-dieciocho/29_118_product_design.png",
+      "originalWidth": 1729,
+      "originalHeight": 910,
+      "originalBytes": 1765700,
+      "variants": [
+        {
+          "src": "/images/optimized/ciento-dieciocho/29_118_product_design-1280.webp",
+          "width": 1280,
+          "height": 674,
+          "bytes": 44762
+        },
+        {
+          "src": "/images/optimized/ciento-dieciocho/29_118_product_design-1729.webp",
+          "width": 1729,
+          "height": 910,
+          "bytes": 67618
+        }
+      ],
+      "mainVariant": "/images/optimized/ciento-dieciocho/29_118_product_design-1729.webp",
+      "srcset": "/images/optimized/ciento-dieciocho/29_118_product_design-1280.webp 1280w, /images/optimized/ciento-dieciocho/29_118_product_design-1729.webp 1729w"
+    },
+    {
+      "original": "/images/ciento-dieciocho/3_118_product_design.png",
+      "originalWidth": 1822,
+      "originalHeight": 863,
+      "originalBytes": 1290108,
+      "variants": [
+        {
+          "src": "/images/optimized/ciento-dieciocho/3_118_product_design-1280.webp",
+          "width": 1280,
+          "height": 606,
+          "bytes": 30250
+        },
+        {
+          "src": "/images/optimized/ciento-dieciocho/3_118_product_design-1822.webp",
+          "width": 1822,
+          "height": 863,
+          "bytes": 47972
+        }
+      ],
+      "mainVariant": "/images/optimized/ciento-dieciocho/3_118_product_design-1822.webp",
+      "srcset": "/images/optimized/ciento-dieciocho/3_118_product_design-1280.webp 1280w, /images/optimized/ciento-dieciocho/3_118_product_design-1822.webp 1822w"
+    },
+    {
+      "original": "/images/ciento-dieciocho/30_118_product_design.png",
+      "originalWidth": 1738,
+      "originalHeight": 905,
+      "originalBytes": 1174186,
+      "variants": [
+        {
+          "src": "/images/optimized/ciento-dieciocho/30_118_product_design-1280.webp",
+          "width": 1280,
+          "height": 667,
+          "bytes": 32476
+        },
+        {
+          "src": "/images/optimized/ciento-dieciocho/30_118_product_design-1738.webp",
+          "width": 1738,
+          "height": 905,
+          "bytes": 47816
+        }
+      ],
+      "mainVariant": "/images/optimized/ciento-dieciocho/30_118_product_design-1738.webp",
+      "srcset": "/images/optimized/ciento-dieciocho/30_118_product_design-1280.webp 1280w, /images/optimized/ciento-dieciocho/30_118_product_design-1738.webp 1738w"
+    },
+    {
+      "original": "/images/ciento-dieciocho/31_118_product_design.png",
+      "originalWidth": 1738,
+      "originalHeight": 905,
+      "originalBytes": 997031,
+      "variants": [
+        {
+          "src": "/images/optimized/ciento-dieciocho/31_118_product_design-1280.webp",
+          "width": 1280,
+          "height": 667,
+          "bytes": 14904
+        },
+        {
+          "src": "/images/optimized/ciento-dieciocho/31_118_product_design-1738.webp",
+          "width": 1738,
+          "height": 905,
+          "bytes": 22410
+        }
+      ],
+      "mainVariant": "/images/optimized/ciento-dieciocho/31_118_product_design-1738.webp",
+      "srcset": "/images/optimized/ciento-dieciocho/31_118_product_design-1280.webp 1280w, /images/optimized/ciento-dieciocho/31_118_product_design-1738.webp 1738w"
+    },
+    {
+      "original": "/images/ciento-dieciocho/4_118_product_design.png",
+      "originalWidth": 1822,
+      "originalHeight": 863,
+      "originalBytes": 1357217,
+      "variants": [
+        {
+          "src": "/images/optimized/ciento-dieciocho/4_118_product_design-1280.webp",
+          "width": 1280,
+          "height": 606,
+          "bytes": 33086
+        },
+        {
+          "src": "/images/optimized/ciento-dieciocho/4_118_product_design-1822.webp",
+          "width": 1822,
+          "height": 863,
+          "bytes": 50162
+        }
+      ],
+      "mainVariant": "/images/optimized/ciento-dieciocho/4_118_product_design-1822.webp",
+      "srcset": "/images/optimized/ciento-dieciocho/4_118_product_design-1280.webp 1280w, /images/optimized/ciento-dieciocho/4_118_product_design-1822.webp 1822w"
+    },
+    {
+      "original": "/images/ciento-dieciocho/5_118_product_design.png",
+      "originalWidth": 1822,
+      "originalHeight": 863,
+      "originalBytes": 1357121,
+      "variants": [
+        {
+          "src": "/images/optimized/ciento-dieciocho/5_118_product_design-1280.webp",
+          "width": 1280,
+          "height": 606,
+          "bytes": 20062
+        },
+        {
+          "src": "/images/optimized/ciento-dieciocho/5_118_product_design-1822.webp",
+          "width": 1822,
+          "height": 863,
+          "bytes": 30638
+        }
+      ],
+      "mainVariant": "/images/optimized/ciento-dieciocho/5_118_product_design-1822.webp",
+      "srcset": "/images/optimized/ciento-dieciocho/5_118_product_design-1280.webp 1280w, /images/optimized/ciento-dieciocho/5_118_product_design-1822.webp 1822w"
+    },
+    {
+      "original": "/images/ciento-dieciocho/6_118_product_design.png",
+      "originalWidth": 1822,
+      "originalHeight": 863,
+      "originalBytes": 1512320,
+      "variants": [
+        {
+          "src": "/images/optimized/ciento-dieciocho/6_118_product_design-1280.webp",
+          "width": 1280,
+          "height": 606,
+          "bytes": 30266
+        },
+        {
+          "src": "/images/optimized/ciento-dieciocho/6_118_product_design-1822.webp",
+          "width": 1822,
+          "height": 863,
+          "bytes": 46260
+        }
+      ],
+      "mainVariant": "/images/optimized/ciento-dieciocho/6_118_product_design-1822.webp",
+      "srcset": "/images/optimized/ciento-dieciocho/6_118_product_design-1280.webp 1280w, /images/optimized/ciento-dieciocho/6_118_product_design-1822.webp 1822w"
+    },
+    {
+      "original": "/images/ciento-dieciocho/7_118_product_design.png",
+      "originalWidth": 1822,
+      "originalHeight": 863,
+      "originalBytes": 1500102,
+      "variants": [
+        {
+          "src": "/images/optimized/ciento-dieciocho/7_118_product_design-1280.webp",
+          "width": 1280,
+          "height": 606,
+          "bytes": 31524
+        },
+        {
+          "src": "/images/optimized/ciento-dieciocho/7_118_product_design-1822.webp",
+          "width": 1822,
+          "height": 863,
+          "bytes": 50658
+        }
+      ],
+      "mainVariant": "/images/optimized/ciento-dieciocho/7_118_product_design-1822.webp",
+      "srcset": "/images/optimized/ciento-dieciocho/7_118_product_design-1280.webp 1280w, /images/optimized/ciento-dieciocho/7_118_product_design-1822.webp 1822w"
+    },
+    {
+      "original": "/images/ciento-dieciocho/8_118_product_design.png",
+      "originalWidth": 1822,
+      "originalHeight": 863,
+      "originalBytes": 1484706,
+      "variants": [
+        {
+          "src": "/images/optimized/ciento-dieciocho/8_118_product_design-1280.webp",
+          "width": 1280,
+          "height": 606,
+          "bytes": 25348
+        },
+        {
+          "src": "/images/optimized/ciento-dieciocho/8_118_product_design-1822.webp",
+          "width": 1822,
+          "height": 863,
+          "bytes": 42478
+        }
+      ],
+      "mainVariant": "/images/optimized/ciento-dieciocho/8_118_product_design-1822.webp",
+      "srcset": "/images/optimized/ciento-dieciocho/8_118_product_design-1280.webp 1280w, /images/optimized/ciento-dieciocho/8_118_product_design-1822.webp 1822w"
+    },
+    {
+      "original": "/images/ciento-dieciocho/9_118_product_design.png",
+      "originalWidth": 1822,
+      "originalHeight": 863,
+      "originalBytes": 1685389,
+      "variants": [
+        {
+          "src": "/images/optimized/ciento-dieciocho/9_118_product_design-1280.webp",
+          "width": 1280,
+          "height": 606,
+          "bytes": 19032
+        },
+        {
+          "src": "/images/optimized/ciento-dieciocho/9_118_product_design-1822.webp",
+          "width": 1822,
+          "height": 863,
+          "bytes": 34698
+        }
+      ],
+      "mainVariant": "/images/optimized/ciento-dieciocho/9_118_product_design-1822.webp",
+      "srcset": "/images/optimized/ciento-dieciocho/9_118_product_design-1280.webp 1280w, /images/optimized/ciento-dieciocho/9_118_product_design-1822.webp 1822w"
+    },
+    {
+      "original": "/images/donuts/1_donuts_web_design.jpg.png",
+      "originalWidth": 1920,
+      "originalHeight": 1080,
+      "originalBytes": 3033070,
+      "variants": [
+        {
+          "src": "/images/optimized/donuts/1_donuts_web_design-1280.webp",
+          "width": 1280,
+          "height": 720,
+          "bytes": 79948
+        },
+        {
+          "src": "/images/optimized/donuts/1_donuts_web_design-1920.webp",
+          "width": 1920,
+          "height": 1080,
+          "bytes": 191350
+        }
+      ],
+      "mainVariant": "/images/optimized/donuts/1_donuts_web_design-1920.webp",
+      "srcset": "/images/optimized/donuts/1_donuts_web_design-1280.webp 1280w, /images/optimized/donuts/1_donuts_web_design-1920.webp 1920w"
+    },
+    {
+      "original": "/images/donuts/10_donuts_web_design_portada.jpg",
+      "originalWidth": 4000,
+      "originalHeight": 3000,
+      "originalBytes": 2292768,
+      "variants": [
+        {
+          "src": "/images/optimized/donuts/10_donuts_web_design_portada-1280.webp",
+          "width": 1280,
+          "height": 960,
+          "bytes": 238082
+        },
+        {
+          "src": "/images/optimized/donuts/10_donuts_web_design_portada-1920.webp",
+          "width": 1920,
+          "height": 1440,
+          "bytes": 617046
+        },
+        {
+          "src": "/images/optimized/donuts/10_donuts_web_design_portada-2560.webp",
+          "width": 2560,
+          "height": 1920,
+          "bytes": 1258158
+        }
+      ],
+      "mainVariant": "/images/optimized/donuts/10_donuts_web_design_portada-2560.webp",
+      "srcset": "/images/optimized/donuts/10_donuts_web_design_portada-1280.webp 1280w, /images/optimized/donuts/10_donuts_web_design_portada-1920.webp 1920w, /images/optimized/donuts/10_donuts_web_design_portada-2560.webp 2560w"
+    },
+    {
+      "original": "/images/donuts/2_donuts_web_design.jpg.png",
+      "originalWidth": 1920,
+      "originalHeight": 1080,
+      "originalBytes": 3609248,
+      "variants": [
+        {
+          "src": "/images/optimized/donuts/2_donuts_web_design-1280.webp",
+          "width": 1280,
+          "height": 720,
+          "bytes": 117044
+        },
+        {
+          "src": "/images/optimized/donuts/2_donuts_web_design-1920.webp",
+          "width": 1920,
+          "height": 1080,
+          "bytes": 292894
+        }
+      ],
+      "mainVariant": "/images/optimized/donuts/2_donuts_web_design-1920.webp",
+      "srcset": "/images/optimized/donuts/2_donuts_web_design-1280.webp 1280w, /images/optimized/donuts/2_donuts_web_design-1920.webp 1920w"
+    },
+    {
+      "original": "/images/donuts/3_donuts_web_design.jpg.png",
+      "originalWidth": 1920,
+      "originalHeight": 1080,
+      "originalBytes": 790133,
+      "variants": [
+        {
+          "src": "/images/optimized/donuts/3_donuts_web_design-1280.webp",
+          "width": 1280,
+          "height": 720,
+          "bytes": 101322
+        },
+        {
+          "src": "/images/optimized/donuts/3_donuts_web_design-1920.webp",
+          "width": 1920,
+          "height": 1080,
+          "bytes": 294876
+        }
+      ],
+      "mainVariant": "/images/optimized/donuts/3_donuts_web_design-1920.webp",
+      "srcset": "/images/optimized/donuts/3_donuts_web_design-1280.webp 1280w, /images/optimized/donuts/3_donuts_web_design-1920.webp 1920w"
+    },
+    {
+      "original": "/images/donuts/4_donuts_web_design.jpg.png",
+      "originalWidth": 1920,
+      "originalHeight": 1080,
+      "originalBytes": 784582,
+      "variants": [
+        {
+          "src": "/images/optimized/donuts/4_donuts_web_design-1280.webp",
+          "width": 1280,
+          "height": 720,
+          "bytes": 150702
+        },
+        {
+          "src": "/images/optimized/donuts/4_donuts_web_design-1920.webp",
+          "width": 1920,
+          "height": 1080,
+          "bytes": 360796
+        }
+      ],
+      "mainVariant": "/images/optimized/donuts/4_donuts_web_design-1920.webp",
+      "srcset": "/images/optimized/donuts/4_donuts_web_design-1280.webp 1280w, /images/optimized/donuts/4_donuts_web_design-1920.webp 1920w"
+    },
+    {
+      "original": "/images/donuts/5_donuts_web_design.jpg.png",
+      "originalWidth": 1920,
+      "originalHeight": 1080,
+      "originalBytes": 780735,
+      "variants": [
+        {
+          "src": "/images/optimized/donuts/5_donuts_web_design-1280.webp",
+          "width": 1280,
+          "height": 720,
+          "bytes": 94666
+        },
+        {
+          "src": "/images/optimized/donuts/5_donuts_web_design-1920.webp",
+          "width": 1920,
+          "height": 1080,
+          "bytes": 302726
+        }
+      ],
+      "mainVariant": "/images/optimized/donuts/5_donuts_web_design-1920.webp",
+      "srcset": "/images/optimized/donuts/5_donuts_web_design-1280.webp 1280w, /images/optimized/donuts/5_donuts_web_design-1920.webp 1920w"
+    },
+    {
+      "original": "/images/donuts/6_donuts_web_design.jpg.png",
+      "originalWidth": 1920,
+      "originalHeight": 1080,
+      "originalBytes": 782188,
+      "variants": [
+        {
+          "src": "/images/optimized/donuts/6_donuts_web_design-1280.webp",
+          "width": 1280,
+          "height": 720,
+          "bytes": 108900
+        },
+        {
+          "src": "/images/optimized/donuts/6_donuts_web_design-1920.webp",
+          "width": 1920,
+          "height": 1080,
+          "bytes": 311798
+        }
+      ],
+      "mainVariant": "/images/optimized/donuts/6_donuts_web_design-1920.webp",
+      "srcset": "/images/optimized/donuts/6_donuts_web_design-1280.webp 1280w, /images/optimized/donuts/6_donuts_web_design-1920.webp 1920w"
+    },
+    {
+      "original": "/images/donuts/7_donuts_web_design.jpg.png",
+      "originalWidth": 1920,
+      "originalHeight": 2621,
+      "originalBytes": 2398914,
+      "variants": [
+        {
+          "src": "/images/optimized/donuts/7_donuts_web_design-1280.webp",
+          "width": 938,
+          "height": 1280,
+          "bytes": 212106
+        },
+        {
+          "src": "/images/optimized/donuts/7_donuts_web_design-1920.webp",
+          "width": 1406,
+          "height": 1920,
+          "bytes": 516994
+        },
+        {
+          "src": "/images/optimized/donuts/7_donuts_web_design-2560.webp",
+          "width": 1875,
+          "height": 2560,
+          "bytes": 876694
+        }
+      ],
+      "mainVariant": "/images/optimized/donuts/7_donuts_web_design-2560.webp",
+      "srcset": "/images/optimized/donuts/7_donuts_web_design-1280.webp 938w, /images/optimized/donuts/7_donuts_web_design-1920.webp 1406w, /images/optimized/donuts/7_donuts_web_design-2560.webp 1875w"
+    },
+    {
+      "original": "/images/donuts/8_donuts_web_design.jpg.jpg",
+      "originalWidth": 1920,
+      "originalHeight": 3232,
+      "originalBytes": 4392662,
+      "variants": [
+        {
+          "src": "/images/optimized/donuts/8_donuts_web_design-1280.webp",
+          "width": 760,
+          "height": 1280,
+          "bytes": 124974
+        },
+        {
+          "src": "/images/optimized/donuts/8_donuts_web_design-1920.webp",
+          "width": 1141,
+          "height": 1920,
+          "bytes": 271974
+        },
+        {
+          "src": "/images/optimized/donuts/8_donuts_web_design-2560.webp",
+          "width": 1521,
+          "height": 2560,
+          "bytes": 451514
+        }
+      ],
+      "mainVariant": "/images/optimized/donuts/8_donuts_web_design-2560.webp",
+      "srcset": "/images/optimized/donuts/8_donuts_web_design-1280.webp 760w, /images/optimized/donuts/8_donuts_web_design-1920.webp 1141w, /images/optimized/donuts/8_donuts_web_design-2560.webp 1521w"
+    },
+    {
+      "original": "/images/donuts/9_donuts_web_design.jpg",
+      "originalWidth": 1920,
+      "originalHeight": 1886,
+      "originalBytes": 2775632,
+      "variants": [
+        {
+          "src": "/images/optimized/donuts/9_donuts_web_design-1280.webp",
+          "width": 1280,
+          "height": 1257,
+          "bytes": 226686
+        },
+        {
+          "src": "/images/optimized/donuts/9_donuts_web_design-1920.webp",
+          "width": 1920,
+          "height": 1886,
+          "bytes": 436822
+        }
+      ],
+      "mainVariant": "/images/optimized/donuts/9_donuts_web_design-1920.webp",
+      "srcset": "/images/optimized/donuts/9_donuts_web_design-1280.webp 1280w, /images/optimized/donuts/9_donuts_web_design-1920.webp 1920w"
+    },
+    {
+      "original": "/images/hero-portrait.png",
+      "originalWidth": 1500,
+      "originalHeight": 1875,
+      "originalBytes": 1899603,
+      "variants": [
+        {
+          "src": "/images/optimized/hero-portrait-1280.webp",
+          "width": 1024,
+          "height": 1280,
+          "bytes": 117286
+        },
+        {
+          "src": "/images/optimized/hero-portrait-1875.webp",
+          "width": 1500,
+          "height": 1875,
+          "bytes": 249332
+        }
+      ],
+      "mainVariant": "/images/optimized/hero-portrait-1875.webp",
+      "srcset": "/images/optimized/hero-portrait-1280.webp 1024w, /images/optimized/hero-portrait-1875.webp 1500w"
+    },
+    {
+      "original": "/images/hero/hero-background.png",
+      "originalWidth": 1672,
+      "originalHeight": 941,
+      "originalBytes": 2101883,
+      "variants": [
+        {
+          "src": "/images/optimized/hero/hero-background-1280.webp",
+          "width": 1280,
+          "height": 720,
+          "bytes": 112086
+        },
+        {
+          "src": "/images/optimized/hero/hero-background-1672.webp",
+          "width": 1672,
+          "height": 941,
+          "bytes": 180956
+        }
+      ],
+      "mainVariant": "/images/optimized/hero/hero-background-1672.webp",
+      "srcset": "/images/optimized/hero/hero-background-1280.webp 1280w, /images/optimized/hero/hero-background-1672.webp 1672w"
+    },
+    {
+      "original": "/images/keo/1_keo_product_design.png",
+      "originalWidth": 1555,
+      "originalHeight": 1011,
+      "originalBytes": 1711672,
+      "variants": [
+        {
+          "src": "/images/optimized/keo/1_keo_product_design-1280.webp",
+          "width": 1280,
+          "height": 832,
+          "bytes": 44748
+        },
+        {
+          "src": "/images/optimized/keo/1_keo_product_design-1555.webp",
+          "width": 1555,
+          "height": 1011,
+          "bytes": 58878
+        }
+      ],
+      "mainVariant": "/images/optimized/keo/1_keo_product_design-1555.webp",
+      "srcset": "/images/optimized/keo/1_keo_product_design-1280.webp 1280w, /images/optimized/keo/1_keo_product_design-1555.webp 1555w"
+    },
+    {
+      "original": "/images/keo/10_keo_product_design.png",
+      "originalWidth": 1729,
+      "originalHeight": 910,
+      "originalBytes": 1338466,
+      "variants": [
+        {
+          "src": "/images/optimized/keo/10_keo_product_design-1280.webp",
+          "width": 1280,
+          "height": 674,
+          "bytes": 31566
+        },
+        {
+          "src": "/images/optimized/keo/10_keo_product_design-1729.webp",
+          "width": 1729,
+          "height": 910,
+          "bytes": 46224
+        }
+      ],
+      "mainVariant": "/images/optimized/keo/10_keo_product_design-1729.webp",
+      "srcset": "/images/optimized/keo/10_keo_product_design-1280.webp 1280w, /images/optimized/keo/10_keo_product_design-1729.webp 1729w"
+    },
+    {
+      "original": "/images/keo/11_keo_product_design.png",
+      "originalWidth": 1729,
+      "originalHeight": 910,
+      "originalBytes": 1163559,
+      "variants": [
+        {
+          "src": "/images/optimized/keo/11_keo_product_design-1280.webp",
+          "width": 1280,
+          "height": 674,
+          "bytes": 23628
+        },
+        {
+          "src": "/images/optimized/keo/11_keo_product_design-1729.webp",
+          "width": 1729,
+          "height": 910,
+          "bytes": 34502
+        }
+      ],
+      "mainVariant": "/images/optimized/keo/11_keo_product_design-1729.webp",
+      "srcset": "/images/optimized/keo/11_keo_product_design-1280.webp 1280w, /images/optimized/keo/11_keo_product_design-1729.webp 1729w"
+    },
+    {
+      "original": "/images/keo/12_keo_product_design.png",
+      "originalWidth": 1729,
+      "originalHeight": 910,
+      "originalBytes": 1214420,
+      "variants": [
+        {
+          "src": "/images/optimized/keo/12_keo_product_design-1280.webp",
+          "width": 1280,
+          "height": 674,
+          "bytes": 31514
+        },
+        {
+          "src": "/images/optimized/keo/12_keo_product_design-1729.webp",
+          "width": 1729,
+          "height": 910,
+          "bytes": 46256
+        }
+      ],
+      "mainVariant": "/images/optimized/keo/12_keo_product_design-1729.webp",
+      "srcset": "/images/optimized/keo/12_keo_product_design-1280.webp 1280w, /images/optimized/keo/12_keo_product_design-1729.webp 1729w"
+    },
+    {
+      "original": "/images/keo/13_keo_product_design.png",
+      "originalWidth": 1729,
+      "originalHeight": 910,
+      "originalBytes": 1389199,
+      "variants": [
+        {
+          "src": "/images/optimized/keo/13_keo_product_design-1280.webp",
+          "width": 1280,
+          "height": 674,
+          "bytes": 36374
+        },
+        {
+          "src": "/images/optimized/keo/13_keo_product_design-1729.webp",
+          "width": 1729,
+          "height": 910,
+          "bytes": 53444
+        }
+      ],
+      "mainVariant": "/images/optimized/keo/13_keo_product_design-1729.webp",
+      "srcset": "/images/optimized/keo/13_keo_product_design-1280.webp 1280w, /images/optimized/keo/13_keo_product_design-1729.webp 1729w"
+    },
+    {
+      "original": "/images/keo/14_keo_product_design.png",
+      "originalWidth": 1729,
+      "originalHeight": 910,
+      "originalBytes": 1658595,
+      "variants": [
+        {
+          "src": "/images/optimized/keo/14_keo_product_design-1280.webp",
+          "width": 1280,
+          "height": 674,
+          "bytes": 42580
+        },
+        {
+          "src": "/images/optimized/keo/14_keo_product_design-1729.webp",
+          "width": 1729,
+          "height": 910,
+          "bytes": 61964
+        }
+      ],
+      "mainVariant": "/images/optimized/keo/14_keo_product_design-1729.webp",
+      "srcset": "/images/optimized/keo/14_keo_product_design-1280.webp 1280w, /images/optimized/keo/14_keo_product_design-1729.webp 1729w"
+    },
+    {
+      "original": "/images/keo/15_keo_product_design.png",
+      "originalWidth": 1729,
+      "originalHeight": 910,
+      "originalBytes": 1300778,
+      "variants": [
+        {
+          "src": "/images/optimized/keo/15_keo_product_design-1280.webp",
+          "width": 1280,
+          "height": 674,
+          "bytes": 48568
+        },
+        {
+          "src": "/images/optimized/keo/15_keo_product_design-1729.webp",
+          "width": 1729,
+          "height": 910,
+          "bytes": 72500
+        }
+      ],
+      "mainVariant": "/images/optimized/keo/15_keo_product_design-1729.webp",
+      "srcset": "/images/optimized/keo/15_keo_product_design-1280.webp 1280w, /images/optimized/keo/15_keo_product_design-1729.webp 1729w"
+    },
+    {
+      "original": "/images/keo/16_keo_product_design.png",
+      "originalWidth": 1729,
+      "originalHeight": 910,
+      "originalBytes": 2205975,
+      "variants": [
+        {
+          "src": "/images/optimized/keo/16_keo_product_design-1280.webp",
+          "width": 1280,
+          "height": 674,
+          "bytes": 138052
+        },
+        {
+          "src": "/images/optimized/keo/16_keo_product_design-1729.webp",
+          "width": 1729,
+          "height": 910,
+          "bytes": 206112
+        }
+      ],
+      "mainVariant": "/images/optimized/keo/16_keo_product_design-1729.webp",
+      "srcset": "/images/optimized/keo/16_keo_product_design-1280.webp 1280w, /images/optimized/keo/16_keo_product_design-1729.webp 1729w"
+    },
+    {
+      "original": "/images/keo/17_keo_product_design.png",
+      "originalWidth": 1729,
+      "originalHeight": 910,
+      "originalBytes": 1844911,
+      "variants": [
+        {
+          "src": "/images/optimized/keo/17_keo_product_design-1280.webp",
+          "width": 1280,
+          "height": 674,
+          "bytes": 61110
+        },
+        {
+          "src": "/images/optimized/keo/17_keo_product_design-1729.webp",
+          "width": 1729,
+          "height": 910,
+          "bytes": 88200
+        }
+      ],
+      "mainVariant": "/images/optimized/keo/17_keo_product_design-1729.webp",
+      "srcset": "/images/optimized/keo/17_keo_product_design-1280.webp 1280w, /images/optimized/keo/17_keo_product_design-1729.webp 1729w"
+    },
+    {
+      "original": "/images/keo/18_keo_product_design.png",
+      "originalWidth": 1729,
+      "originalHeight": 910,
+      "originalBytes": 1959248,
+      "variants": [
+        {
+          "src": "/images/optimized/keo/18_keo_product_design-1280.webp",
+          "width": 1280,
+          "height": 674,
+          "bytes": 64166
+        },
+        {
+          "src": "/images/optimized/keo/18_keo_product_design-1729.webp",
+          "width": 1729,
+          "height": 910,
+          "bytes": 95098
+        }
+      ],
+      "mainVariant": "/images/optimized/keo/18_keo_product_design-1729.webp",
+      "srcset": "/images/optimized/keo/18_keo_product_design-1280.webp 1280w, /images/optimized/keo/18_keo_product_design-1729.webp 1729w"
+    },
+    {
+      "original": "/images/keo/19_keo_product_design.png",
+      "originalWidth": 1729,
+      "originalHeight": 910,
+      "originalBytes": 1442786,
+      "variants": [
+        {
+          "src": "/images/optimized/keo/19_keo_product_design-1280.webp",
+          "width": 1280,
+          "height": 674,
+          "bytes": 53224
+        },
+        {
+          "src": "/images/optimized/keo/19_keo_product_design-1729.webp",
+          "width": 1729,
+          "height": 910,
+          "bytes": 78884
+        }
+      ],
+      "mainVariant": "/images/optimized/keo/19_keo_product_design-1729.webp",
+      "srcset": "/images/optimized/keo/19_keo_product_design-1280.webp 1280w, /images/optimized/keo/19_keo_product_design-1729.webp 1729w"
+    },
+    {
+      "original": "/images/keo/2_keo_product_design.png",
+      "originalWidth": 1536,
+      "originalHeight": 1024,
+      "originalBytes": 1840855,
+      "variants": [
+        {
+          "src": "/images/optimized/keo/2_keo_product_design-1280.webp",
+          "width": 1280,
+          "height": 853,
+          "bytes": 34504
+        },
+        {
+          "src": "/images/optimized/keo/2_keo_product_design-1536.webp",
+          "width": 1536,
+          "height": 1024,
+          "bytes": 43670
+        }
+      ],
+      "mainVariant": "/images/optimized/keo/2_keo_product_design-1536.webp",
+      "srcset": "/images/optimized/keo/2_keo_product_design-1280.webp 1280w, /images/optimized/keo/2_keo_product_design-1536.webp 1536w"
+    },
+    {
+      "original": "/images/keo/20_keo_product_design.png",
+      "originalWidth": 1448,
+      "originalHeight": 1086,
+      "originalBytes": 2128418,
+      "variants": [
+        {
+          "src": "/images/optimized/keo/20_keo_product_design-1280.webp",
+          "width": 1280,
+          "height": 960,
+          "bytes": 101004
+        },
+        {
+          "src": "/images/optimized/keo/20_keo_product_design-1448.webp",
+          "width": 1448,
+          "height": 1086,
+          "bytes": 117412
+        }
+      ],
+      "mainVariant": "/images/optimized/keo/20_keo_product_design-1448.webp",
+      "srcset": "/images/optimized/keo/20_keo_product_design-1280.webp 1280w, /images/optimized/keo/20_keo_product_design-1448.webp 1448w"
+    },
+    {
+      "original": "/images/keo/3_keo_product_design.png",
+      "originalWidth": 1510,
+      "originalHeight": 1042,
+      "originalBytes": 1521975,
+      "variants": [
+        {
+          "src": "/images/optimized/keo/3_keo_product_design-1280.webp",
+          "width": 1280,
+          "height": 883,
+          "bytes": 30582
+        },
+        {
+          "src": "/images/optimized/keo/3_keo_product_design-1510.webp",
+          "width": 1510,
+          "height": 1042,
+          "bytes": 35302
+        }
+      ],
+      "mainVariant": "/images/optimized/keo/3_keo_product_design-1510.webp",
+      "srcset": "/images/optimized/keo/3_keo_product_design-1280.webp 1280w, /images/optimized/keo/3_keo_product_design-1510.webp 1510w"
+    },
+    {
+      "original": "/images/keo/4_keo_product_design.png",
+      "originalWidth": 1519,
+      "originalHeight": 1036,
+      "originalBytes": 1691002,
+      "variants": [
+        {
+          "src": "/images/optimized/keo/4_keo_product_design-1280.webp",
+          "width": 1280,
+          "height": 873,
+          "bytes": 48318
+        },
+        {
+          "src": "/images/optimized/keo/4_keo_product_design-1519.webp",
+          "width": 1519,
+          "height": 1036,
+          "bytes": 60508
+        }
+      ],
+      "mainVariant": "/images/optimized/keo/4_keo_product_design-1519.webp",
+      "srcset": "/images/optimized/keo/4_keo_product_design-1280.webp 1280w, /images/optimized/keo/4_keo_product_design-1519.webp 1519w"
+    },
+    {
+      "original": "/images/keo/5_keo_product_design.png",
+      "originalWidth": 1619,
+      "originalHeight": 971,
+      "originalBytes": 1329043,
+      "variants": [
+        {
+          "src": "/images/optimized/keo/5_keo_product_design-1280.webp",
+          "width": 1280,
+          "height": 768,
+          "bytes": 18894
+        },
+        {
+          "src": "/images/optimized/keo/5_keo_product_design-1619.webp",
+          "width": 1619,
+          "height": 971,
+          "bytes": 25648
+        }
+      ],
+      "mainVariant": "/images/optimized/keo/5_keo_product_design-1619.webp",
+      "srcset": "/images/optimized/keo/5_keo_product_design-1280.webp 1280w, /images/optimized/keo/5_keo_product_design-1619.webp 1619w"
+    },
+    {
+      "original": "/images/keo/6_keo_product_design.png",
+      "originalWidth": 1619,
+      "originalHeight": 971,
+      "originalBytes": 1507464,
+      "variants": [
+        {
+          "src": "/images/optimized/keo/6_keo_product_design-1280.webp",
+          "width": 1280,
+          "height": 768,
+          "bytes": 22576
+        },
+        {
+          "src": "/images/optimized/keo/6_keo_product_design-1619.webp",
+          "width": 1619,
+          "height": 971,
+          "bytes": 31920
+        }
+      ],
+      "mainVariant": "/images/optimized/keo/6_keo_product_design-1619.webp",
+      "srcset": "/images/optimized/keo/6_keo_product_design-1280.webp 1280w, /images/optimized/keo/6_keo_product_design-1619.webp 1619w"
+    },
+    {
+      "original": "/images/keo/7_keo_product_design.png",
+      "originalWidth": 1536,
+      "originalHeight": 1024,
+      "originalBytes": 1908448,
+      "variants": [
+        {
+          "src": "/images/optimized/keo/7_keo_product_design-1280.webp",
+          "width": 1280,
+          "height": 853,
+          "bytes": 43398
+        },
+        {
+          "src": "/images/optimized/keo/7_keo_product_design-1536.webp",
+          "width": 1536,
+          "height": 1024,
+          "bytes": 55668
+        }
+      ],
+      "mainVariant": "/images/optimized/keo/7_keo_product_design-1536.webp",
+      "srcset": "/images/optimized/keo/7_keo_product_design-1280.webp 1280w, /images/optimized/keo/7_keo_product_design-1536.webp 1536w"
+    },
+    {
+      "original": "/images/keo/8_keo_product_design.png",
+      "originalWidth": 1536,
+      "originalHeight": 1024,
+      "originalBytes": 1903283,
+      "variants": [
+        {
+          "src": "/images/optimized/keo/8_keo_product_design-1280.webp",
+          "width": 1280,
+          "height": 853,
+          "bytes": 46266
+        },
+        {
+          "src": "/images/optimized/keo/8_keo_product_design-1536.webp",
+          "width": 1536,
+          "height": 1024,
+          "bytes": 61036
+        }
+      ],
+      "mainVariant": "/images/optimized/keo/8_keo_product_design-1536.webp",
+      "srcset": "/images/optimized/keo/8_keo_product_design-1280.webp 1280w, /images/optimized/keo/8_keo_product_design-1536.webp 1536w"
+    },
+    {
+      "original": "/images/keo/9_keo_product_design.png",
+      "originalWidth": 1541,
+      "originalHeight": 1021,
+      "originalBytes": 1499162,
+      "variants": [
+        {
+          "src": "/images/optimized/keo/9_keo_product_design-1280.webp",
+          "width": 1280,
+          "height": 848,
+          "bytes": 27422
+        },
+        {
+          "src": "/images/optimized/keo/9_keo_product_design-1541.webp",
+          "width": 1541,
+          "height": 1021,
+          "bytes": 35514
+        }
+      ],
+      "mainVariant": "/images/optimized/keo/9_keo_product_design-1541.webp",
+      "srcset": "/images/optimized/keo/9_keo_product_design-1280.webp 1280w, /images/optimized/keo/9_keo_product_design-1541.webp 1541w"
+    },
+    {
+      "original": "/images/kitchen-3d/1_kitchen_3d_render.png",
+      "originalWidth": 1448,
+      "originalHeight": 1086,
+      "originalBytes": 2124590,
+      "variants": [],
+      "mainVariant": null,
+      "srcset": ""
+    },
+    {
+      "original": "/images/kitchen-3d/2_kitchen_3d_render.png",
+      "originalWidth": 1086,
+      "originalHeight": 1448,
+      "originalBytes": 1879294,
+      "variants": [],
+      "mainVariant": null,
+      "srcset": ""
+    },
+    {
+      "original": "/images/kitchen-3d/3_kitchen_3d_render.png",
+      "originalWidth": 1672,
+      "originalHeight": 941,
+      "originalBytes": 1922236,
+      "variants": [],
+      "mainVariant": null,
+      "srcset": ""
+    },
+    {
+      "original": "/images/kitchen-3d/4_kitchen_3d_render.png",
+      "originalWidth": 1672,
+      "originalHeight": 941,
+      "originalBytes": 1615979,
+      "variants": [],
+      "mainVariant": null,
+      "srcset": ""
+    },
+    {
+      "original": "/images/luxenter/luxenter-cover.jpg",
+      "originalWidth": 6600,
+      "originalHeight": 5000,
+      "originalBytes": 2141370,
+      "variants": [],
+      "mainVariant": null,
+      "srcset": ""
+    },
+    {
+      "original": "/images/luxenter/luxenter-web-1.jpg",
+      "originalWidth": 1800,
+      "originalHeight": 5283,
+      "originalBytes": 1133189,
+      "variants": [],
+      "mainVariant": null,
+      "srcset": ""
+    },
+    {
+      "original": "/images/luxenter/luxenter-web-2.jpg",
+      "originalWidth": 1800,
+      "originalHeight": 6688,
+      "originalBytes": 1615329,
+      "variants": [],
+      "mainVariant": null,
+      "srcset": ""
+    },
+    {
+      "original": "/images/luxenter/luxenter-web-3.jpg",
+      "originalWidth": 1800,
+      "originalHeight": 4318,
+      "originalBytes": 1065001,
+      "variants": [],
+      "mainVariant": null,
+      "srcset": ""
+    },
+    {
+      "original": "/images/mi-espacio-cero/10_mi_espacio_cero_social_media.jpg",
+      "originalWidth": 1849,
+      "originalHeight": 2061,
+      "originalBytes": 1167486,
+      "variants": [
+        {
+          "src": "/images/optimized/mi-espacio-cero/10_mi_espacio_cero_social_media-1280.webp",
+          "width": 1148,
+          "height": 1280,
+          "bytes": 64712
+        },
+        {
+          "src": "/images/optimized/mi-espacio-cero/10_mi_espacio_cero_social_media-1920.webp",
+          "width": 1723,
+          "height": 1920,
+          "bytes": 133682
+        },
+        {
+          "src": "/images/optimized/mi-espacio-cero/10_mi_espacio_cero_social_media-2061.webp",
+          "width": 1849,
+          "height": 2061,
+          "bytes": 154988
+        }
+      ],
+      "mainVariant": "/images/optimized/mi-espacio-cero/10_mi_espacio_cero_social_media-2061.webp",
+      "srcset": "/images/optimized/mi-espacio-cero/10_mi_espacio_cero_social_media-1280.webp 1148w, /images/optimized/mi-espacio-cero/10_mi_espacio_cero_social_media-1920.webp 1723w, /images/optimized/mi-espacio-cero/10_mi_espacio_cero_social_media-2061.webp 1849w"
+    },
+    {
+      "original": "/images/mi-espacio-cero/11_mi_espacio_cero_social_media.jpg",
+      "originalWidth": 1893,
+      "originalHeight": 2158,
+      "originalBytes": 1096291,
+      "variants": [
+        {
+          "src": "/images/optimized/mi-espacio-cero/11_mi_espacio_cero_social_media-1280.webp",
+          "width": 1123,
+          "height": 1280,
+          "bytes": 63842
+        },
+        {
+          "src": "/images/optimized/mi-espacio-cero/11_mi_espacio_cero_social_media-1920.webp",
+          "width": 1684,
+          "height": 1920,
+          "bytes": 116718
+        },
+        {
+          "src": "/images/optimized/mi-espacio-cero/11_mi_espacio_cero_social_media-2158.webp",
+          "width": 1893,
+          "height": 2158,
+          "bytes": 137748
+        }
+      ],
+      "mainVariant": "/images/optimized/mi-espacio-cero/11_mi_espacio_cero_social_media-2158.webp",
+      "srcset": "/images/optimized/mi-espacio-cero/11_mi_espacio_cero_social_media-1280.webp 1123w, /images/optimized/mi-espacio-cero/11_mi_espacio_cero_social_media-1920.webp 1684w, /images/optimized/mi-espacio-cero/11_mi_espacio_cero_social_media-2158.webp 1893w"
+    },
+    {
+      "original": "/images/mi-espacio-cero/12_mi_espacio_cero_social_media.jpg",
+      "originalWidth": 2183,
+      "originalHeight": 632,
+      "originalBytes": 409634,
+      "variants": [
+        {
+          "src": "/images/optimized/mi-espacio-cero/12_mi_espacio_cero_social_media-1280.webp",
+          "width": 1280,
+          "height": 371,
+          "bytes": 17890
+        },
+        {
+          "src": "/images/optimized/mi-espacio-cero/12_mi_espacio_cero_social_media-1920.webp",
+          "width": 1920,
+          "height": 556,
+          "bytes": 30270
+        },
+        {
+          "src": "/images/optimized/mi-espacio-cero/12_mi_espacio_cero_social_media-2183.webp",
+          "width": 2183,
+          "height": 632,
+          "bytes": 36510
+        }
+      ],
+      "mainVariant": "/images/optimized/mi-espacio-cero/12_mi_espacio_cero_social_media-2183.webp",
+      "srcset": "/images/optimized/mi-espacio-cero/12_mi_espacio_cero_social_media-1280.webp 1280w, /images/optimized/mi-espacio-cero/12_mi_espacio_cero_social_media-1920.webp 1920w, /images/optimized/mi-espacio-cero/12_mi_espacio_cero_social_media-2183.webp 2183w"
+    },
+    {
+      "original": "/images/mi-espacio-cero/2_mi_espacio_cero_social_media.jpg",
+      "originalWidth": 1823,
+      "originalHeight": 1100,
+      "originalBytes": 442038,
+      "variants": [
+        {
+          "src": "/images/optimized/mi-espacio-cero/2_mi_espacio_cero_social_media-1280.webp",
+          "width": 1280,
+          "height": 772,
+          "bytes": 57586
+        },
+        {
+          "src": "/images/optimized/mi-espacio-cero/2_mi_espacio_cero_social_media-1823.webp",
+          "width": 1823,
+          "height": 1100,
+          "bytes": 93906
+        }
+      ],
+      "mainVariant": "/images/optimized/mi-espacio-cero/2_mi_espacio_cero_social_media-1823.webp",
+      "srcset": "/images/optimized/mi-espacio-cero/2_mi_espacio_cero_social_media-1280.webp 1280w, /images/optimized/mi-espacio-cero/2_mi_espacio_cero_social_media-1823.webp 1823w"
+    },
+    {
+      "original": "/images/mi-espacio-cero/3_mi_espacio_cero_social_media.jpg",
+      "originalWidth": 5828,
+      "originalHeight": 3277,
+      "originalBytes": 2946121,
+      "variants": [
+        {
+          "src": "/images/optimized/mi-espacio-cero/3_mi_espacio_cero_social_media-1280.webp",
+          "width": 1280,
+          "height": 720,
+          "bytes": 36720
+        },
+        {
+          "src": "/images/optimized/mi-espacio-cero/3_mi_espacio_cero_social_media-1920.webp",
+          "width": 1920,
+          "height": 1079,
+          "bytes": 63158
+        },
+        {
+          "src": "/images/optimized/mi-espacio-cero/3_mi_espacio_cero_social_media-2560.webp",
+          "width": 2560,
+          "height": 1439,
+          "bytes": 95328
+        }
+      ],
+      "mainVariant": "/images/optimized/mi-espacio-cero/3_mi_espacio_cero_social_media-2560.webp",
+      "srcset": "/images/optimized/mi-espacio-cero/3_mi_espacio_cero_social_media-1280.webp 1280w, /images/optimized/mi-espacio-cero/3_mi_espacio_cero_social_media-1920.webp 1920w, /images/optimized/mi-espacio-cero/3_mi_espacio_cero_social_media-2560.webp 2560w"
+    },
+    {
+      "original": "/images/mi-espacio-cero/4_mi_espacio_cero_social_media.gif",
+      "originalWidth": 1280,
+      "originalHeight": 65520,
+      "originalBytes": 1474560,
+      "variants": [],
+      "mainVariant": null,
+      "srcset": ""
+    },
+    {
+      "original": "/images/mi-espacio-cero/5_mi_espacio_cero_social_media.jpg",
+      "originalWidth": 1823,
+      "originalHeight": 900,
+      "originalBytes": 186972,
+      "variants": [
+        {
+          "src": "/images/optimized/mi-espacio-cero/5_mi_espacio_cero_social_media-1280.webp",
+          "width": 1280,
+          "height": 632,
+          "bytes": 22826
+        },
+        {
+          "src": "/images/optimized/mi-espacio-cero/5_mi_espacio_cero_social_media-1823.webp",
+          "width": 1823,
+          "height": 900,
+          "bytes": 37408
+        }
+      ],
+      "mainVariant": "/images/optimized/mi-espacio-cero/5_mi_espacio_cero_social_media-1823.webp",
+      "srcset": "/images/optimized/mi-espacio-cero/5_mi_espacio_cero_social_media-1280.webp 1280w, /images/optimized/mi-espacio-cero/5_mi_espacio_cero_social_media-1823.webp 1823w"
+    },
+    {
+      "original": "/images/mi-espacio-cero/7_mi_espacio_cero_social_media.png",
+      "originalWidth": 662,
+      "originalHeight": 750,
+      "originalBytes": 247755,
+      "variants": [
+        {
+          "src": "/images/optimized/mi-espacio-cero/7_mi_espacio_cero_social_media-750.webp",
+          "width": 662,
+          "height": 750,
+          "bytes": 12668
+        }
+      ],
+      "mainVariant": "/images/optimized/mi-espacio-cero/7_mi_espacio_cero_social_media-750.webp",
+      "srcset": "/images/optimized/mi-espacio-cero/7_mi_espacio_cero_social_media-750.webp 662w"
+    },
+    {
+      "original": "/images/mi-espacio-cero/8_mi_espacio_cero_social_media.png",
+      "originalWidth": 662,
+      "originalHeight": 750,
+      "originalBytes": 265789,
+      "variants": [
+        {
+          "src": "/images/optimized/mi-espacio-cero/8_mi_espacio_cero_social_media-750.webp",
+          "width": 662,
+          "height": 750,
+          "bytes": 15078
+        }
+      ],
+      "mainVariant": "/images/optimized/mi-espacio-cero/8_mi_espacio_cero_social_media-750.webp",
+      "srcset": "/images/optimized/mi-espacio-cero/8_mi_espacio_cero_social_media-750.webp 662w"
+    },
+    {
+      "original": "/images/mi-espacio-cero/9_mi_espacio_cero_social_media.png",
+      "originalWidth": 662,
+      "originalHeight": 750,
+      "originalBytes": 241403,
+      "variants": [
+        {
+          "src": "/images/optimized/mi-espacio-cero/9_mi_espacio_cero_social_media-750.webp",
+          "width": 662,
+          "height": 750,
+          "bytes": 16964
+        }
+      ],
+      "mainVariant": "/images/optimized/mi-espacio-cero/9_mi_espacio_cero_social_media-750.webp",
+      "srcset": "/images/optimized/mi-espacio-cero/9_mi_espacio_cero_social_media-750.webp 662w"
+    },
+    {
+      "original": "/images/mobile-covers/bathroom-3d.jpg",
+      "originalWidth": 869,
+      "originalHeight": 1086,
+      "originalBytes": 336803,
+      "variants": [],
+      "mainVariant": null,
+      "srcset": ""
+    },
+    {
+      "original": "/images/mobile-covers/be-your-packer.jpg",
+      "originalWidth": 1705,
+      "originalHeight": 2132,
+      "originalBytes": 516837,
+      "variants": [],
+      "mainVariant": null,
+      "srcset": ""
+    },
+    {
+      "original": "/images/mobile-covers/bedroom-3d.jpg",
+      "originalWidth": 1007,
+      "originalHeight": 1258,
+      "originalBytes": 310030,
+      "variants": [],
+      "mainVariant": null,
+      "srcset": ""
+    },
+    {
+      "original": "/images/mobile-covers/ciento-dieciocho.jpg",
+      "originalWidth": 1200,
+      "originalHeight": 1499,
+      "originalBytes": 416576,
+      "variants": [],
+      "mainVariant": null,
+      "srcset": ""
+    },
+    {
+      "original": "/images/mobile-covers/donuts.jpg",
+      "originalWidth": 1200,
+      "originalHeight": 1500,
+      "originalBytes": 628111,
+      "variants": [],
+      "mainVariant": null,
+      "srcset": ""
+    },
+    {
+      "original": "/images/mobile-covers/keo.jpg",
+      "originalWidth": 936,
+      "originalHeight": 1169,
+      "originalBytes": 245661,
+      "variants": [],
+      "mainVariant": null,
+      "srcset": ""
+    },
+    {
+      "original": "/images/mobile-covers/kitchen-3d.jpg",
+      "originalWidth": 839,
+      "originalHeight": 1050,
+      "originalBytes": 204448,
+      "variants": [],
+      "mainVariant": null,
+      "srcset": ""
+    },
+    {
+      "original": "/images/mobile-covers/luxenter.jpg",
+      "originalWidth": 1200,
+      "originalHeight": 1500,
+      "originalBytes": 373065,
+      "variants": [],
+      "mainVariant": null,
+      "srcset": ""
+    },
+    {
+      "original": "/images/mobile-covers/mi-espacio-cero.jpg",
+      "originalWidth": 880,
+      "originalHeight": 1100,
+      "originalBytes": 186296,
+      "variants": [],
+      "mainVariant": null,
+      "srcset": ""
+    },
+    {
+      "original": "/images/mobile-covers/suss.jpg",
+      "originalWidth": 612,
+      "originalHeight": 765,
+      "originalBytes": 160775,
+      "variants": [],
+      "mainVariant": null,
+      "srcset": ""
+    },
+    {
+      "original": "/images/sebastian-solanilla.svg",
+      "originalWidth": 297,
+      "originalHeight": 62,
+      "originalBytes": 6047,
+      "variants": [],
+      "mainVariant": null,
+      "srcset": ""
+    },
+    {
+      "original": "/images/ss-logo.svg",
+      "originalWidth": 154,
+      "originalHeight": 192,
+      "originalBytes": 453,
+      "variants": [],
+      "mainVariant": null,
+      "srcset": ""
+    },
+    {
+      "original": "/images/suss/1_suss_product_design.png",
+      "originalWidth": 6000,
+      "originalHeight": 4000,
+      "originalBytes": 6316025,
+      "variants": [
+        {
+          "src": "/images/optimized/suss/1_suss_product_design-1280.webp",
+          "width": 1280,
+          "height": 853,
+          "bytes": 86700
+        },
+        {
+          "src": "/images/optimized/suss/1_suss_product_design-1920.webp",
+          "width": 1920,
+          "height": 1280,
+          "bytes": 162458
+        },
+        {
+          "src": "/images/optimized/suss/1_suss_product_design-2560.webp",
+          "width": 2560,
+          "height": 1707,
+          "bytes": 284138
+        }
+      ],
+      "mainVariant": "/images/optimized/suss/1_suss_product_design-2560.webp",
+      "srcset": "/images/optimized/suss/1_suss_product_design-1280.webp 1280w, /images/optimized/suss/1_suss_product_design-1920.webp 1920w, /images/optimized/suss/1_suss_product_design-2560.webp 2560w"
+    },
+    {
+      "original": "/images/suss/10_suss_product_design.png",
+      "originalWidth": 1400,
+      "originalHeight": 933,
+      "originalBytes": 350876,
+      "variants": [
+        {
+          "src": "/images/optimized/suss/10_suss_product_design-1280.webp",
+          "width": 1280,
+          "height": 853,
+          "bytes": 113966
+        },
+        {
+          "src": "/images/optimized/suss/10_suss_product_design-1400.webp",
+          "width": 1400,
+          "height": 933,
+          "bytes": 145874
+        }
+      ],
+      "mainVariant": "/images/optimized/suss/10_suss_product_design-1400.webp",
+      "srcset": "/images/optimized/suss/10_suss_product_design-1280.webp 1280w, /images/optimized/suss/10_suss_product_design-1400.webp 1400w"
+    },
+    {
+      "original": "/images/suss/11_suss_product_design.png",
+      "originalWidth": 2800,
+      "originalHeight": 4200,
+      "originalBytes": 3195821,
+      "variants": [
+        {
+          "src": "/images/optimized/suss/11_suss_product_design-1280.webp",
+          "width": 853,
+          "height": 1280,
+          "bytes": 77844
+        },
+        {
+          "src": "/images/optimized/suss/11_suss_product_design-1920.webp",
+          "width": 1280,
+          "height": 1920,
+          "bytes": 184498
+        },
+        {
+          "src": "/images/optimized/suss/11_suss_product_design-2560.webp",
+          "width": 1707,
+          "height": 2560,
+          "bytes": 392694
+        }
+      ],
+      "mainVariant": "/images/optimized/suss/11_suss_product_design-2560.webp",
+      "srcset": "/images/optimized/suss/11_suss_product_design-1280.webp 853w, /images/optimized/suss/11_suss_product_design-1920.webp 1280w, /images/optimized/suss/11_suss_product_design-2560.webp 1707w"
+    },
+    {
+      "original": "/images/suss/12_suss_product_design.png",
+      "originalWidth": 1400,
+      "originalHeight": 933,
+      "originalBytes": 327963,
+      "variants": [
+        {
+          "src": "/images/optimized/suss/12_suss_product_design-1280.webp",
+          "width": 1280,
+          "height": 853,
+          "bytes": 96924
+        },
+        {
+          "src": "/images/optimized/suss/12_suss_product_design-1400.webp",
+          "width": 1400,
+          "height": 933,
+          "bytes": 129122
+        }
+      ],
+      "mainVariant": "/images/optimized/suss/12_suss_product_design-1400.webp",
+      "srcset": "/images/optimized/suss/12_suss_product_design-1280.webp 1280w, /images/optimized/suss/12_suss_product_design-1400.webp 1400w"
+    },
+    {
+      "original": "/images/suss/13_suss_product_design.png",
+      "originalWidth": 1400,
+      "originalHeight": 933,
+      "originalBytes": 695810,
+      "variants": [
+        {
+          "src": "/images/optimized/suss/13_suss_product_design-1280.webp",
+          "width": 1280,
+          "height": 853,
+          "bytes": 251988
+        },
+        {
+          "src": "/images/optimized/suss/13_suss_product_design-1400.webp",
+          "width": 1400,
+          "height": 933,
+          "bytes": 317172
+        }
+      ],
+      "mainVariant": "/images/optimized/suss/13_suss_product_design-1400.webp",
+      "srcset": "/images/optimized/suss/13_suss_product_design-1280.webp 1280w, /images/optimized/suss/13_suss_product_design-1400.webp 1400w"
+    },
+    {
+      "original": "/images/suss/14_suss_product_design.png",
+      "originalWidth": 6000,
+      "originalHeight": 4000,
+      "originalBytes": 8215799,
+      "variants": [
+        {
+          "src": "/images/optimized/suss/14_suss_product_design-1280.webp",
+          "width": 1280,
+          "height": 853,
+          "bytes": 50538
+        },
+        {
+          "src": "/images/optimized/suss/14_suss_product_design-1920.webp",
+          "width": 1920,
+          "height": 1280,
+          "bytes": 93954
+        },
+        {
+          "src": "/images/optimized/suss/14_suss_product_design-2560.webp",
+          "width": 2560,
+          "height": 1707,
+          "bytes": 156828
+        }
+      ],
+      "mainVariant": "/images/optimized/suss/14_suss_product_design-2560.webp",
+      "srcset": "/images/optimized/suss/14_suss_product_design-1280.webp 1280w, /images/optimized/suss/14_suss_product_design-1920.webp 1920w, /images/optimized/suss/14_suss_product_design-2560.webp 2560w"
+    },
+    {
+      "original": "/images/suss/15_suss_product_design.png",
+      "originalWidth": 6000,
+      "originalHeight": 4000,
+      "originalBytes": 8063709,
+      "variants": [
+        {
+          "src": "/images/optimized/suss/15_suss_product_design-1280.webp",
+          "width": 1280,
+          "height": 853,
+          "bytes": 38660
+        },
+        {
+          "src": "/images/optimized/suss/15_suss_product_design-1920.webp",
+          "width": 1920,
+          "height": 1280,
+          "bytes": 67786
+        },
+        {
+          "src": "/images/optimized/suss/15_suss_product_design-2560.webp",
+          "width": 2560,
+          "height": 1707,
+          "bytes": 116810
+        }
+      ],
+      "mainVariant": "/images/optimized/suss/15_suss_product_design-2560.webp",
+      "srcset": "/images/optimized/suss/15_suss_product_design-1280.webp 1280w, /images/optimized/suss/15_suss_product_design-1920.webp 1920w, /images/optimized/suss/15_suss_product_design-2560.webp 2560w"
+    },
+    {
+      "original": "/images/suss/16_suss_product_design.png",
+      "originalWidth": 5872,
+      "originalHeight": 3668,
+      "originalBytes": 6560168,
+      "variants": [
+        {
+          "src": "/images/optimized/suss/16_suss_product_design-1280.webp",
+          "width": 1280,
+          "height": 800,
+          "bytes": 45940
+        },
+        {
+          "src": "/images/optimized/suss/16_suss_product_design-1920.webp",
+          "width": 1920,
+          "height": 1199,
+          "bytes": 76416
+        },
+        {
+          "src": "/images/optimized/suss/16_suss_product_design-2560.webp",
+          "width": 2560,
+          "height": 1599,
+          "bytes": 113340
+        }
+      ],
+      "mainVariant": "/images/optimized/suss/16_suss_product_design-2560.webp",
+      "srcset": "/images/optimized/suss/16_suss_product_design-1280.webp 1280w, /images/optimized/suss/16_suss_product_design-1920.webp 1920w, /images/optimized/suss/16_suss_product_design-2560.webp 2560w"
+    },
+    {
+      "original": "/images/suss/17_suss_product_design.png",
+      "originalWidth": 6000,
+      "originalHeight": 4000,
+      "originalBytes": 7030588,
+      "variants": [
+        {
+          "src": "/images/optimized/suss/17_suss_product_design-1280.webp",
+          "width": 1280,
+          "height": 853,
+          "bytes": 42070
+        },
+        {
+          "src": "/images/optimized/suss/17_suss_product_design-1920.webp",
+          "width": 1920,
+          "height": 1280,
+          "bytes": 71806
+        },
+        {
+          "src": "/images/optimized/suss/17_suss_product_design-2560.webp",
+          "width": 2560,
+          "height": 1707,
+          "bytes": 109618
+        }
+      ],
+      "mainVariant": "/images/optimized/suss/17_suss_product_design-2560.webp",
+      "srcset": "/images/optimized/suss/17_suss_product_design-1280.webp 1280w, /images/optimized/suss/17_suss_product_design-1920.webp 1920w, /images/optimized/suss/17_suss_product_design-2560.webp 2560w"
+    },
+    {
+      "original": "/images/suss/18_suss_product_design.png",
+      "originalWidth": 6000,
+      "originalHeight": 4000,
+      "originalBytes": 5804032,
+      "variants": [
+        {
+          "src": "/images/optimized/suss/18_suss_product_design-1280.webp",
+          "width": 1280,
+          "height": 853,
+          "bytes": 61550
+        },
+        {
+          "src": "/images/optimized/suss/18_suss_product_design-1920.webp",
+          "width": 1920,
+          "height": 1280,
+          "bytes": 131714
+        },
+        {
+          "src": "/images/optimized/suss/18_suss_product_design-2560.webp",
+          "width": 2560,
+          "height": 1707,
+          "bytes": 214074
+        }
+      ],
+      "mainVariant": "/images/optimized/suss/18_suss_product_design-2560.webp",
+      "srcset": "/images/optimized/suss/18_suss_product_design-1280.webp 1280w, /images/optimized/suss/18_suss_product_design-1920.webp 1920w, /images/optimized/suss/18_suss_product_design-2560.webp 2560w"
+    },
+    {
+      "original": "/images/suss/2_suss_product_design.png",
+      "originalWidth": 6000,
+      "originalHeight": 4000,
+      "originalBytes": 7308646,
+      "variants": [
+        {
+          "src": "/images/optimized/suss/2_suss_product_design-1280.webp",
+          "width": 1280,
+          "height": 853,
+          "bytes": 77434
+        },
+        {
+          "src": "/images/optimized/suss/2_suss_product_design-1920.webp",
+          "width": 1920,
+          "height": 1280,
+          "bytes": 156460
+        },
+        {
+          "src": "/images/optimized/suss/2_suss_product_design-2560.webp",
+          "width": 2560,
+          "height": 1707,
+          "bytes": 252766
+        }
+      ],
+      "mainVariant": "/images/optimized/suss/2_suss_product_design-2560.webp",
+      "srcset": "/images/optimized/suss/2_suss_product_design-1280.webp 1280w, /images/optimized/suss/2_suss_product_design-1920.webp 1920w, /images/optimized/suss/2_suss_product_design-2560.webp 2560w"
+    },
+    {
+      "original": "/images/suss/20_suss_product_design_ portada.png",
+      "originalWidth": 1400,
+      "originalHeight": 765,
+      "originalBytes": 970675,
+      "variants": [
+        {
+          "src": "/images/optimized/suss/20_suss_product_design_ portada-1280.webp",
+          "width": 1280,
+          "height": 699,
+          "bytes": 98092
+        },
+        {
+          "src": "/images/optimized/suss/20_suss_product_design_ portada-1400.webp",
+          "width": 1400,
+          "height": 765,
+          "bytes": 178858
+        }
+      ],
+      "mainVariant": "/images/optimized/suss/20_suss_product_design_ portada-1400.webp",
+      "srcset": "/images/optimized/suss/20_suss_product_design_ portada-1280.webp 1280w, /images/optimized/suss/20_suss_product_design_ portada-1400.webp 1400w"
+    },
+    {
+      "original": "/images/suss/20_suss_product_design_portada.png",
+      "originalWidth": 1400,
+      "originalHeight": 765,
+      "originalBytes": 344697,
+      "variants": [
+        {
+          "src": "/images/optimized/suss/20_suss_product_design_portada-1280.webp",
+          "width": 1280,
+          "height": 699,
+          "bytes": 100628
+        },
+        {
+          "src": "/images/optimized/suss/20_suss_product_design_portada-1400.webp",
+          "width": 1400,
+          "height": 765,
+          "bytes": 189230
+        }
+      ],
+      "mainVariant": "/images/optimized/suss/20_suss_product_design_portada-1400.webp",
+      "srcset": "/images/optimized/suss/20_suss_product_design_portada-1280.webp 1280w, /images/optimized/suss/20_suss_product_design_portada-1400.webp 1400w"
+    },
+    {
+      "original": "/images/suss/3_suss_product_design.png",
+      "originalWidth": 1200,
+      "originalHeight": 1800,
+      "originalBytes": 660191,
+      "variants": [
+        {
+          "src": "/images/optimized/suss/3_suss_product_design-1280.webp",
+          "width": 853,
+          "height": 1280,
+          "bytes": 68754
+        },
+        {
+          "src": "/images/optimized/suss/3_suss_product_design-1800.webp",
+          "width": 1200,
+          "height": 1800,
+          "bytes": 288260
+        }
+      ],
+      "mainVariant": "/images/optimized/suss/3_suss_product_design-1800.webp",
+      "srcset": "/images/optimized/suss/3_suss_product_design-1280.webp 853w, /images/optimized/suss/3_suss_product_design-1800.webp 1200w"
+    },
+    {
+      "original": "/images/suss/4_suss_product_design.png",
+      "originalWidth": 1920,
+      "originalHeight": 1050,
+      "originalBytes": 707936,
+      "variants": [
+        {
+          "src": "/images/optimized/suss/4_suss_product_design-1280.webp",
+          "width": 1280,
+          "height": 700,
+          "bytes": 70050
+        },
+        {
+          "src": "/images/optimized/suss/4_suss_product_design-1920.webp",
+          "width": 1920,
+          "height": 1050,
+          "bytes": 371238
+        }
+      ],
+      "mainVariant": "/images/optimized/suss/4_suss_product_design-1920.webp",
+      "srcset": "/images/optimized/suss/4_suss_product_design-1280.webp 1280w, /images/optimized/suss/4_suss_product_design-1920.webp 1920w"
+    },
+    {
+      "original": "/images/suss/5_suss_product_design.png",
+      "originalWidth": 6000,
+      "originalHeight": 4000,
+      "originalBytes": 6802269,
+      "variants": [
+        {
+          "src": "/images/optimized/suss/5_suss_product_design-1280.webp",
+          "width": 1280,
+          "height": 853,
+          "bytes": 52460
+        },
+        {
+          "src": "/images/optimized/suss/5_suss_product_design-1920.webp",
+          "width": 1920,
+          "height": 1280,
+          "bytes": 145720
+        },
+        {
+          "src": "/images/optimized/suss/5_suss_product_design-2560.webp",
+          "width": 2560,
+          "height": 1707,
+          "bytes": 290776
+        }
+      ],
+      "mainVariant": "/images/optimized/suss/5_suss_product_design-2560.webp",
+      "srcset": "/images/optimized/suss/5_suss_product_design-1280.webp 1280w, /images/optimized/suss/5_suss_product_design-1920.webp 1920w, /images/optimized/suss/5_suss_product_design-2560.webp 2560w"
+    },
+    {
+      "original": "/images/suss/6_suss_product_design.png",
+      "originalWidth": 5688,
+      "originalHeight": 3364,
+      "originalBytes": 6416375,
+      "variants": [
+        {
+          "src": "/images/optimized/suss/6_suss_product_design-1280.webp",
+          "width": 1280,
+          "height": 757,
+          "bytes": 59958
+        },
+        {
+          "src": "/images/optimized/suss/6_suss_product_design-1920.webp",
+          "width": 1920,
+          "height": 1136,
+          "bytes": 116826
+        },
+        {
+          "src": "/images/optimized/suss/6_suss_product_design-2560.webp",
+          "width": 2560,
+          "height": 1514,
+          "bytes": 216748
+        }
+      ],
+      "mainVariant": "/images/optimized/suss/6_suss_product_design-2560.webp",
+      "srcset": "/images/optimized/suss/6_suss_product_design-1280.webp 1280w, /images/optimized/suss/6_suss_product_design-1920.webp 1920w, /images/optimized/suss/6_suss_product_design-2560.webp 2560w"
+    },
+    {
+      "original": "/images/suss/7_suss_product_design.png",
+      "originalWidth": 6000,
+      "originalHeight": 4000,
+      "originalBytes": 7065623,
+      "variants": [
+        {
+          "src": "/images/optimized/suss/7_suss_product_design-1280.webp",
+          "width": 1280,
+          "height": 853,
+          "bytes": 56858
+        },
+        {
+          "src": "/images/optimized/suss/7_suss_product_design-1920.webp",
+          "width": 1920,
+          "height": 1280,
+          "bytes": 106662
+        },
+        {
+          "src": "/images/optimized/suss/7_suss_product_design-2560.webp",
+          "width": 2560,
+          "height": 1707,
+          "bytes": 192300
+        }
+      ],
+      "mainVariant": "/images/optimized/suss/7_suss_product_design-2560.webp",
+      "srcset": "/images/optimized/suss/7_suss_product_design-1280.webp 1280w, /images/optimized/suss/7_suss_product_design-1920.webp 1920w, /images/optimized/suss/7_suss_product_design-2560.webp 2560w"
+    },
+    {
+      "original": "/images/suss/8_suss_product_design.png",
+      "originalWidth": 6000,
+      "originalHeight": 4000,
+      "originalBytes": 7238423,
+      "variants": [
+        {
+          "src": "/images/optimized/suss/8_suss_product_design-1280.webp",
+          "width": 1280,
+          "height": 853,
+          "bytes": 59994
+        },
+        {
+          "src": "/images/optimized/suss/8_suss_product_design-1920.webp",
+          "width": 1920,
+          "height": 1280,
+          "bytes": 141140
+        },
+        {
+          "src": "/images/optimized/suss/8_suss_product_design-2560.webp",
+          "width": 2560,
+          "height": 1707,
+          "bytes": 243774
+        }
+      ],
+      "mainVariant": "/images/optimized/suss/8_suss_product_design-2560.webp",
+      "srcset": "/images/optimized/suss/8_suss_product_design-1280.webp 1280w, /images/optimized/suss/8_suss_product_design-1920.webp 1920w, /images/optimized/suss/8_suss_product_design-2560.webp 2560w"
+    },
+    {
+      "original": "/images/suss/9_suss_product_design.png",
+      "originalWidth": 1400,
+      "originalHeight": 933,
+      "originalBytes": 411699,
+      "variants": [
+        {
+          "src": "/images/optimized/suss/9_suss_product_design-1280.webp",
+          "width": 1280,
+          "height": 853,
+          "bytes": 131760
+        },
+        {
+          "src": "/images/optimized/suss/9_suss_product_design-1400.webp",
+          "width": 1400,
+          "height": 933,
+          "bytes": 168166
+        }
+      ],
+      "mainVariant": "/images/optimized/suss/9_suss_product_design-1400.webp",
+      "srcset": "/images/optimized/suss/9_suss_product_design-1280.webp 1280w, /images/optimized/suss/9_suss_product_design-1400.webp 1400w"
+    }
+  ],
+  "errors": {
+    "originalsWithoutVariants": [
+      "/images/about-hover/behind.png",
+      "/images/about-hover/curious.png",
+      "/images/about-hover/eye.png",
+      "/images/about-hover/product.png",
+      "/images/about-hover/something.png",
+      "/images/about/foto-1-crop.png",
+      "/images/about/foto-1.png",
+      "/images/bathroom-3d/1_bathroom_3d_render.png",
+      "/images/bathroom-3d/2_bathroom_3d_render.png",
+      "/images/bathroom-3d/3_bathroom_3d_render.png",
+      "/images/be-your-packer-1.jpg",
+      "/images/be-your-packer-2.png",
+      "/images/be-your-packer-3.jpg",
+      "/images/be-your-packer-4.png",
+      "/images/be-your-packer-5-web-design-cover.png",
+      "/images/be-your-packer/case-study-1.jpg",
+      "/images/be-your-packer/case-study-2.jpg",
+      "/images/be-your-packer/case-study-3.jpg",
+      "/images/beyourpacker/about project beyourpacker.png",
+      "/images/beyourpacker/navidad-y-otras beyourpacke.jpg",
+      "/images/beyourpacker/pagina-producto beyourpacker.jpg",
+      "/images/beyourpacker/portada beyourpacke.jpg",
+      "/images/kitchen-3d/1_kitchen_3d_render.png",
+      "/images/kitchen-3d/2_kitchen_3d_render.png",
+      "/images/kitchen-3d/3_kitchen_3d_render.png",
+      "/images/kitchen-3d/4_kitchen_3d_render.png",
+      "/images/luxenter/luxenter-cover.jpg",
+      "/images/luxenter/luxenter-web-1.jpg",
+      "/images/luxenter/luxenter-web-2.jpg",
+      "/images/luxenter/luxenter-web-3.jpg",
+      "/images/mi-espacio-cero/4_mi_espacio_cero_social_media.gif",
+      "/images/mobile-covers/bathroom-3d.jpg",
+      "/images/mobile-covers/be-your-packer.jpg",
+      "/images/mobile-covers/bedroom-3d.jpg",
+      "/images/mobile-covers/ciento-dieciocho.jpg",
+      "/images/mobile-covers/donuts.jpg",
+      "/images/mobile-covers/keo.jpg",
+      "/images/mobile-covers/kitchen-3d.jpg",
+      "/images/mobile-covers/luxenter.jpg",
+      "/images/mobile-covers/mi-espacio-cero.jpg",
+      "/images/mobile-covers/suss.jpg",
+      "/images/sebastian-solanilla.svg",
+      "/images/ss-logo.svg"
+    ],
+    "variantsWithoutOriginal": [],
+    "invalidAspectRatio": [],
+    "unreadable": [
+      {
+        "file": "/images/mi-espacio-cero/1_mi_espacio_cero_social_media.gif",
+        "error": "Input image exceeds pixel limit"
+      },
+      {
+        "file": "/images/mi-espacio-cero/6_mi_espacio_cero_social_media.gif",
+        "error": "Input image exceeds pixel limit"
+      }
+    ],
+    "duplicateReferences": []
+  }
+}

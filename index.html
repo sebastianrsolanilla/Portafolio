@@ -4,6 +4,12 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Portfolio of Sebastian Solanilla, Product Designer." />
+    <link rel="canonical" href="https://sebastiansolanilla.com/" />
+    <meta property="og:title" content="Sebastian Solanilla — Product Designer" />
+    <meta property="og:description" content="Portfolio of Sebastian Solanilla, Product Designer." />
+    <meta property="og:image" content="https://sebastiansolanilla.com/images/hero-portrait.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://sebastiansolanilla.com/" />
     <title>Sebastian Solanilla — Product Designer</title>
     <link rel="icon" href="images/ss-logo.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -73,7 +79,7 @@
           </div>
           <div class="hero-editorial__statement">
             <h1 id="hero-editorial-title">GOOD IDEAS<br />DESERVE TO<br />EXIST.</h1>
-            <img src="images/hero-portrait.png" alt="Portrait of Sebastian Solanilla" />
+            <img src="images/hero-portrait.png" alt="Portrait of Sebastian Solanilla" fetchpriority="high" decoding="async" />
           </div>
           <p class="hero-editorial__disciplines">UX/UI · INFORMATION ARCHITECTURE · B2B</p>
           <div class="hero-editorial__footer">
@@ -256,6 +262,7 @@
     }
   </script>
   <script src="css/js/fluid-background.js?v=8" defer></script>
+  <script type="module" src="/js/image-manifest.js"></script>
   <script type="module">
     import { gsap } from "gsap";
     import { ScrollTrigger } from "gsap/ScrollTrigger";
@@ -1363,17 +1370,20 @@
         projectOverlay = document.createElement("section");
         projectOverlay.className = "project-view-overlay";
         projectOverlay.setAttribute("aria-hidden", "true");
+        projectOverlay.setAttribute("role", "dialog");
+        projectOverlay.setAttribute("aria-modal", "true");
+        projectOverlay.setAttribute("aria-labelledby", "project-view-title");
         projectOverlay.innerHTML = `
           <div class="project-view-visual"><img alt="" /></div>
           <div class="project-view-content">
             <p class="project-view-kicker">SELECTED PROJECT</p>
-            <h2></h2>
+            <h2 id="project-view-title"></h2>
             <p></p>
           </div>
           <button class="project-view-close" type="button" aria-label="Cerrar proyecto"><span class="close-brace close-brace-left">[</span><span class="close-word">CLOSE</span><span class="close-brace close-brace-right">]</span></button>
           <div class="project-view-navigation" aria-label="Navegación de proyectos">
-            <button class="project-view-nav project-view-prev" type="button">PREVIOUS</button>
-            <button class="project-view-nav project-view-next" type="button">NEXT</button>
+            <button class="project-view-nav project-view-prev" type="button" aria-label="Proyecto anterior">PREVIOUS</button>
+            <button class="project-view-nav project-view-next" type="button" aria-label="Proyecto siguiente">NEXT</button>
           </div>
         `;
         document.body.append(projectOverlay);
@@ -1422,14 +1432,24 @@
         const visual = overlay.querySelector(".project-view-visual");
         destroyProjectGallery(overlay);
         overlay.querySelector(".project-view-close").classList.remove("is-closing");
-        overlay.querySelector(".project-view-prev").disabled = index <= 0;
-        overlay.querySelector(".project-view-next").disabled = index >= cards.length - 1;
+        const previousButton = overlay.querySelector(".project-view-prev");
+        const nextButton = overlay.querySelector(".project-view-next");
+        const previousProject = items[index - 1];
+        const nextProject = items[index + 1];
+        previousButton.disabled = index <= 0;
+        nextButton.disabled = index >= cards.length - 1;
+        previousButton.setAttribute("aria-label", previousProject ? `Ir al proyecto anterior: ${previousProject.title}` : "No hay proyecto anterior");
+        nextButton.setAttribute("aria-label", nextProject ? `Ir al proyecto siguiente: ${nextProject.title}` : "No hay proyecto siguiente");
         visual.classList.toggle("is-gallery", Boolean(project.gallery?.length));
         const galleryEntries = project.gallery?.length ? project.gallery : [media.querySelector("img")?.currentSrc || media.querySelector("img")?.src];
         let galleryHtml = "";
         let inCollage = false;
         galleryEntries.forEach((entry, imageIndex) => {
           const src = typeof entry === "string" ? entry : entry.src;
+          // Opening a project updates the address with History API. Resolve
+          // local gallery assets from the site root so they do not become
+          // relative to /work/<project>/ while the overlay remains on Home.
+          const assetSrc = new URL(src, `${window.location.origin}/`).href;
           const group = typeof entry === "string" ? "" : (entry.group || "");
           if (group === "collage" && !inCollage) {
             galleryHtml += '<div class="gallery-collage">';
@@ -1441,17 +1461,20 @@
           if (typeof entry !== "string" && entry.type === "video") {
             const ratio = entry.width && entry.height ? `${entry.width} / ${entry.height}` : "16 / 9";
             if (imageIndex === 0) {
-              galleryHtml += `<iframe class="project-gallery-video" src="${src}" title="${project.title} — vídeo ${imageIndex + 1}" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" frameborder="0" sandbox="allow-same-origin allow-scripts allow-pointer-lock allow-forms allow-popups allow-popups-to-escape-sandbox" style="aspect-ratio: ${ratio};"></iframe>`;
+              galleryHtml += `<iframe class="project-gallery-video" src="${assetSrc}" title="${project.title} — vídeo ${imageIndex + 1}" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" frameborder="0" sandbox="allow-same-origin allow-scripts allow-pointer-lock allow-forms allow-popups allow-popups-to-escape-sandbox" style="aspect-ratio: ${ratio};"></iframe>`;
             } else {
-              galleryHtml += `<div class="project-gallery-video project-gallery-video-placeholder" data-video-src="${src}" data-video-title="${project.title} — vídeo ${imageIndex + 1}" style="aspect-ratio: ${ratio};" aria-hidden="true"></div>`;
+              galleryHtml += `<div class="project-gallery-video project-gallery-video-placeholder" data-video-src="${assetSrc}" data-video-title="${project.title} — vídeo ${imageIndex + 1}" style="aspect-ratio: ${ratio};" aria-hidden="true"></div>`;
             }
           } else {
             const loading = imageIndex === 0 ? "eager" : "lazy";
-            galleryHtml += `<img src="${src}" alt="${project.title} — imagen ${imageIndex + 1}" loading="${loading}" decoding="async" data-gallery-group="${group}" />`;
+            galleryHtml += `<img src="${assetSrc}" alt="${project.title} — imagen ${imageIndex + 1}" loading="${loading}" decoding="async" data-gallery-group="${group}" />`;
           }
         });
         if (inCollage) galleryHtml += "</div>";
         visual.innerHTML = galleryHtml;
+        // A failed or interrupted transition must never leave the first gallery
+        // image hidden behind the legacy loading state.
+        visual.classList.add("is-ready");
         resetProjectViewScroll(overlay);
         const createDeferredVideo = (placeholder) => {
           const iframe = document.createElement("iframe");
@@ -1549,6 +1572,11 @@
         projectOriginCard = cards[index];
         projectOriginCard?.classList.add("is-project-transition-source");
         populateProjectOverlay(projectOverlay, index);
+        const route = projectRoutes[items[index]?.title];
+        if (projectHistoryEntry && route) {
+          projectHistoryState = { ...projectHistoryState, portfolioProject: route.slug };
+          history.replaceState(projectHistoryState, "", route.path);
+        }
       };
 
       const makeProjectClone = (rect, source) => {
@@ -1631,7 +1659,9 @@
             { autoAlpha: 1, y: 0, duration: .34, stagger: .05, ease: "power3.out" }, .92);
 
         neighbours.forEach((neighbour) => {
-          const direction = Number(neighbour.dataset.projectIndex) < index ? -1 : 1;
+          const neighbourIndex = Number(neighbour.dataset.projectIndex);
+          if (!Number.isFinite(neighbourIndex)) return;
+          const direction = neighbourIndex < index ? -1 : 1;
           projectTransitionTimeline.to(neighbour, {
             "--project-neighbor-x": `${direction * 38}px`,
             duration: .5,
@@ -1736,7 +1766,23 @@
       });
 
       const handleProjectKeydown = (event) => {
-        if (event.key === "Escape" && projectOverlay?.getAttribute("aria-hidden") === "false") closeProject();
+        if (projectOverlay?.getAttribute("aria-hidden") !== "false") return;
+        if (event.key === "Escape") {
+          closeProject();
+          return;
+        }
+        if (event.key !== "Tab") return;
+        const focusable = Array.from(projectOverlay.querySelectorAll("button:not([disabled]), [href]:not([aria-disabled='true'])"));
+        if (!focusable.length) return;
+        const first = focusable[0];
+        const last = focusable[focusable.length - 1];
+        if (event.shiftKey && document.activeElement === first) {
+          event.preventDefault();
+          last.focus();
+        } else if (!event.shiftKey && document.activeElement === last) {
+          event.preventDefault();
+          first.focus();
+        }
       };
       document.addEventListener("keydown", handleProjectKeydown);
 
