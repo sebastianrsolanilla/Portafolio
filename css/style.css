@@ -2396,8 +2396,9 @@ main,
   display: grid;
   width: min(661px, 100%);
   gap: clamp(18px, 2vw, 24px);
+  justify-content: center;
   text-align: center;
-  transform: translateY(clamp(-48px, -5vw, -12px));
+  transform: translateY(clamp(-43px, calc(28px - 6.25vw), -20px));
 }
 
 .hero-editorial__topline {
@@ -2493,7 +2494,7 @@ main,
   /* Keep the Hero comfortably full-height on phones without creating a huge
      empty gap on tall mobile viewports before the next section begins. */
   .hero.hero-editorial { min-height: min(calc(100svh - 52px), 860px); padding: 42px 24px; }
-  .hero-editorial__frame { transform: translateY(-16px); }
+  .hero-editorial__frame { transform: translateY(-5px); }
   .hero-editorial__topline { align-items: center; flex-direction: column; gap: 8px; font-size: 18px; }
   .hero-editorial__topline p:first-child { font-family: "Thunder", var(--font-display); font-weight: 600; }
   .hero-editorial__topline p:last-child { display: none; }
