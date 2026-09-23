@@ -58,7 +58,7 @@
         <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
       </button>
       <nav id="main-navigation" aria-label="Main navigation">
-        <a href="#work">PROJECTS</a>
+        <a href="#work">WORK</a>
         <a href="#about">ABOUT ME</a>
         <a href="#experience">EXP.</a>
         <a href="#contact">GET IN TOUCH</a>
@@ -1260,7 +1260,7 @@
           <span class="work-about-handoff-copy work-about-handoff-copy--source">3D RENDER</span>
           <span class="work-about-handoff-copy work-about-handoff-copy--about">[ ABOUT ME ]</span>
           <p class="work-about-handoff-subtitle">
-            I’ve always been <span class="about-keyword" data-image="images/about-hover/curious.png">curious</span> about how things work, why they look the way they do and what could make them better. I <span class="about-keyword" data-image="images/about-hover/eye.png">observe</span>, question and connect the dots, <span class="about-keyword" data-image="images/about-hover/something.png">somewhere</span> between intuition, <span class="about-keyword" data-image="images/about-hover/product.png">experimentation</span> and a slight obsession with <span class="about-keyword" data-image="images/about-hover/behind.png">details</span>.
+            I’ve always been <span class="about-keyword">curious</span> about how things work, why they look the way they do and what could make them better. I <span class="about-keyword">observe</span>, question and connect the dots, <span class="about-keyword">somewhere</span> between intuition, <span class="about-keyword">experimentation</span> and a slight obsession with <span class="about-keyword">details</span>.
           </p>
         </div>
       `;
@@ -2460,117 +2460,7 @@
         about.style.setProperty("--about-editorial-progress", "1");
       });
 
-      const hoverCapability = window.matchMedia("(hover: hover) and (pointer: fine)");
-      let removeKeywordHover = () => {};
-      const setupKeywordHover = () => {
-        removeKeywordHover();
-        if (!hoverCapability.matches) return;
-
-        const keywordRoot = document.querySelector(".work-about-handoff-subtitle");
-        const keywords = Array.from(keywordRoot?.querySelectorAll(".about-keyword[data-image]") || []);
-        if (!keywords.length) return;
-
-        const preview = document.createElement("figure");
-        const previewImage = document.createElement("img");
-        preview.className = "about-keyword-preview";
-        preview.setAttribute("aria-hidden", "true");
-        preview.append(previewImage);
-        document.body.append(preview);
-
-        let activeKeyword = null;
-        let closeTimer = 0;
-        let pointerX = 0;
-        let pointerY = 0;
-        let pointerFrame = 0;
-        let imageReady = false;
-
-        const positionPreview = keyword => {
-          const keywordRect = keyword.getBoundingClientRect();
-          const width = Math.min(240, Math.max(180, window.innerWidth * .15));
-          const left = Math.max(12, Math.min(window.innerWidth - width - 12, keywordRect.left + keywordRect.width / 2 - width / 2));
-          const top = Math.max(12, keywordRect.top - width * .72);
-          preview.style.setProperty("--about-preview-left", `${left}px`);
-          preview.style.setProperty("--about-preview-top", `${top}px`);
-          preview.style.setProperty("--about-preview-size", `${width}px`);
-        };
-
-        const hidePreview = () => {
-          activeKeyword = null;
-          gsap.killTweensOf(preview);
-          gsap.to(preview, {
-            autoAlpha: 0,
-            scale: .9,
-            y: -4,
-            duration: .18,
-            ease: "power2.out",
-            overwrite: true,
-            onComplete: () => {
-              if (!activeKeyword) previewImage.removeAttribute("src");
-            }
-          });
-        };
-
-        const showPreview = keyword => {
-          window.clearTimeout(closeTimer);
-          const image = keyword.dataset.image;
-          if (!image) return;
-          const isNewKeyword = activeKeyword !== keyword;
-          activeKeyword = keyword;
-          positionPreview(keyword);
-          if (isNewKeyword || previewImage.getAttribute("src") !== image) {
-            imageReady = false;
-            previewImage.src = image;
-          }
-          gsap.killTweensOf(preview);
-          gsap.set(preview, { autoAlpha: 1, transformOrigin: "50% 100%" });
-          gsap.fromTo(preview,
-            { scale: .74, y: 15, rotation: keyword.dataset.rotation || -3 },
-            { scale: 1, y: 0, rotation: 0, duration: .44, ease: "back.out(1.2)", overwrite: true }
-          );
-        };
-
-        const onPointerMove = event => {
-          pointerX = event.clientX;
-          pointerY = event.clientY;
-          if (pointerFrame) return;
-          pointerFrame = requestAnimationFrame(() => {
-            pointerFrame = 0;
-            if (!activeKeyword || !imageReady) return;
-            const rect = activeKeyword.getBoundingClientRect();
-            const x = ((pointerX - rect.left) / rect.width - .5) * 5;
-            const y = ((pointerY - rect.top) / rect.height - .5) * 4;
-            gsap.to(previewImage, { x, y, duration: .28, ease: "power2.out", overwrite: "auto" });
-          });
-        };
-
-        const listeners = keywords.map((keyword, index) => {
-          keyword.dataset.rotation = index % 2 ? "3" : "-3";
-          const enter = () => showPreview(keyword);
-          const leave = () => { closeTimer = window.setTimeout(hidePreview, 36); };
-          keyword.addEventListener("pointerenter", enter);
-          keyword.addEventListener("pointerleave", leave);
-          return () => {
-            keyword.removeEventListener("pointerenter", enter);
-            keyword.removeEventListener("pointerleave", leave);
-          };
-        });
-        previewImage.addEventListener("load", () => { imageReady = true; });
-        keywordRoot.addEventListener("pointermove", onPointerMove, { passive: true });
-
-        removeKeywordHover = () => {
-          window.clearTimeout(closeTimer);
-          listeners.forEach(remove => remove());
-          keywordRoot.removeEventListener("pointermove", onPointerMove);
-          cancelAnimationFrame(pointerFrame);
-          gsap.killTweensOf([preview, previewImage]);
-          preview.remove();
-        };
-      };
-      hoverCapability.addEventListener("change", setupKeywordHover);
-      setupKeywordHover();
       onTeardown(() => {
-        hoverCapability.removeEventListener("change", setupKeywordHover);
-        removeKeywordHover();
         aboutMotion.revert();
         ScrollTrigger.getById("about-fluid-palette")?.kill();
         ScrollTrigger.getById("about-editorial-invert")?.kill();
