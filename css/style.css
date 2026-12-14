@@ -3822,16 +3822,18 @@ summary:focus-visible,
 /* About (escritorio): el cuerpo pasaba de 11 px en azul claro (≈1,8:1 sobre
    el fondo claro) a 14 px en un azul más oscuro de la misma familia (≈5,7:1). */
 @media (min-width: 801px) {
-  .about.is-editorial .about-editorial,
-  .about.is-editorial .about-editorial-lead,
-  .about.is-editorial .about-copy .portrait-note p { color: #2f5a9e; }
+  /* Solo en la fase clara; en la fase oscura (.is-inverted) el azul claro
+     original ya contrasta bien. */
+  .about.is-editorial:not(.is-inverted) .about-editorial,
+  .about.is-editorial:not(.is-inverted) .about-editorial-lead,
+  .about.is-editorial:not(.is-inverted) .about-copy .portrait-note p { color: #2f5a9e; }
   .about.is-editorial .about-editorial-lead,
   .about.is-editorial .about-copy .portrait-note p {
     font-size: 14px;
     line-height: 1.45;
   }
-  .about.is-editorial .about-copy .origin-based { color: #a8383c; }
-  .about.is-editorial .about-copy .origin-made { color: #9c3b3e; }
+  .about.is-editorial:not(.is-inverted) .about-copy .origin-based { color: #a8383c; }
+  .about.is-editorial:not(.is-inverted) .about-copy .origin-made { color: #9c3b3e; }
 
   /* Education: descripciones de 11 px a 13 px y altura flexible. */
   .education .education-card-description {
