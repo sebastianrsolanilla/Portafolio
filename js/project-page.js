@@ -13,19 +13,19 @@ if (projectHeader && projectNavigation && !projectHeader.querySelector(".menu-to
   menuToggle.type = "button";
   menuToggle.setAttribute("aria-controls", "main-navigation");
   menuToggle.setAttribute("aria-expanded", "false");
-  menuToggle.setAttribute("aria-label", "Abrir menú");
+  menuToggle.setAttribute("aria-label", "Open menu");
   menuToggle.innerHTML = '<span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>';
   projectNavigation.before(menuToggle);
 
   const closeMenu = () => {
     document.body.classList.remove("menu-open");
     menuToggle.setAttribute("aria-expanded", "false");
-    menuToggle.setAttribute("aria-label", "Abrir menú");
+    menuToggle.setAttribute("aria-label", "Open menu");
   };
   menuToggle.addEventListener("click", () => {
     const isOpen = document.body.classList.toggle("menu-open");
     menuToggle.setAttribute("aria-expanded", String(isOpen));
-    menuToggle.setAttribute("aria-label", isOpen ? "Cerrar menú" : "Abrir menú");
+    menuToggle.setAttribute("aria-label", isOpen ? "Close menu" : "Open menu");
   });
   projectNavigation.querySelectorAll("a").forEach((link) => link.addEventListener("click", closeMenu));
   document.addEventListener("keydown", (event) => {

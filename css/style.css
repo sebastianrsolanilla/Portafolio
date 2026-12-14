@@ -2502,7 +2502,27 @@ main,
   .hero-editorial__statement { min-height: clamp(270px, 74vw, 360px); transform: translateY(-14px); }
   .hero-editorial__background img { object-position: 47% 50%; }
   .hero-editorial__statement img { width:clamp(210px,58vw,360px); height:clamp(260px,70vw,445px); }
-  .hero-editorial__intro { font-size: 13.67px; }
+  .hero-editorial__intro { font-size: 15px; line-height: 1.5; }
+
+  /* En móvil el retrato ocupaba el 58% del ancho encima del titular y lo
+     tapaba. Se apilan: titular legible arriba y retrato debajo. */
+  .hero-editorial__topline p:last-child { display: block; font-size: 16px; }
+  .hero-editorial__statement {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 22px;
+    min-height: 0;
+    transform: none;
+  }
+  .hero-editorial h1 { opacity: .92; transform: none; }
+  .hero-editorial__statement img {
+    position: relative;
+    width: clamp(170px, 48vw, 240px);
+    height: clamp(210px, 59vw, 300px);
+  }
+  .hero-editorial__disciplines { transform: none; font-size: 16px; line-height: 1.2; }
+  .hero-editorial__intro { transform: none; }
 }
 
 @media (max-width: 460px) {
@@ -2752,7 +2772,7 @@ main,
   }
 
   .about.is-editorial .about-stage::before {
-    content: "MORE\A THAN\A WORDS";
+    content: "MORE\A THAN\A PIXELS";
     top: 72px;
     left: 50%;
     width: calc(100% - 48px);
@@ -3423,7 +3443,7 @@ main,
     text-align: center;
   }
 
-  .education-intro h2 span { display: block; }
+  .education-intro h2 > span { display: block; }
 
   .education-outro { display: none; }
 
@@ -3772,4 +3792,88 @@ main,
     width: 100%;
     max-width: 100%;
   }
+}
+
+/* ==========================================================================
+   Auditoría UX/UI — legibilidad, contraste y accesibilidad (dic. 2026)
+   Ajustes añadidos al final para no tocar la composición original.
+   ========================================================================== */
+
+/* Las anclas del menú no quedan tapadas por la cabecera fija. */
+main > section[id], #contact { scroll-margin-top: 72px; }
+
+/* Foco visible para quien navega con teclado. */
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+
+/* Enlace "ABOUT ME ↓": área táctil mínima de 44 px sin cambiar su aspecto. */
+.projects-about-link { display: inline-flex; align-items: center; min-height: 44px; padding: 0 6px; }
+
+/* Texto oscuro sobre rojo (#CA4C50) daba 2,8:1. En blanco da 4,5:1 (WCAG AA). */
+.sago-experience-test:not([data-experience-theme]) .sago-experience-test__intro,
+.sago-experience-test[data-experience-theme="sago"] .sago-experience-test__intro,
+.contact-note { color: #ffffff; }
+
+/* About (escritorio): el cuerpo pasaba de 11 px en azul claro (≈1,8:1 sobre
+   el fondo claro) a 14 px en un azul más oscuro de la misma familia (≈5,7:1). */
+@media (min-width: 801px) {
+  /* Solo en la fase clara; en la fase oscura (.is-inverted) el azul claro
+     original ya contrasta bien. */
+  .about.is-editorial:not(.is-inverted) .about-editorial,
+  .about.is-editorial:not(.is-inverted) .about-editorial-lead,
+  .about.is-editorial:not(.is-inverted) .about-copy .portrait-note p { color: #2f5a9e; }
+  .about.is-editorial .about-editorial-lead,
+  .about.is-editorial .about-copy .portrait-note p {
+    font-size: 14px;
+    line-height: 1.45;
+  }
+  .about.is-editorial:not(.is-inverted) .about-copy .origin-based { color: #a8383c; }
+  .about.is-editorial:not(.is-inverted) .about-copy .origin-made { color: #9c3b3e; }
+
+  /* Education: descripciones de 11 px a 13 px y altura flexible. */
+  .education .education-card-description {
+    flex: 0 0 auto;
+    font-size: 13px;
+    line-height: 1.4;
+  }
+  .education-card,
+  .education .education-card { height: auto; min-height: 410px; }
+}
+
+/* Móvil: cuerpo de texto a 15–16 px como mínimo. */
+@media (max-width: 800px) {
+  .education .education-card-description,
+  .education-intro > p { font-size: 15px; line-height: 1.45; }
+  .about-editorial-lead,
+  .experience-lead__copy p { font-size: 16px; line-height: 1.45; }
+}
+
+/* Las animaciones de entrada se desactivan si el sistema pide menos movimiento. */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+
+/* Contacto: LinkedIn y CV descargable. */
+.contact-details .contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 28px;
+  margin: 6px 0 0;
+  font-family: var(--font-ui);
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: .06em;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+.contact-details .contact-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: clamp(15px, 1.2vw, 18px);
 }

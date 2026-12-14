@@ -6,162 +6,360 @@
       "originalWidth": 703,
       "originalHeight": 879,
       "originalBytes": 527659,
-      "variants": [],
-      "mainVariant": null,
-      "srcset": ""
+      "variants": [
+        {
+          "src": "/images/optimized/about-hover/behind-703.webp",
+          "width": 703,
+          "height": 879,
+          "bytes": 25642
+        }
+      ],
+      "mainVariant": "/images/optimized/about-hover/behind-703.webp",
+      "srcset": "/images/optimized/about-hover/behind-703.webp 703w"
     },
     {
       "original": "/images/about-hover/curious.png",
       "originalWidth": 1200,
       "originalHeight": 857,
       "originalBytes": 1518721,
-      "variants": [],
-      "mainVariant": null,
-      "srcset": ""
+      "variants": [
+        {
+          "src": "/images/optimized/about-hover/curious-1200.webp",
+          "width": 1200,
+          "height": 857,
+          "bytes": 142732
+        }
+      ],
+      "mainVariant": "/images/optimized/about-hover/curious-1200.webp",
+      "srcset": "/images/optimized/about-hover/curious-1200.webp 1200w"
     },
     {
       "original": "/images/about-hover/eye.png",
       "originalWidth": 500,
       "originalHeight": 500,
       "originalBytes": 196252,
-      "variants": [],
-      "mainVariant": null,
-      "srcset": ""
+      "variants": [
+        {
+          "src": "/images/optimized/about-hover/eye-500.webp",
+          "width": 500,
+          "height": 500,
+          "bytes": 10166
+        }
+      ],
+      "mainVariant": "/images/optimized/about-hover/eye-500.webp",
+      "srcset": "/images/optimized/about-hover/eye-500.webp 500w"
     },
     {
       "original": "/images/about-hover/product.png",
       "originalWidth": 735,
       "originalHeight": 1022,
       "originalBytes": 609307,
-      "variants": [],
-      "mainVariant": null,
-      "srcset": ""
+      "variants": [
+        {
+          "src": "/images/optimized/about-hover/product-735.webp",
+          "width": 735,
+          "height": 1022,
+          "bytes": 16214
+        }
+      ],
+      "mainVariant": "/images/optimized/about-hover/product-735.webp",
+      "srcset": "/images/optimized/about-hover/product-735.webp 735w"
     },
     {
       "original": "/images/about-hover/something.png",
       "originalWidth": 627,
       "originalHeight": 826,
       "originalBytes": 538926,
-      "variants": [],
-      "mainVariant": null,
-      "srcset": ""
+      "variants": [
+        {
+          "src": "/images/optimized/about-hover/something-627.webp",
+          "width": 627,
+          "height": 826,
+          "bytes": 15884
+        }
+      ],
+      "mainVariant": "/images/optimized/about-hover/something-627.webp",
+      "srcset": "/images/optimized/about-hover/something-627.webp 627w"
     },
     {
       "original": "/images/about/foto-1-crop.png",
       "originalWidth": 1024,
       "originalHeight": 1254,
       "originalBytes": 1451959,
-      "variants": [],
-      "mainVariant": null,
-      "srcset": ""
+      "variants": [
+        {
+          "src": "/images/optimized/about/foto-1-crop-1024.webp",
+          "width": 1024,
+          "height": 1254,
+          "bytes": 32250
+        }
+      ],
+      "mainVariant": "/images/optimized/about/foto-1-crop-1024.webp",
+      "srcset": "/images/optimized/about/foto-1-crop-1024.webp 1024w"
     },
     {
       "original": "/images/about/foto-1.png",
       "originalWidth": 1320,
       "originalHeight": 1980,
       "originalBytes": 1551459,
-      "variants": [],
-      "mainVariant": null,
-      "srcset": ""
+      "variants": [
+        {
+          "src": "/images/optimized/about/foto-1-1280.webp",
+          "width": 1280,
+          "height": 1920,
+          "bytes": 59676
+        },
+        {
+          "src": "/images/optimized/about/foto-1-1320.webp",
+          "width": 1320,
+          "height": 1980,
+          "bytes": 65030
+        }
+      ],
+      "mainVariant": "/images/optimized/about/foto-1-1320.webp",
+      "srcset": "/images/optimized/about/foto-1-1280.webp 1280w, /images/optimized/about/foto-1-1320.webp 1320w"
     },
     {
       "original": "/images/bathroom-3d/1_bathroom_3d_render.png",
       "originalWidth": 1448,
       "originalHeight": 1086,
       "originalBytes": 2464615,
-      "variants": [],
-      "mainVariant": null,
-      "srcset": ""
+      "variants": [
+        {
+          "src": "/images/optimized/bathroom-3d/1_bathroom_3d_render-1280.webp",
+          "width": 1280,
+          "height": 960,
+          "bytes": 160068
+        },
+        {
+          "src": "/images/optimized/bathroom-3d/1_bathroom_3d_render-1448.webp",
+          "width": 1448,
+          "height": 1086,
+          "bytes": 189702
+        }
+      ],
+      "mainVariant": "/images/optimized/bathroom-3d/1_bathroom_3d_render-1448.webp",
+      "srcset": "/images/optimized/bathroom-3d/1_bathroom_3d_render-1280.webp 1280w, /images/optimized/bathroom-3d/1_bathroom_3d_render-1448.webp 1448w"
     },
     {
       "original": "/images/bathroom-3d/2_bathroom_3d_render.png",
       "originalWidth": 1448,
       "originalHeight": 1086,
       "originalBytes": 2232400,
-      "variants": [],
-      "mainVariant": null,
-      "srcset": ""
+      "variants": [
+        {
+          "src": "/images/optimized/bathroom-3d/2_bathroom_3d_render-1280.webp",
+          "width": 1280,
+          "height": 960,
+          "bytes": 120256
+        },
+        {
+          "src": "/images/optimized/bathroom-3d/2_bathroom_3d_render-1448.webp",
+          "width": 1448,
+          "height": 1086,
+          "bytes": 140670
+        }
+      ],
+      "mainVariant": "/images/optimized/bathroom-3d/2_bathroom_3d_render-1448.webp",
+      "srcset": "/images/optimized/bathroom-3d/2_bathroom_3d_render-1280.webp 1280w, /images/optimized/bathroom-3d/2_bathroom_3d_render-1448.webp 1448w"
     },
     {
       "original": "/images/bathroom-3d/3_bathroom_3d_render.png",
       "originalWidth": 1448,
       "originalHeight": 1086,
       "originalBytes": 2298972,
-      "variants": [],
-      "mainVariant": null,
-      "srcset": ""
+      "variants": [
+        {
+          "src": "/images/optimized/bathroom-3d/3_bathroom_3d_render-1280.webp",
+          "width": 1280,
+          "height": 960,
+          "bytes": 152044
+        },
+        {
+          "src": "/images/optimized/bathroom-3d/3_bathroom_3d_render-1448.webp",
+          "width": 1448,
+          "height": 1086,
+          "bytes": 178780
+        }
+      ],
+      "mainVariant": "/images/optimized/bathroom-3d/3_bathroom_3d_render-1448.webp",
+      "srcset": "/images/optimized/bathroom-3d/3_bathroom_3d_render-1280.webp 1280w, /images/optimized/bathroom-3d/3_bathroom_3d_render-1448.webp 1448w"
     },
     {
       "original": "/images/be-your-packer-1.jpg",
       "originalWidth": 4781,
       "originalHeight": 6741,
       "originalBytes": 3136238,
-      "variants": [],
-      "mainVariant": null,
-      "srcset": ""
+      "variants": [
+        {
+          "src": "/images/optimized/be-your-packer-1-1280.webp",
+          "width": 1280,
+          "height": 1805,
+          "bytes": 84732
+        },
+        {
+          "src": "/images/optimized/be-your-packer-1-1920.webp",
+          "width": 1920,
+          "height": 2707,
+          "bytes": 150678
+        }
+      ],
+      "mainVariant": "/images/optimized/be-your-packer-1-1920.webp",
+      "srcset": "/images/optimized/be-your-packer-1-1280.webp 1280w, /images/optimized/be-your-packer-1-1920.webp 1920w"
     },
     {
       "original": "/images/be-your-packer-2.png",
       "originalWidth": 5755,
       "originalHeight": 3242,
       "originalBytes": 14077048,
-      "variants": [],
-      "mainVariant": null,
-      "srcset": ""
+      "variants": [
+        {
+          "src": "/images/optimized/be-your-packer-2-1280.webp",
+          "width": 1280,
+          "height": 721,
+          "bytes": 198386
+        },
+        {
+          "src": "/images/optimized/be-your-packer-2-1920.webp",
+          "width": 1920,
+          "height": 1082,
+          "bytes": 334652
+        }
+      ],
+      "mainVariant": "/images/optimized/be-your-packer-2-1920.webp",
+      "srcset": "/images/optimized/be-your-packer-2-1280.webp 1280w, /images/optimized/be-your-packer-2-1920.webp 1920w"
     },
     {
       "original": "/images/be-your-packer-3.jpg",
       "originalWidth": 2270,
       "originalHeight": 2630,
       "originalBytes": 1207306,
-      "variants": [],
-      "mainVariant": null,
-      "srcset": ""
+      "variants": [
+        {
+          "src": "/images/optimized/be-your-packer-3-1280.webp",
+          "width": 1280,
+          "height": 1483,
+          "bytes": 93798
+        },
+        {
+          "src": "/images/optimized/be-your-packer-3-1920.webp",
+          "width": 1920,
+          "height": 2224,
+          "bytes": 167458
+        }
+      ],
+      "mainVariant": "/images/optimized/be-your-packer-3-1920.webp",
+      "srcset": "/images/optimized/be-your-packer-3-1280.webp 1280w, /images/optimized/be-your-packer-3-1920.webp 1920w"
     },
     {
       "original": "/images/be-your-packer-4.png",
       "originalWidth": 5760,
       "originalHeight": 967,
       "originalBytes": 98102,
-      "variants": [],
-      "mainVariant": null,
-      "srcset": ""
+      "variants": [
+        {
+          "src": "/images/optimized/be-your-packer-4-1280.webp",
+          "width": 1280,
+          "height": 215,
+          "bytes": 14718
+        },
+        {
+          "src": "/images/optimized/be-your-packer-4-1920.webp",
+          "width": 1920,
+          "height": 322,
+          "bytes": 25826
+        }
+      ],
+      "mainVariant": "/images/optimized/be-your-packer-4-1920.webp",
+      "srcset": "/images/optimized/be-your-packer-4-1280.webp 1280w, /images/optimized/be-your-packer-4-1920.webp 1920w"
     },
     {
       "original": "/images/be-your-packer-5-web-design-cover.png",
       "originalWidth": 3207,
       "originalHeight": 1835,
       "originalBytes": 743522,
-      "variants": [],
-      "mainVariant": null,
-      "srcset": ""
+      "variants": [
+        {
+          "src": "/images/optimized/be-your-packer-5-web-design-cover-1280.webp",
+          "width": 1280,
+          "height": 732,
+          "bytes": 44070
+        },
+        {
+          "src": "/images/optimized/be-your-packer-5-web-design-cover-1920.webp",
+          "width": 1920,
+          "height": 1099,
+          "bytes": 88106
+        }
+      ],
+      "mainVariant": "/images/optimized/be-your-packer-5-web-design-cover-1920.webp",
+      "srcset": "/images/optimized/be-your-packer-5-web-design-cover-1280.webp 1280w, /images/optimized/be-your-packer-5-web-design-cover-1920.webp 1920w"
     },
     {
       "original": "/images/be-your-packer/case-study-1.jpg",
       "originalWidth": 3244,
       "originalHeight": 10236,
       "originalBytes": 1177020,
-      "variants": [],
-      "mainVariant": null,
-      "srcset": ""
+      "variants": [
+        {
+          "src": "/images/optimized/be-your-packer/case-study-1-1280.webp",
+          "width": 1280,
+          "height": 4039,
+          "bytes": 272564
+        },
+        {
+          "src": "/images/optimized/be-your-packer/case-study-1-1920.webp",
+          "width": 1920,
+          "height": 6058,
+          "bytes": 470930
+        }
+      ],
+      "mainVariant": "/images/optimized/be-your-packer/case-study-1-1920.webp",
+      "srcset": "/images/optimized/be-your-packer/case-study-1-1280.webp 1280w, /images/optimized/be-your-packer/case-study-1-1920.webp 1920w"
     },
     {
       "original": "/images/be-your-packer/case-study-2.jpg",
       "originalWidth": 3244,
       "originalHeight": 5108,
       "originalBytes": 1485237,
-      "variants": [],
-      "mainVariant": null,
-      "srcset": ""
+      "variants": [
+        {
+          "src": "/images/optimized/be-your-packer/case-study-2-1280.webp",
+          "width": 1280,
+          "height": 2015,
+          "bytes": 75858
+        },
+        {
+          "src": "/images/optimized/be-your-packer/case-study-2-1920.webp",
+          "width": 1920,
+          "height": 3023,
+          "bytes": 133746
+        }
+      ],
+      "mainVariant": "/images/optimized/be-your-packer/case-study-2-1920.webp",
+      "srcset": "/images/optimized/be-your-packer/case-study-2-1280.webp 1280w, /images/optimized/be-your-packer/case-study-2-1920.webp 1920w"
     },
     {
       "original": "/images/be-your-packer/case-study-3.jpg",
       "originalWidth": 3244,
       "originalHeight": 9357,
       "originalBytes": 1462671,
-      "variants": [],
-      "mainVariant": null,
-      "srcset": ""
+      "variants": [
+        {
+          "src": "/images/optimized/be-your-packer/case-study-3-1280.webp",
+          "width": 1280,
+          "height": 3692,
+          "bytes": 315522
+        },
+        {
+          "src": "/images/optimized/be-your-packer/case-study-3-1920.webp",
+          "width": 1920,
+          "height": 5538,
+          "bytes": 540688
+        }
+      ],
+      "mainVariant": "/images/optimized/be-your-packer/case-study-3-1920.webp",
+      "srcset": "/images/optimized/be-your-packer/case-study-3-1280.webp 1280w, /images/optimized/be-your-packer/case-study-3-1920.webp 1920w"
     },
     {
       "original": "/images/bedroom-3d/1_bedroom_3d_render.png",
@@ -366,36 +564,88 @@
       "originalWidth": 5760,
       "originalHeight": 967,
       "originalBytes": 98102,
-      "variants": [],
-      "mainVariant": null,
-      "srcset": ""
+      "variants": [
+        {
+          "src": "/images/optimized/beyourpacker/about-project-beyourpacker-1280.webp",
+          "width": 1280,
+          "height": 215,
+          "bytes": 14718
+        },
+        {
+          "src": "/images/optimized/beyourpacker/about-project-beyourpacker-1920.webp",
+          "width": 1920,
+          "height": 322,
+          "bytes": 25826
+        }
+      ],
+      "mainVariant": "/images/optimized/beyourpacker/about-project-beyourpacker-1920.webp",
+      "srcset": "/images/optimized/beyourpacker/about-project-beyourpacker-1280.webp 1280w, /images/optimized/beyourpacker/about-project-beyourpacker-1920.webp 1920w"
     },
     {
       "original": "/images/beyourpacker/navidad-y-otras beyourpacke.jpg",
       "originalWidth": 2270,
       "originalHeight": 2630,
       "originalBytes": 1207306,
-      "variants": [],
-      "mainVariant": null,
-      "srcset": ""
+      "variants": [
+        {
+          "src": "/images/optimized/beyourpacker/navidad-y-otras-beyourpacke-1280.webp",
+          "width": 1280,
+          "height": 1483,
+          "bytes": 93798
+        },
+        {
+          "src": "/images/optimized/beyourpacker/navidad-y-otras-beyourpacke-1920.webp",
+          "width": 1920,
+          "height": 2224,
+          "bytes": 167458
+        }
+      ],
+      "mainVariant": "/images/optimized/beyourpacker/navidad-y-otras-beyourpacke-1920.webp",
+      "srcset": "/images/optimized/beyourpacker/navidad-y-otras-beyourpacke-1280.webp 1280w, /images/optimized/beyourpacker/navidad-y-otras-beyourpacke-1920.webp 1920w"
     },
     {
       "original": "/images/beyourpacker/pagina-producto beyourpacker.jpg",
       "originalWidth": 4781,
       "originalHeight": 6741,
       "originalBytes": 3136238,
-      "variants": [],
-      "mainVariant": null,
-      "srcset": ""
+      "variants": [
+        {
+          "src": "/images/optimized/beyourpacker/pagina-producto-beyourpacker-1280.webp",
+          "width": 1280,
+          "height": 1805,
+          "bytes": 84732
+        },
+        {
+          "src": "/images/optimized/beyourpacker/pagina-producto-beyourpacker-1920.webp",
+          "width": 1920,
+          "height": 2707,
+          "bytes": 150678
+        }
+      ],
+      "mainVariant": "/images/optimized/beyourpacker/pagina-producto-beyourpacker-1920.webp",
+      "srcset": "/images/optimized/beyourpacker/pagina-producto-beyourpacker-1280.webp 1280w, /images/optimized/beyourpacker/pagina-producto-beyourpacker-1920.webp 1920w"
     },
     {
       "original": "/images/beyourpacker/portada beyourpacke.jpg",
       "originalWidth": 3207,
       "originalHeight": 1835,
       "originalBytes": 676775,
-      "variants": [],
-      "mainVariant": null,
-      "srcset": ""
+      "variants": [
+        {
+          "src": "/images/optimized/beyourpacker/portada-beyourpacke-1280.webp",
+          "width": 1280,
+          "height": 732,
+          "bytes": 43978
+        },
+        {
+          "src": "/images/optimized/beyourpacker/portada-beyourpacke-1920.webp",
+          "width": 1920,
+          "height": 1099,
+          "bytes": 86406
+        }
+      ],
+      "mainVariant": "/images/optimized/beyourpacker/portada-beyourpacke-1920.webp",
+      "srcset": "/images/optimized/beyourpacker/portada-beyourpacke-1280.webp 1280w, /images/optimized/beyourpacker/portada-beyourpacke-1920.webp 1920w"
     },
     {
       "original": "/images/ciento-dieciocho/1_118_product_design.png",
@@ -1812,72 +2062,170 @@
       "originalWidth": 1448,
       "originalHeight": 1086,
       "originalBytes": 2124590,
-      "variants": [],
-      "mainVariant": null,
-      "srcset": ""
+      "variants": [
+        {
+          "src": "/images/optimized/kitchen-3d/1_kitchen_3d_render-1280.webp",
+          "width": 1280,
+          "height": 960,
+          "bytes": 113508
+        },
+        {
+          "src": "/images/optimized/kitchen-3d/1_kitchen_3d_render-1448.webp",
+          "width": 1448,
+          "height": 1086,
+          "bytes": 137126
+        }
+      ],
+      "mainVariant": "/images/optimized/kitchen-3d/1_kitchen_3d_render-1448.webp",
+      "srcset": "/images/optimized/kitchen-3d/1_kitchen_3d_render-1280.webp 1280w, /images/optimized/kitchen-3d/1_kitchen_3d_render-1448.webp 1448w"
     },
     {
       "original": "/images/kitchen-3d/2_kitchen_3d_render.png",
       "originalWidth": 1086,
       "originalHeight": 1448,
       "originalBytes": 1879294,
-      "variants": [],
-      "mainVariant": null,
-      "srcset": ""
+      "variants": [
+        {
+          "src": "/images/optimized/kitchen-3d/2_kitchen_3d_render-1086.webp",
+          "width": 1086,
+          "height": 1448,
+          "bytes": 94178
+        }
+      ],
+      "mainVariant": "/images/optimized/kitchen-3d/2_kitchen_3d_render-1086.webp",
+      "srcset": "/images/optimized/kitchen-3d/2_kitchen_3d_render-1086.webp 1086w"
     },
     {
       "original": "/images/kitchen-3d/3_kitchen_3d_render.png",
       "originalWidth": 1672,
       "originalHeight": 941,
       "originalBytes": 1922236,
-      "variants": [],
-      "mainVariant": null,
-      "srcset": ""
+      "variants": [
+        {
+          "src": "/images/optimized/kitchen-3d/3_kitchen_3d_render-1280.webp",
+          "width": 1280,
+          "height": 720,
+          "bytes": 73500
+        },
+        {
+          "src": "/images/optimized/kitchen-3d/3_kitchen_3d_render-1672.webp",
+          "width": 1672,
+          "height": 941,
+          "bytes": 106728
+        }
+      ],
+      "mainVariant": "/images/optimized/kitchen-3d/3_kitchen_3d_render-1672.webp",
+      "srcset": "/images/optimized/kitchen-3d/3_kitchen_3d_render-1280.webp 1280w, /images/optimized/kitchen-3d/3_kitchen_3d_render-1672.webp 1672w"
     },
     {
       "original": "/images/kitchen-3d/4_kitchen_3d_render.png",
       "originalWidth": 1672,
       "originalHeight": 941,
       "originalBytes": 1615979,
-      "variants": [],
-      "mainVariant": null,
-      "srcset": ""
+      "variants": [
+        {
+          "src": "/images/optimized/kitchen-3d/4_kitchen_3d_render-1280.webp",
+          "width": 1280,
+          "height": 720,
+          "bytes": 35998
+        },
+        {
+          "src": "/images/optimized/kitchen-3d/4_kitchen_3d_render-1672.webp",
+          "width": 1672,
+          "height": 941,
+          "bytes": 51350
+        }
+      ],
+      "mainVariant": "/images/optimized/kitchen-3d/4_kitchen_3d_render-1672.webp",
+      "srcset": "/images/optimized/kitchen-3d/4_kitchen_3d_render-1280.webp 1280w, /images/optimized/kitchen-3d/4_kitchen_3d_render-1672.webp 1672w"
     },
     {
       "original": "/images/luxenter/luxenter-cover.jpg",
       "originalWidth": 6600,
       "originalHeight": 5000,
       "originalBytes": 2141370,
-      "variants": [],
-      "mainVariant": null,
-      "srcset": ""
+      "variants": [
+        {
+          "src": "/images/optimized/luxenter/luxenter-cover-1280.webp",
+          "width": 1280,
+          "height": 970,
+          "bytes": 98624
+        },
+        {
+          "src": "/images/optimized/luxenter/luxenter-cover-1920.webp",
+          "width": 1920,
+          "height": 1455,
+          "bytes": 172982
+        }
+      ],
+      "mainVariant": "/images/optimized/luxenter/luxenter-cover-1920.webp",
+      "srcset": "/images/optimized/luxenter/luxenter-cover-1280.webp 1280w, /images/optimized/luxenter/luxenter-cover-1920.webp 1920w"
     },
     {
       "original": "/images/luxenter/luxenter-web-1.jpg",
       "originalWidth": 1800,
       "originalHeight": 5283,
       "originalBytes": 1133189,
-      "variants": [],
-      "mainVariant": null,
-      "srcset": ""
+      "variants": [
+        {
+          "src": "/images/optimized/luxenter/luxenter-web-1-1280.webp",
+          "width": 1280,
+          "height": 3757,
+          "bytes": 263910
+        },
+        {
+          "src": "/images/optimized/luxenter/luxenter-web-1-1800.webp",
+          "width": 1800,
+          "height": 5283,
+          "bytes": 421816
+        }
+      ],
+      "mainVariant": "/images/optimized/luxenter/luxenter-web-1-1800.webp",
+      "srcset": "/images/optimized/luxenter/luxenter-web-1-1280.webp 1280w, /images/optimized/luxenter/luxenter-web-1-1800.webp 1800w"
     },
     {
       "original": "/images/luxenter/luxenter-web-2.jpg",
       "originalWidth": 1800,
       "originalHeight": 6688,
       "originalBytes": 1615329,
-      "variants": [],
-      "mainVariant": null,
-      "srcset": ""
+      "variants": [
+        {
+          "src": "/images/optimized/luxenter/luxenter-web-2-1280.webp",
+          "width": 1280,
+          "height": 4756,
+          "bytes": 340684
+        },
+        {
+          "src": "/images/optimized/luxenter/luxenter-web-2-1800.webp",
+          "width": 1800,
+          "height": 6688,
+          "bytes": 566354
+        }
+      ],
+      "mainVariant": "/images/optimized/luxenter/luxenter-web-2-1800.webp",
+      "srcset": "/images/optimized/luxenter/luxenter-web-2-1280.webp 1280w, /images/optimized/luxenter/luxenter-web-2-1800.webp 1800w"
     },
     {
       "original": "/images/luxenter/luxenter-web-3.jpg",
       "originalWidth": 1800,
       "originalHeight": 4318,
       "originalBytes": 1065001,
-      "variants": [],
-      "mainVariant": null,
-      "srcset": ""
+      "variants": [
+        {
+          "src": "/images/optimized/luxenter/luxenter-web-3-1280.webp",
+          "width": 1280,
+          "height": 3071,
+          "bytes": 220600
+        },
+        {
+          "src": "/images/optimized/luxenter/luxenter-web-3-1800.webp",
+          "width": 1800,
+          "height": 4318,
+          "bytes": 369962
+        }
+      ],
+      "mainVariant": "/images/optimized/luxenter/luxenter-web-3-1800.webp",
+      "srcset": "/images/optimized/luxenter/luxenter-web-3-1280.webp 1280w, /images/optimized/luxenter/luxenter-web-3-1800.webp 1800w"
     },
     {
       "original": "/images/mi-espacio-cero/10_mi_espacio_cero_social_media.jpg",
@@ -2097,90 +2445,166 @@
       "originalWidth": 869,
       "originalHeight": 1086,
       "originalBytes": 336803,
-      "variants": [],
-      "mainVariant": null,
-      "srcset": ""
+      "variants": [
+        {
+          "src": "/images/optimized/mobile-covers/bathroom-3d-869.webp",
+          "width": 869,
+          "height": 1086,
+          "bytes": 137774
+        }
+      ],
+      "mainVariant": "/images/optimized/mobile-covers/bathroom-3d-869.webp",
+      "srcset": "/images/optimized/mobile-covers/bathroom-3d-869.webp 869w"
     },
     {
       "original": "/images/mobile-covers/be-your-packer.jpg",
       "originalWidth": 1705,
       "originalHeight": 2132,
       "originalBytes": 516837,
-      "variants": [],
-      "mainVariant": null,
-      "srcset": ""
+      "variants": [
+        {
+          "src": "/images/optimized/mobile-covers/be-your-packer-1280.webp",
+          "width": 1280,
+          "height": 1601,
+          "bytes": 104618
+        },
+        {
+          "src": "/images/optimized/mobile-covers/be-your-packer-1705.webp",
+          "width": 1705,
+          "height": 2132,
+          "bytes": 174472
+        }
+      ],
+      "mainVariant": "/images/optimized/mobile-covers/be-your-packer-1705.webp",
+      "srcset": "/images/optimized/mobile-covers/be-your-packer-1280.webp 1280w, /images/optimized/mobile-covers/be-your-packer-1705.webp 1705w"
     },
     {
       "original": "/images/mobile-covers/bedroom-3d.jpg",
       "originalWidth": 1007,
       "originalHeight": 1258,
       "originalBytes": 310030,
-      "variants": [],
-      "mainVariant": null,
-      "srcset": ""
+      "variants": [
+        {
+          "src": "/images/optimized/mobile-covers/bedroom-3d-1007.webp",
+          "width": 1007,
+          "height": 1258,
+          "bytes": 95876
+        }
+      ],
+      "mainVariant": "/images/optimized/mobile-covers/bedroom-3d-1007.webp",
+      "srcset": "/images/optimized/mobile-covers/bedroom-3d-1007.webp 1007w"
     },
     {
       "original": "/images/mobile-covers/ciento-dieciocho.jpg",
       "originalWidth": 1200,
       "originalHeight": 1499,
       "originalBytes": 416576,
-      "variants": [],
-      "mainVariant": null,
-      "srcset": ""
+      "variants": [
+        {
+          "src": "/images/optimized/mobile-covers/ciento-dieciocho-1200.webp",
+          "width": 1200,
+          "height": 1499,
+          "bytes": 112272
+        }
+      ],
+      "mainVariant": "/images/optimized/mobile-covers/ciento-dieciocho-1200.webp",
+      "srcset": "/images/optimized/mobile-covers/ciento-dieciocho-1200.webp 1200w"
     },
     {
       "original": "/images/mobile-covers/donuts.jpg",
       "originalWidth": 1200,
       "originalHeight": 1500,
       "originalBytes": 628111,
-      "variants": [],
-      "mainVariant": null,
-      "srcset": ""
+      "variants": [
+        {
+          "src": "/images/optimized/mobile-covers/donuts-1200.webp",
+          "width": 1200,
+          "height": 1500,
+          "bytes": 234600
+        }
+      ],
+      "mainVariant": "/images/optimized/mobile-covers/donuts-1200.webp",
+      "srcset": "/images/optimized/mobile-covers/donuts-1200.webp 1200w"
     },
     {
       "original": "/images/mobile-covers/keo.jpg",
       "originalWidth": 936,
       "originalHeight": 1169,
       "originalBytes": 245661,
-      "variants": [],
-      "mainVariant": null,
-      "srcset": ""
+      "variants": [
+        {
+          "src": "/images/optimized/mobile-covers/keo-936.webp",
+          "width": 936,
+          "height": 1169,
+          "bytes": 80170
+        }
+      ],
+      "mainVariant": "/images/optimized/mobile-covers/keo-936.webp",
+      "srcset": "/images/optimized/mobile-covers/keo-936.webp 936w"
     },
     {
       "original": "/images/mobile-covers/kitchen-3d.jpg",
       "originalWidth": 839,
       "originalHeight": 1050,
       "originalBytes": 204448,
-      "variants": [],
-      "mainVariant": null,
-      "srcset": ""
+      "variants": [
+        {
+          "src": "/images/optimized/mobile-covers/kitchen-3d-839.webp",
+          "width": 839,
+          "height": 1050,
+          "bytes": 68524
+        }
+      ],
+      "mainVariant": "/images/optimized/mobile-covers/kitchen-3d-839.webp",
+      "srcset": "/images/optimized/mobile-covers/kitchen-3d-839.webp 839w"
     },
     {
       "original": "/images/mobile-covers/luxenter.jpg",
       "originalWidth": 1200,
       "originalHeight": 1500,
       "originalBytes": 373065,
-      "variants": [],
-      "mainVariant": null,
-      "srcset": ""
+      "variants": [
+        {
+          "src": "/images/optimized/mobile-covers/luxenter-1200.webp",
+          "width": 1200,
+          "height": 1500,
+          "bytes": 118244
+        }
+      ],
+      "mainVariant": "/images/optimized/mobile-covers/luxenter-1200.webp",
+      "srcset": "/images/optimized/mobile-covers/luxenter-1200.webp 1200w"
     },
     {
       "original": "/images/mobile-covers/mi-espacio-cero.jpg",
       "originalWidth": 880,
       "originalHeight": 1100,
       "originalBytes": 186296,
-      "variants": [],
-      "mainVariant": null,
-      "srcset": ""
+      "variants": [
+        {
+          "src": "/images/optimized/mobile-covers/mi-espacio-cero-880.webp",
+          "width": 880,
+          "height": 1100,
+          "bytes": 70032
+        }
+      ],
+      "mainVariant": "/images/optimized/mobile-covers/mi-espacio-cero-880.webp",
+      "srcset": "/images/optimized/mobile-covers/mi-espacio-cero-880.webp 880w"
     },
     {
       "original": "/images/mobile-covers/suss.jpg",
       "originalWidth": 612,
       "originalHeight": 765,
       "originalBytes": 160775,
-      "variants": [],
-      "mainVariant": null,
-      "srcset": ""
+      "variants": [
+        {
+          "src": "/images/optimized/mobile-covers/suss-612.webp",
+          "width": 612,
+          "height": 765,
+          "bytes": 47344
+        }
+      ],
+      "mainVariant": "/images/optimized/mobile-covers/suss-612.webp",
+      "srcset": "/images/optimized/mobile-covers/suss-612.webp 612w"
     },
     {
       "original": "/images/sebastian-solanilla.svg",
@@ -2711,51 +3135,55 @@
       ],
       "mainVariant": "/images/optimized/suss/9_suss_product_design-1400.webp",
       "srcset": "/images/optimized/suss/9_suss_product_design-1280.webp 1280w, /images/optimized/suss/9_suss_product_design-1400.webp 1400w"
+    },
+    {
+      "original": "/images/be-your-packer/design-system-page-1.png",
+      "originalWidth": 1920,
+      "originalHeight": 9537,
+      "originalBytes": 1387487,
+      "variants": [
+        {
+          "src": "/images/optimized/be-your-packer/design-system-page-1-1280.webp",
+          "width": 1280,
+          "height": 6358,
+          "bytes": 351976
+        },
+        {
+          "src": "/images/optimized/be-your-packer/design-system-page-1-1920.webp",
+          "width": 1920,
+          "height": 9537,
+          "bytes": 605106
+        }
+      ],
+      "mainVariant": "/images/optimized/be-your-packer/design-system-page-1-1920.webp",
+      "srcset": "/images/optimized/be-your-packer/design-system-page-1-1280.webp 1280w, /images/optimized/be-your-packer/design-system-page-1-1920.webp 1920w"
+    },
+    {
+      "original": "/images/be-your-packer/design-system-page-2.png",
+      "originalWidth": 1920,
+      "originalHeight": 8834,
+      "originalBytes": 4378323,
+      "variants": [
+        {
+          "src": "/images/optimized/be-your-packer/design-system-page-2-1280.webp",
+          "width": 1280,
+          "height": 5889,
+          "bytes": 472360
+        },
+        {
+          "src": "/images/optimized/be-your-packer/design-system-page-2-1920.webp",
+          "width": 1920,
+          "height": 8834,
+          "bytes": 846786
+        }
+      ],
+      "mainVariant": "/images/optimized/be-your-packer/design-system-page-2-1920.webp",
+      "srcset": "/images/optimized/be-your-packer/design-system-page-2-1280.webp 1280w, /images/optimized/be-your-packer/design-system-page-2-1920.webp 1920w"
     }
   ],
   "errors": {
     "originalsWithoutVariants": [
-      "/images/about-hover/behind.png",
-      "/images/about-hover/curious.png",
-      "/images/about-hover/eye.png",
-      "/images/about-hover/product.png",
-      "/images/about-hover/something.png",
-      "/images/about/foto-1-crop.png",
-      "/images/about/foto-1.png",
-      "/images/bathroom-3d/1_bathroom_3d_render.png",
-      "/images/bathroom-3d/2_bathroom_3d_render.png",
-      "/images/bathroom-3d/3_bathroom_3d_render.png",
-      "/images/be-your-packer-1.jpg",
-      "/images/be-your-packer-2.png",
-      "/images/be-your-packer-3.jpg",
-      "/images/be-your-packer-4.png",
-      "/images/be-your-packer-5-web-design-cover.png",
-      "/images/be-your-packer/case-study-1.jpg",
-      "/images/be-your-packer/case-study-2.jpg",
-      "/images/be-your-packer/case-study-3.jpg",
-      "/images/beyourpacker/about project beyourpacker.png",
-      "/images/beyourpacker/navidad-y-otras beyourpacke.jpg",
-      "/images/beyourpacker/pagina-producto beyourpacker.jpg",
-      "/images/beyourpacker/portada beyourpacke.jpg",
-      "/images/kitchen-3d/1_kitchen_3d_render.png",
-      "/images/kitchen-3d/2_kitchen_3d_render.png",
-      "/images/kitchen-3d/3_kitchen_3d_render.png",
-      "/images/kitchen-3d/4_kitchen_3d_render.png",
-      "/images/luxenter/luxenter-cover.jpg",
-      "/images/luxenter/luxenter-web-1.jpg",
-      "/images/luxenter/luxenter-web-2.jpg",
-      "/images/luxenter/luxenter-web-3.jpg",
       "/images/mi-espacio-cero/4_mi_espacio_cero_social_media.gif",
-      "/images/mobile-covers/bathroom-3d.jpg",
-      "/images/mobile-covers/be-your-packer.jpg",
-      "/images/mobile-covers/bedroom-3d.jpg",
-      "/images/mobile-covers/ciento-dieciocho.jpg",
-      "/images/mobile-covers/donuts.jpg",
-      "/images/mobile-covers/keo.jpg",
-      "/images/mobile-covers/kitchen-3d.jpg",
-      "/images/mobile-covers/luxenter.jpg",
-      "/images/mobile-covers/mi-espacio-cero.jpg",
-      "/images/mobile-covers/suss.jpg",
       "/images/sebastian-solanilla.svg",
       "/images/ss-logo.svg"
     ],

@@ -7,7 +7,10 @@ const loadManifest = () => {
       .then((response) => response.ok ? response.json() : Promise.reject(new Error(`Image manifest ${response.status}`)))
       .then((manifest) => new Map(manifest.entries
         .filter((entry) => entry.mainVariant && entry.srcset)
-        .map((entry) => [entry.original, entry])));
+        // The HTML now points straight at a WebP variant (so the heavy original
+        // is never downloaded); match both the original and every variant.
+        .flatMap((entry) => [entry.original, ...entry.variants.map((variant) => variant.src)]
+          .map((key) => [key, entry]))));
   }
   return manifestPromise;
 };
@@ -15,6 +18,8 @@ const loadManifest = () => {
 const getSizes = (image) => {
   if (image.closest(".hero-editorial__statement")) return "25vw";
   if (image.closest(".orbit-card-media")) return "(max-width: 700px) 80vw, 60vw";
+  if (image.closest(".xp-slide__media, .sago-experience-test__company-preview")) return "(max-width: 700px) 90vw, 320px";
+  if (image.closest(".about")) return "(max-width: 800px) 90vw, 35vw";
   return "100vw";
 };
 
@@ -31,20 +36,10 @@ const enhanceImage = (image, entries) => {
   image.height = entry.originalHeight;
   image.decoding = "async";
 
-  const webp = document.createElement("source");
-  webp.type = "image/webp";
-  webp.srcset = entry.srcset;
-  webp.sizes = getSizes(image);
-
-  const picture = image.closest("picture");
-  if (picture) {
-    // Existing media sources (notably mobile covers) remain first.
-    picture.insertBefore(webp, image);
-  } else {
-    const wrapper = document.createElement("picture");
-    image.before(wrapper);
-    wrapper.append(webp, image);
-  }
+  // srcset directly on the <img>: the browser picks the right width and any
+  // <source media> already present (mobile covers) keeps priority.
+  image.sizes = getSizes(image);
+  image.srcset = entry.srcset;
 };
 
 export const enhanceManifestImages = async (root = document) => {
