@@ -49,7 +49,23 @@
     <header class="site-header">
       <a class="brand brand-mark" href="/" aria-label="Sebastian Solanilla"><span class="brand-logo-bracket" aria-hidden="true">[</span><span class="brand-logo-s" aria-hidden="true">S</span><span class="brand-logo-bracket" aria-hidden="true">]</span></a>
       <nav id="main-navigation" aria-label="Main navigation">
-        <a href="/#work">PROJECTS</a>
+        <!-- nav-projects:start -->
+        <div class="nav-item nav-item--projects">
+          <a href="/#work" class="nav-item__link">PROJECTS</a>
+          <ul class="nav-submenu" aria-label="Projects">
+            <li><a href="/work/be-your-packer/">Be Your Packer</a></li>
+            <li><a href="/work/donuts/">Donuts</a></li>
+            <li><a href="/work/luxenter/" aria-current="page">Luxenter</a></li>
+            <li><a href="/work/suss/">SÜSS</a></li>
+            <li><a href="/work/ciento-dieciocho/">Ciento Dieciocho</a></li>
+            <li><a href="/work/keo/">KEO</a></li>
+            <li><a href="/work/mi-espacio-cero/">Mi Espacio Cero</a></li>
+            <li><a href="/work/bathroom-3d/">Bathroom 3D</a></li>
+            <li><a href="/work/bedroom-3d/">Bedroom 3D</a></li>
+            <li><a href="/work/kitchen-3d/">Kitchen 3D</a></li>
+          </ul>
+        </div>
+        <!-- nav-projects:end -->
         <a href="/#about">ABOUT ME</a>
         <a href="/#experience">EXPERIENCE</a>
         <a href="/#contact">GET IN TOUCH</a>
@@ -82,5 +98,6 @@
       </nav>
     </main>
     <script type="module" src="/js/project-page.js"></script>
+    <script type="module" src="/js/nav-projects.js"></script>
   </body>
 </html>

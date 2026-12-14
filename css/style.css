@@ -3877,3 +3877,93 @@ summary:focus-visible,
   min-height: 44px;
   font-size: clamp(15px, 1.2vw, 18px);
 }
+
+/* ==========================================================================
+   Menú: desplegable de proyectos bajo WORK / PROJECTS (solo texto, sin fondo)
+   ========================================================================== */
+.nav-item { position: relative; display: flex; align-items: center; }
+.nav-item__link { display: inline-flex; align-items: center; gap: 6px; }
+.nav-item__link::after {
+  content: "";
+  width: 5px;
+  height: 5px;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: translateY(-2px) rotate(45deg);
+  transition: transform 200ms ease;
+}
+.nav-submenu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  display: grid;
+  gap: 9px;
+  min-width: max-content;
+  margin: 0;
+  padding: 16px 0 0;
+  list-style: none;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(-6px);
+  transition: opacity 200ms ease, transform 240ms ease, visibility 0s linear 240ms;
+}
+.nav-submenu a {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: .04em;
+  line-height: 1.2;
+  text-transform: uppercase;
+  white-space: nowrap;
+  border-bottom: 1px solid transparent;
+  transition: border-color 160ms ease, opacity 160ms ease;
+}
+.nav-submenu a:hover,
+.nav-submenu a:focus-visible,
+.nav-submenu a[aria-current="page"] { border-bottom-color: currentColor; }
+
+@media (min-width: 801px) {
+  .nav-item:hover .nav-submenu,
+  .nav-item:focus-within .nav-submenu,
+  .nav-item.is-open .nav-submenu {
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+    transition: opacity 200ms ease, transform 240ms ease, visibility 0s;
+  }
+  .nav-item:hover .nav-item__link::after,
+  .nav-item:focus-within .nav-item__link::after,
+  .nav-item.is-open .nav-item__link::after { transform: translateY(1px) rotate(-135deg); }
+}
+
+/* Móvil: el menú lateral tenía los enlaces a 9 px y sin fondo, encima del
+   contenido. Enlaces grandes, fondo oscuro para el panel y proyectos siempre
+   visibles bajo WORK. */
+@media (max-width: 800px) {
+  .site-header nav {
+    overflow-y: auto;
+    background: rgba(28, 28, 28, .97);
+    width: min(86vw, 340px);
+    gap: 22px;
+  }
+  .site-header nav a,
+  .site-header nav .nav-item__link { display: inline-flex; font-size: clamp(26px, 8vw, 34px); line-height: 1; }
+  .site-header nav .nav-item { flex-direction: column; align-items: flex-end; gap: 14px; }
+  .site-header nav .nav-item__link::after { display: none; }
+  .site-header nav .nav-submenu {
+    position: static;
+    justify-items: end;
+    gap: 2px;
+    padding: 0;
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+  }
+  .site-header nav .nav-submenu a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 36px;
+    font-size: 15px;
+    opacity: .8;
+  }
+}
