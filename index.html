@@ -2079,8 +2079,8 @@
         const mediaRatio = baseMedia?.offsetHeight ? baseMedia.offsetHeight / Math.max(baseMedia.offsetWidth, 1) : .75;
         const anchorY = baseCard?.offsetTop || stageHeight / 2;
         const areaWidth = stageWidth * (mobile ? .9 : .8);
-        const areaTop = stageHeight * (mobile ? .2 : .25);
-        const areaBottom = stageHeight * (mobile ? .78 : .72);
+        const areaTop = stageHeight * (mobile ? .16 : .25);
+        const areaBottom = stageHeight * (mobile ? .72 : .72);
         const areaHeight = areaBottom - areaTop;
         const gridGap = mobile ? 12 : clamp(stageWidth * .02, 18, 36);
         const gridSlot = (categoryIndex, localIndex) => {
