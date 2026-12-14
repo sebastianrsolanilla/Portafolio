@@ -2127,7 +2127,7 @@
           };
           const deck = {
             x: stageWidth / 2 - deckWidth * (mobile ? .35 : .55) + (cardSeed(index, 4) - .5) * 16,
-            y: areaBottom - anchorY - deckWidth * .2 + (cardSeed(index, 5) - .5) * 14,
+            y: areaBottom - anchorY - deckWidth * mediaRatio * (mobile ? .2 : .85) + (cardSeed(index, 5) - .5) * 14,
             scale: deckWidth / baseWidth,
             rotation: 4 + (cardSeed(index, 6) - .5) * 16,
             opacity: .96
