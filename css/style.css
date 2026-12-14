@@ -3980,3 +3980,32 @@ summary:focus-visible,
     opacity: .85;
   }
 }
+
+/* ==========================================================================
+   MY WORK: pila de portadas → rejilla por categoría
+   ========================================================================== */
+.projects-track .orbit-card-title {
+  display: block;
+  margin-top: .7em;
+  color: var(--projects-foreground);
+  font-family: "Thunder", var(--font-display);
+  font-size: var(--grid-title-size, 15px);
+  font-weight: 600;
+  letter-spacing: .04em;
+  line-height: 1;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+  opacity: var(--project-title-opacity, 0);
+}
+.projects-track .orbit-card-title .orbit-card-bracket { display: none; }
+.projects-track .orbit-card-name { margin: 0 !important; }
+
+/* Botones de categoría: muestran el nombre de la categoría anterior/siguiente. */
+.projects-mobile-nav {
+  font-family: "Thunder", var(--font-display) !important;
+  font-size: clamp(16px, 1.1vw + 8px, 22px) !important;
+  font-weight: 600 !important;
+  letter-spacing: .05em !important;
+  white-space: nowrap;
+}
