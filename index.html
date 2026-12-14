@@ -3,13 +3,34 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Portfolio of Sebastian Solanilla, Product Designer." />
+    <meta name="description" content="Sebastian Solanilla, Product Designer based in Madrid. UX/UI, information architecture and visual design for B2B platforms, e-commerce and digital products." />
     <link rel="canonical" href="https://sebastiansolanilla.com/" />
     <meta property="og:title" content="Sebastian Solanilla — Product Designer" />
-    <meta property="og:description" content="Portfolio of Sebastian Solanilla, Product Designer." />
-    <meta property="og:image" content="https://sebastiansolanilla.com/images/hero-portrait.png" />
+    <meta property="og:description" content="Product Designer based in Madrid. UX/UI, information architecture and visual design for B2B, e-commerce and digital products." />
+    <meta property="og:image" content="https://sebastiansolanilla.com/images/og/hero-portrait.jpg" />
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://sebastiansolanilla.com/" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Portrait of Sebastian Solanilla" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Sebastian Solanilla",
+        "jobTitle": "Product Designer",
+        "url": "https://sebastiansolanilla.com/",
+        "image": "https://sebastiansolanilla.com/images/og/hero-portrait.jpg",
+        "email": "mailto:sebastiansolanilla@gmail.com",
+        "address": { "@type": "PostalAddress", "addressLocality": "Madrid", "addressCountry": "ES" },
+        "knowsAbout": ["Product Design", "UX/UI", "Information Architecture", "B2B", "E-commerce"],
+        "alumniOf": [
+          { "@type": "CollegeOrUniversity", "name": "Universidad Complutense de Madrid" },
+          { "@type": "CollegeOrUniversity", "name": "Universidad El Bosque" }
+        ]
+      }
+    </script>
     <title>Sebastian Solanilla — Product Designer</title>
     <link rel="icon" href="images/ss-logo.svg" type="image/svg+xml" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -32,7 +53,7 @@
       <rect width="100%" height="100%" filter="url(#fluid-film-grain-noise)" />
     </svg>
     <div class="grain-layer grain-layer-base" aria-hidden="true"></div>
-    <div class="intro-loader" id="intro-loader" role="status" aria-live="polite" aria-label="Cargando portfolio">
+    <div class="intro-loader" id="intro-loader" role="status" aria-live="polite" aria-label="Loading portfolio">
       <div class="intro-panel intro-panel-blue" aria-hidden="true"></div>
       <div class="intro-panel intro-panel-red" aria-hidden="true"></div>
       <div class="intro-panel intro-panel-cream" aria-hidden="true"></div>
@@ -49,18 +70,18 @@
         <span class="brand-logo-s" aria-hidden="true">S</span>
         <span class="brand-logo-bracket" aria-hidden="true">]</span>
       </a>
-      <a class="header-identity" href="#top" aria-label="Volver al inicio" aria-hidden="true" tabindex="-1">
+      <a class="header-identity" href="#top" aria-label="Back to top" aria-hidden="true" tabindex="-1">
         <span class="header-identity-bracket" aria-hidden="true">[</span>
         <span class="header-identity-name"><span>SEBASTIAN</span><span>SOLANILLA</span></span>
         <span class="header-identity-bracket" aria-hidden="true">]</span>
       </a>
-      <button class="menu-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-navigation">
+      <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="main-navigation">
         <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
       </button>
       <nav id="main-navigation" aria-label="Main navigation">
         <a href="#work">WORK</a>
         <a href="#about">ABOUT ME</a>
-        <a href="#experience">EXP.</a>
+        <a href="#experience">EXPERIENCE</a>
         <a href="#contact">GET IN TOUCH</a>
       </nav>
     </header>
@@ -68,7 +89,7 @@
     <main id="top">
       <section class="hero hero-editorial" aria-labelledby="hero-editorial-title">
         <div class="hero-editorial__background" aria-hidden="true">
-          <img src="images/hero/hero-background.png" alt="" />
+          <img src="images/optimized/hero/hero-background-1280.webp" alt="" />
         </div>
         <div class="hero-editorial__shade" aria-hidden="true"></div>
         <canvas class="fluid-background" id="fluid-background" aria-hidden="true"></canvas>
@@ -79,7 +100,7 @@
           </div>
           <div class="hero-editorial__statement">
             <h1 id="hero-editorial-title">GOOD IDEAS<br />DESERVE TO<br />EXIST.</h1>
-            <img src="images/hero-portrait.png" alt="Portrait of Sebastian Solanilla" fetchpriority="high" decoding="async" />
+            <img src="images/optimized/hero-portrait-1280.webp" alt="Portrait of Sebastian Solanilla" fetchpriority="high" decoding="async" />
           </div>
           <p class="hero-editorial__disciplines">UX/UI · INFORMATION ARCHITECTURE · B2B</p>
           <div class="hero-editorial__footer">
@@ -94,16 +115,16 @@
           <div class="projects-orbit-stage">
             <div class="projects-heading">
               <p class="section-kicker">SELECTED PROJECTS</p>
-              <h2 id="work-title">[MY WORK]</h2>
+              <h2 id="work-title"><span aria-hidden="true">[</span>MY WORK<span aria-hidden="true">]</span></h2>
               <p class="projects-intro">A continuous orbit through product, editorial and brand experiences.</p>
             </div>
             <div class="orbit-axis" aria-hidden="true"></div>
             <div class="projects-orbit-title" aria-hidden="true"></div>
             <div class="projects-track" aria-live="polite"></div>
             <p class="projects-active-description" aria-live="polite"><strong></strong><span></span></p>
-            <div class="projects-mobile-navigation" aria-label="Navegación de proyectos">
-              <button class="projects-mobile-nav projects-mobile-prev" type="button" aria-label="Proyecto anterior">PREVIOUS</button>
-              <button class="projects-mobile-nav projects-mobile-next" type="button" aria-label="Proyecto siguiente">NEXT</button>
+            <div class="projects-mobile-navigation" aria-label="Project navigation">
+              <button class="projects-mobile-nav projects-mobile-prev" type="button" aria-label="Previous project">PREVIOUS</button>
+              <button class="projects-mobile-nav projects-mobile-next" type="button" aria-label="Next project">NEXT</button>
             </div>
             <div class="projects-caption">
               <span class="projects-index">01 / 10</span>
@@ -122,21 +143,21 @@
       <section class="about" id="about" aria-labelledby="about-title">
         <div class="about-stage">
           <div class="about-image">
-            <img src="images/about/foto-1-crop.png" alt="Sebastian Solanilla sentado en una silla" />
+            <img src="images/optimized/about/foto-1-crop-1024.webp" alt="Sebastian Solanilla sitting on a chair" />
           </div>
           <div class="about-copy">
-            <h2 id="about-title">[ ABOUT ME ]</h2>
+            <h2 id="about-title"><span aria-hidden="true">[ </span>ABOUT ME<span aria-hidden="true"> ]</span></h2>
             <p class="origin"><span class="origin-made"><strong>MADE IN</strong> COLOMBIA</span><br /><span class="origin-based"><strong>BASED IN</strong> MADRID.</span></p>
             <div class="portrait-note"><div class="mini-image"></div><p>Outside design, you'll probably find me walking around a new city, taking photos of random details, building LEGO, cooking something, at a concert, travelling or simply enjoying some time on my own. Music, photography, cinema, objects, people and spontaneous everyday moments constantly find their way into how I see and think about design.<br /><br />I don't believe everything needs to be taken too seriously. Design should never be boring. It can be simple and useful while still having character, making people curious and, hopefully, bringing a little joy along the way.</p></div>
             <p>The Master’s in Design strengthened my ability to approach design through research, strategy, and visual communication. It expanded my perspective beyond product development, allowing me to explore how design can respond to complex problems, communicate ideas clearly, and create meaningful experiences.</p>
           </div>
           <div class="about-editorial" aria-label="About Sebastian Solanilla">
-            <p class="about-editorial-lead about-editorial-lead--desktop">Curious by nature, a little obsessed with details, and always interested in understanding why things work the way they do and how they could work better.<br /><br />My background is in Industrial Design, but I've never really stayed in just one side of design. I've moved between physical and digital products, visual design, 3D, branding and, eventually, UX/UI and digital experiences. It wasn't a perfectly planned path more a mix of curiosity, experimentation and following the things that genuinely interested me.<br /><br />What I enjoy most is seeing an idea become real. That moment when a thought becomes a sketch, a sketch becomes a concept, and eventually something you can see, touch or interact with. I like experimenting, questioning, refining and finding that little something that gives each project its own personality.</p>
+            <p class="about-editorial-lead about-editorial-lead--desktop">Curious by nature, a little obsessed with details, and always interested in understanding why things work the way they do and how they could work better.<br /><br />My background is in Industrial Design, but I've never really stayed in just one side of design. I've moved between physical and digital products, visual design, 3D, branding and, eventually, UX/UI and digital experiences. It wasn't a perfectly planned path, more a mix of curiosity, experimentation and following the things that genuinely interested me.<br /><br />What I enjoy most is seeing an idea become real. That moment when a thought becomes a sketch, a sketch becomes a concept, and eventually something you can see, touch or interact with. I like experimenting, questioning, refining and finding that little something that gives each project its own personality.</p>
             <div class="about-editorial-mobile">
               <p class="about-editorial-lead">Curious by nature, a little obsessed with details, and always interested in understanding why things work the way they do and how they could work better.</p>
               <details class="about-editorial-more">
                 <summary>READ MORE</summary>
-                <p>My background is in Industrial Design, but I've never really stayed in just one side of design. I've moved between physical and digital products, visual design, 3D, branding and, eventually, UX/UI and digital experiences. It wasn't a perfectly planned path more a mix of curiosity, experimentation and following the things that genuinely interested me.</p>
+                <p>My background is in Industrial Design, but I've never really stayed in just one side of design. I've moved between physical and digital products, visual design, 3D, branding and, eventually, UX/UI and digital experiences. It wasn't a perfectly planned path, more a mix of curiosity, experimentation and following the things that genuinely interested me.</p>
                 <p>What I enjoy most is seeing an idea become real. That moment when a thought becomes a sketch, a sketch becomes a concept, and eventually something you can see, touch or interact with. I like experimenting, questioning, refining and finding that little something that gives each project its own personality.</p>
               </details>
             </div>
@@ -153,7 +174,7 @@
         <div class="experience-lead">
           <div class="experience-lead__inner">
             <div class="experience-lead__intro">
-              <p class="experience-lead__eyebrow">[EXP.]</p>
+              <p class="experience-lead__eyebrow"><span aria-hidden="true">[</span>EXPERIENCE<span aria-hidden="true">]</span></p>
               <p class="experience-lead__copy experience-lead__copy--desktop">Almost eight years of designing, learning, changing perspectives and figuring things out along the way.<br /><br />My journey has taken me through different sides of design, from physical products, packaging and visual communication to branding, e-commerce, UX/UI and digital products. Each role has brought a different way of thinking, new people to learn from and new problems to solve.<br /><br />Working alongside developers, marketing teams, production, sales, content and other creatives has taught me that good design rarely happens in isolation. It comes from listening, asking the right questions, understanding different perspectives and connecting the dots.<br /><br />Over time, I’ve learned not only how to design things, but how to understand the systems, people and decisions behind them. Today, I bring all those experiences together in my work as a <strong>Product Designer,</strong> creating digital experiences for B2B and e-commerce while still carrying with me everything I learned from designing beyond the screen.</p>
               <div class="experience-lead__copy experience-lead__copy--mobile">
                 <p>Almost eight years of designing, learning, changing perspectives and figuring things out along the way.</p>
@@ -186,7 +207,7 @@
           <div class="sago-experience-test__summary">
             <p class="sago-experience-test__intro">Led the end-to-end redesign of the company's B2B digital platform, transforming information architecture, user experience, branding, and content structure to create a scalable and intuitive customer experience.</p>
             <span class="sago-experience-test__company">
-              <span class="sago-experience-test__company-preview" aria-hidden="true"><img src="images/beyourpacker/portada%20beyourpacke.jpg" alt="" /></span>
+              <span class="sago-experience-test__company-preview" aria-hidden="true"><img src="images/optimized/beyourpacker/portada-beyourpacke-1280.webp" alt="" /></span>
               <span class="sago-experience-test__company-label">Sago Packaging Solutions</span>
             </span>
           </div>
@@ -196,7 +217,7 @@
 
       <section class="education" id="education" aria-labelledby="education-title">
         <div class="education-intro">
-          <h2 id="education-title"><span>[EDUCATION</span> <span>BACKGROUND]</span></h2>
+          <h2 id="education-title"><span><span aria-hidden="true">[</span>EDUCATION</span> <span>BACKGROUND<span aria-hidden="true">]</span></span></h2>
           <p>My education has never been about learning just one side of design. It started with Industrial Design, where I learned how physical products are imagined, researched, developed, prototyped and brought to life understanding materials, manufacturing, functionality and the people they are made for. From there, I moved into Design, UX/UI and Web Design, expanding that same way of thinking into digital products, interfaces and experiences. Together, these disciplines gave me something I value most: an end-to-end understanding of the product design process.</p>
         </div>
         <div class="education-grid" aria-label="Education background">
@@ -278,12 +299,12 @@
       const closeMenu = () => {
         document.body.classList.remove("menu-open");
         menuToggle.setAttribute("aria-expanded", "false");
-        menuToggle.setAttribute("aria-label", "Abrir menú");
+        menuToggle.setAttribute("aria-label", "Open menu");
       };
       menuToggle.addEventListener("click", () => {
         const isOpen = document.body.classList.toggle("menu-open");
         menuToggle.setAttribute("aria-expanded", String(isOpen));
-        menuToggle.setAttribute("aria-label", isOpen ? "Cerrar menú" : "Abrir menú");
+        menuToggle.setAttribute("aria-label", isOpen ? "Close menu" : "Open menu");
       });
       mainNavigation.querySelectorAll("a").forEach((link) => link.addEventListener("click", closeMenu));
       document.addEventListener("keydown", (event) => {
@@ -569,7 +590,7 @@
             location: "Madrid",
             country: "Spain.",
             tag: "Digital product",
-            cover: "images/beyourpacker/portada beyourpacke.jpg",
+            cover: "images/optimized/beyourpacker/portada-beyourpacke-1280.webp",
             lead: "Led the end-to-end redesign of the company's B2B digital platform, transforming information architecture, user experience, branding, and content structure to create a scalable and intuitive customer experience.",
             details: [
               "Modernized the company's visual identity and digital presence to strengthen its positioning in the premium B2B packaging market.",
@@ -589,7 +610,7 @@
             country: "Colombia.",
             tag: "Visual design",
             projectTitle: "Mi espacio cero",
-            cover: "images/mi-espacio-cero/2_mi_espacio_cero_social_media.jpg",
+            cover: "images/optimized/mi-espacio-cero/2_mi_espacio_cero_social_media-1280.webp",
             linkLabel: "[View project]",
             lead: "Supported the development of visual communication and digital marketing assets for a wellness brand, strengthening consistency across social media, editorial content, and promotional materials.",
             details: [
@@ -608,7 +629,7 @@
             country: "Spain.",
             tag: "Digital design",
             projectTitle: "Donuts",
-            cover: "images/donuts/10_donuts_web_design_portada.jpg",
+            cover: "images/optimized/donuts/10_donuts_web_design_portada-1280.webp",
             linkLabel: "[View project]",
             lead: "Contributed to the design and implementation of digital experiences for a jewelry e-commerce brand, creating landing pages, email campaigns, and marketing assets across web and print.",
             details: [
@@ -795,7 +816,7 @@
       if (sagoExperienceTest) {
         const sagoExperiences = [
           {
-            period: "24’–26’", role: "Product Designer", company: "Sago Packaging Solutions", preview: "images/beyourpacker/portada%20beyourpacke.jpg", background: "#CA4C50", theme: "sago",
+            period: "24’–26’", role: "Product Designer", company: "Sago Packaging Solutions", preview: "images/optimized/beyourpacker/portada-beyourpacke-1280.webp", background: "#CA4C50", theme: "sago",
             intro: "Led the end-to-end redesign of the company's B2B digital platform, transforming information architecture, user experience, branding, and content structure to create a scalable and intuitive customer experience.",
             items: [
               { keyword: "Designed", descriptor: "Responsive<br>interfaces", description: "Designed responsive interfaces, user flows and reusable UI components to streamline the quotation request experience.", row: 2 },
@@ -808,7 +829,7 @@
             ]
           },
           {
-            period: "24’–25’", role: "Product Designer", company: "Be Your Packer", projectTitle: "Be Your Packer", preview: "images/be-your-packer-5-web-design-cover.png", background: "var(--blue)", theme: "packer",
+            period: "24’–25’", role: "Product Designer", company: "Be Your Packer", projectTitle: "Be Your Packer", preview: "images/optimized/be-your-packer-5-web-design-cover-1280.webp", background: "var(--blue)", theme: "packer",
             intro: "Led the digital redesign of Be Your Packer, transforming the spin-off into a more modern and intuitive e-commerce experience while aligning its digital presence with the brand's commercial goals.",
             items: [
               { keyword: "Refreshed", descriptor: "Visual<br>identity", description: "Established a refreshed visual identity and translated it into a cohesive e-commerce experience.", row: 1 },
@@ -819,7 +840,7 @@
             ]
           },
           {
-            period: "23’", role: "Digital Design Intern", company: "Luxenter", projectTitle: "Luxenter", preview: "images/luxenter/luxenter-cover.jpg", background: "#3C2A20", theme: "luxenter",
+            period: "23’", role: "Digital Design Intern", company: "Luxenter", projectTitle: "Luxenter", preview: "images/optimized/luxenter/luxenter-cover-1280.webp", background: "#3C2A20", theme: "luxenter",
             intro: "Contributed to the design and implementation of digital experiences for a jewelry e-commerce brand, creating landing pages, email campaigns, and marketing assets across web and print.",
             items: [
               { keyword: "Designed", descriptor: "Responsive<br>landing pages", description: "Designed and built responsive landing pages from scratch in Elementor for marketing campaigns and product launches.", row: 1 },
@@ -831,7 +852,7 @@
             ]
           },
           {
-            period: "21’–25’", role: "Digital Designer", company: "Mi Espacio Cero", projectTitle: "Mi espacio cero", preview: "images/mi-espacio-cero/2_mi_espacio_cero_social_media.jpg", background: "#0D2823", theme: "mi-espacio-cero",
+            period: "21’–25’", role: "Digital Designer", company: "Mi Espacio Cero", projectTitle: "Mi espacio cero", preview: "images/optimized/mi-espacio-cero/2_mi_espacio_cero_social_media-1280.webp", background: "#0D2823", theme: "mi-espacio-cero",
             intro: "Supported the development of visual communication and digital marketing assets for a wellness brand, strengthening consistency across social media, editorial content, and promotional materials.",
             items: [
               { keyword: "Developed", descriptor: "Visual assets and<br>social media content", description: "Developed visual assets and social media content aligned with the brand identity.", row: 1 },
@@ -982,30 +1003,30 @@
           backgroundColor: "#333333",
           cursorColor: "#CA4C50",
           projects: [
-            { title: "Sago Packaging Solutions", label: "SAGO", detail: "Digital product", tone: "sago", cover: "images/beyourpacker/portada beyourpacke.jpg", hidden: true },
-            { title: "Be Your Packer", label: "BE YOUR", detail: "E-commerce", tone: "packer", cover: "images/be-your-packer-5-web-design-cover.png", mobileCover: "images/mobile-covers/be-your-packer.jpg", gallery: [
+            { title: "Sago Packaging Solutions", label: "SAGO", detail: "Digital product", tone: "sago", cover: "images/optimized/beyourpacker/portada-beyourpacke-1280.webp", hidden: true },
+            { title: "Be Your Packer", label: "BE YOUR", detail: "E-commerce", tone: "packer", cover: "images/optimized/be-your-packer-5-web-design-cover-1280.webp", mobileCover: "images/optimized/mobile-covers/be-your-packer-1280.webp", gallery: [
               { type: "video", src: "https://player.vimeo.com/video/1135297527?badge=0&autopause=0&player_id=0&app_id=58479&autoplay=1&muted=1&loop=1&controls=0&background=1", width: 2800, height: 1602 },
               { type: "video", src: "https://player.vimeo.com/video/1137192683?badge=0&autopause=0&player_id=0&app_id=58479&autoplay=1&muted=1&loop=1&controls=0&background=1", width: 2800, height: 1400 },
-              "images/be-your-packer/design-system-page-1.png",
+              "images/optimized/be-your-packer/design-system-page-1-1280.webp",
               { type: "video", src: "https://player.vimeo.com/video/1137180778?badge=0&autopause=0&player_id=0&app_id=58479&autoplay=1&muted=1&loop=1&controls=0&background=1", width: 2800, height: 1919 },
               { type: "video", src: "https://player.vimeo.com/video/1135304855?badge=0&autopause=0&player_id=0&app_id=58479&autoplay=1&muted=1&loop=1&controls=0&background=1", width: 2800, height: 1575 },
-              "images/be-your-packer/design-system-page-2.png"
+              "images/optimized/be-your-packer/design-system-page-2-1280.webp"
             ] },
-            { title: "Donuts", label: "DONUTS", detail: "Web design", tone: "donuts", cover: "images/donuts/10_donuts_web_design_portada.jpg", mobileCover: "images/mobile-covers/donuts.jpg", gallery: [
-              "images/donuts/1_donuts_web_design.jpg.png",
-              "images/donuts/2_donuts_web_design.jpg.png",
-              "images/donuts/3_donuts_web_design.jpg.png",
-              "images/donuts/4_donuts_web_design.jpg.png",
-              "images/donuts/5_donuts_web_design.jpg.png",
-              "images/donuts/6_donuts_web_design.jpg.png",
-              "images/donuts/7_donuts_web_design.jpg.png",
-              "images/donuts/8_donuts_web_design.jpg.jpg",
-              "images/donuts/9_donuts_web_design.jpg"
+            { title: "Donuts", label: "DONUTS", detail: "Web design", tone: "donuts", cover: "images/optimized/donuts/10_donuts_web_design_portada-1280.webp", mobileCover: "images/optimized/mobile-covers/donuts-1200.webp", gallery: [
+              "images/optimized/donuts/1_donuts_web_design-1280.webp",
+              "images/optimized/donuts/2_donuts_web_design-1280.webp",
+              "images/optimized/donuts/3_donuts_web_design-1280.webp",
+              "images/optimized/donuts/4_donuts_web_design-1280.webp",
+              "images/optimized/donuts/5_donuts_web_design-1280.webp",
+              "images/optimized/donuts/6_donuts_web_design-1280.webp",
+              "images/optimized/donuts/7_donuts_web_design-1280.webp",
+              "images/optimized/donuts/8_donuts_web_design-1920.webp",
+              "images/optimized/donuts/9_donuts_web_design-1280.webp"
             ] },
-            { title: "Luxenter", label: "LUXENTER", detail: "Web design", tone: "luxenter", cover: "images/luxenter/luxenter-cover.jpg", mobileCover: "images/mobile-covers/luxenter.jpg", gallery: [
-              "images/luxenter/luxenter-web-1.jpg",
-              "images/luxenter/luxenter-web-2.jpg",
-              "images/luxenter/luxenter-web-3.jpg"
+            { title: "Luxenter", label: "LUXENTER", detail: "Web design", tone: "luxenter", cover: "images/optimized/luxenter/luxenter-cover-1280.webp", mobileCover: "images/optimized/mobile-covers/luxenter-1200.webp", gallery: [
+              "images/optimized/luxenter/luxenter-web-1-1280.webp",
+              "images/optimized/luxenter/luxenter-web-2-1280.webp",
+              "images/optimized/luxenter/luxenter-web-3-1280.webp"
             ] },
           ]
         },
@@ -1016,67 +1037,67 @@
           backgroundColor: "#F6D087",
           cursorColor: "#16564A",
           projects: [
-            { title: "SÜSS", label: "SÜSS", detail: "Product design", tone: "suss", cover: "images/suss/20_suss_product_design_portada.png", mobileCover: "images/mobile-covers/suss.jpg", gallery: [
-              "images/suss/1_suss_product_design.png",
-              "images/suss/2_suss_product_design.png",
-              { group: "pair", src: "images/suss/3_suss_product_design.png" },
-              { group: "pair", src: "images/suss/4_suss_product_design.png" },
-              "images/suss/5_suss_product_design.png",
-              "images/suss/6_suss_product_design.png",
-              "images/suss/7_suss_product_design.png",
-              "images/suss/8_suss_product_design.png",
-              { group: "pair", src: "images/suss/9_suss_product_design.png" },
-              { group: "pair", src: "images/suss/10_suss_product_design.png" },
-              "images/suss/11_suss_product_design.png",
-              { group: "pair", src: "images/suss/12_suss_product_design.png" },
-              { group: "pair", src: "images/suss/13_suss_product_design.png" },
-              "images/suss/14_suss_product_design.png",
-              "images/suss/15_suss_product_design.png",
-              "images/suss/16_suss_product_design.png",
-              "images/suss/17_suss_product_design.png",
-              "images/suss/18_suss_product_design.png"
+            { title: "SÜSS", label: "SÜSS", detail: "Product design", tone: "suss", cover: "images/optimized/suss/20_suss_product_design_portada-1280.webp", mobileCover: "images/optimized/mobile-covers/suss-612.webp", gallery: [
+              "images/optimized/suss/1_suss_product_design-1280.webp",
+              "images/optimized/suss/2_suss_product_design-1280.webp",
+              { group: "pair", src: "images/optimized/suss/3_suss_product_design-1800.webp" },
+              { group: "pair", src: "images/optimized/suss/4_suss_product_design-1280.webp" },
+              "images/optimized/suss/5_suss_product_design-1280.webp",
+              "images/optimized/suss/6_suss_product_design-1280.webp",
+              "images/optimized/suss/7_suss_product_design-1280.webp",
+              "images/optimized/suss/8_suss_product_design-1280.webp",
+              { group: "pair", src: "images/optimized/suss/9_suss_product_design-1280.webp" },
+              { group: "pair", src: "images/optimized/suss/10_suss_product_design-1280.webp" },
+              "images/optimized/suss/11_suss_product_design-1920.webp",
+              { group: "pair", src: "images/optimized/suss/12_suss_product_design-1280.webp" },
+              { group: "pair", src: "images/optimized/suss/13_suss_product_design-1280.webp" },
+              "images/optimized/suss/14_suss_product_design-1280.webp",
+              "images/optimized/suss/15_suss_product_design-1280.webp",
+              "images/optimized/suss/16_suss_product_design-1280.webp",
+              "images/optimized/suss/17_suss_product_design-1280.webp",
+              "images/optimized/suss/18_suss_product_design-1280.webp"
             ] },
-            { title: "CIENTO DIECIOCHO", label: "118", detail: "Product design", tone: "ciento-dieciocho", cover: "images/ciento-dieciocho/21_118_product_design_portada.jpg", mobileCover: "images/mobile-covers/ciento-dieciocho.jpg", gallery: [
-              "images/ciento-dieciocho/20_118_product_design.png",
-              "images/ciento-dieciocho/15_118_product_design.png",
-              "images/ciento-dieciocho/16_118_product_design.png",
-              "images/ciento-dieciocho/1_118_product_design.png",
-              "images/ciento-dieciocho/2_118_product_design.png",
-              "images/ciento-dieciocho/3_118_product_design.png",
-              "images/ciento-dieciocho/4_118_product_design.png",
-              "images/ciento-dieciocho/5_118_product_design.png",
-              "images/ciento-dieciocho/6_118_product_design.png",
-              "images/ciento-dieciocho/7_118_product_design.png",
-              "images/ciento-dieciocho/8_118_product_design.png",
-              { group: "collage", src: "images/ciento-dieciocho/25_118_product_design.png" },
-              { group: "collage", src: "images/ciento-dieciocho/27_118_product_design.png" },
-              { group: "collage", src: "images/ciento-dieciocho/24_118_product_design.png" },
-              { group: "collage", src: "images/ciento-dieciocho/28_118_product_design.png" },
-              { group: "collage", src: "images/ciento-dieciocho/26_118_product_design.png" },
-              { group: "collage", src: "images/ciento-dieciocho/23_118_product_design.png" },
-              { group: "collage", src: "images/ciento-dieciocho/22_118_product_design.png" },
-              "images/ciento-dieciocho/10_118_product_design.png",
-              "images/ciento-dieciocho/11_118_product_design.png",
-              "images/ciento-dieciocho/12_118_product_design.png",
-              { group: "pair", src: "images/ciento-dieciocho/13_118_product_design.png" },
-              { group: "pair", src: "images/ciento-dieciocho/14_118_product_design.png" },
-              "images/ciento-dieciocho/29_118_product_design.png"
+            { title: "CIENTO DIECIOCHO", label: "118", detail: "Product design", tone: "ciento-dieciocho", cover: "images/optimized/ciento-dieciocho/21_118_product_design_portada-1280.webp", mobileCover: "images/optimized/mobile-covers/ciento-dieciocho-1200.webp", gallery: [
+              "images/optimized/ciento-dieciocho/20_118_product_design-1280.webp",
+              "images/optimized/ciento-dieciocho/15_118_product_design-1280.webp",
+              "images/optimized/ciento-dieciocho/16_118_product_design-1280.webp",
+              "images/optimized/ciento-dieciocho/1_118_product_design-1280.webp",
+              "images/optimized/ciento-dieciocho/2_118_product_design-1280.webp",
+              "images/optimized/ciento-dieciocho/3_118_product_design-1280.webp",
+              "images/optimized/ciento-dieciocho/4_118_product_design-1280.webp",
+              "images/optimized/ciento-dieciocho/5_118_product_design-1280.webp",
+              "images/optimized/ciento-dieciocho/6_118_product_design-1280.webp",
+              "images/optimized/ciento-dieciocho/7_118_product_design-1280.webp",
+              "images/optimized/ciento-dieciocho/8_118_product_design-1280.webp",
+              { group: "collage", src: "images/optimized/ciento-dieciocho/25_118_product_design-1280.webp" },
+              { group: "collage", src: "images/optimized/ciento-dieciocho/27_118_product_design-1280.webp" },
+              { group: "collage", src: "images/optimized/ciento-dieciocho/24_118_product_design-1280.webp" },
+              { group: "collage", src: "images/optimized/ciento-dieciocho/28_118_product_design-1280.webp" },
+              { group: "collage", src: "images/optimized/ciento-dieciocho/26_118_product_design-1280.webp" },
+              { group: "collage", src: "images/optimized/ciento-dieciocho/23_118_product_design-1280.webp" },
+              { group: "collage", src: "images/optimized/ciento-dieciocho/22_118_product_design-1280.webp" },
+              "images/optimized/ciento-dieciocho/10_118_product_design-1280.webp",
+              "images/optimized/ciento-dieciocho/11_118_product_design-1280.webp",
+              "images/optimized/ciento-dieciocho/12_118_product_design-1280.webp",
+              { group: "pair", src: "images/optimized/ciento-dieciocho/13_118_product_design-1280.webp" },
+              { group: "pair", src: "images/optimized/ciento-dieciocho/14_118_product_design-1280.webp" },
+              "images/optimized/ciento-dieciocho/29_118_product_design-1280.webp"
             ] },
-            { title: "KEO", label: "KEO", detail: "Product design", tone: "keo", cover: "images/keo/20_keo_product_design.png", mobileCover: "images/mobile-covers/keo.jpg", gallery: [
-              "images/keo/2_keo_product_design.png",
-              "images/keo/11_keo_product_design.png",
-              "images/keo/12_keo_product_design.png",
-              "images/keo/13_keo_product_design.png",
-              "images/keo/14_keo_product_design.png",
-              "images/keo/15_keo_product_design.png",
-              "images/keo/16_keo_product_design.png",
-              "images/keo/17_keo_product_design.png",
-              "images/keo/18_keo_product_design.png",
-              "images/keo/19_keo_product_design.png",
-              "images/keo/6_keo_product_design.png",
-              "images/keo/4_keo_product_design.png",
-              { group: "pair", src: "images/keo/9_keo_product_design.png" },
-              { group: "pair", src: "images/keo/3_keo_product_design.png" }
+            { title: "KEO", label: "KEO", detail: "Product design", tone: "keo", cover: "images/optimized/keo/20_keo_product_design-1280.webp", mobileCover: "images/optimized/mobile-covers/keo-936.webp", gallery: [
+              "images/optimized/keo/2_keo_product_design-1280.webp",
+              "images/optimized/keo/11_keo_product_design-1280.webp",
+              "images/optimized/keo/12_keo_product_design-1280.webp",
+              "images/optimized/keo/13_keo_product_design-1280.webp",
+              "images/optimized/keo/14_keo_product_design-1280.webp",
+              "images/optimized/keo/15_keo_product_design-1280.webp",
+              "images/optimized/keo/16_keo_product_design-1280.webp",
+              "images/optimized/keo/17_keo_product_design-1280.webp",
+              "images/optimized/keo/18_keo_product_design-1280.webp",
+              "images/optimized/keo/19_keo_product_design-1280.webp",
+              "images/optimized/keo/6_keo_product_design-1280.webp",
+              "images/optimized/keo/4_keo_product_design-1280.webp",
+              { group: "pair", src: "images/optimized/keo/9_keo_product_design-1280.webp" },
+              { group: "pair", src: "images/optimized/keo/3_keo_product_design-1280.webp" }
             ] }
           ]
         },
@@ -1087,19 +1108,19 @@
           backgroundColor: "#0D2823",
           cursorColor: "#F6D087",
           projects: [
-            { title: "Mi espacio cero", label: "MI ESPACIO CERO", detail: "Social media", tone: "objects", cover: "images/mi-espacio-cero/2_mi_espacio_cero_social_media.jpg", mobileCover: "images/mobile-covers/mi-espacio-cero.jpg", gallery: [
+            { title: "Mi espacio cero", label: "MI ESPACIO CERO", detail: "Social media", tone: "objects", cover: "images/optimized/mi-espacio-cero/2_mi_espacio_cero_social_media-1280.webp", mobileCover: "images/optimized/mobile-covers/mi-espacio-cero-880.webp", gallery: [
               "images/mi-espacio-cero/1_mi_espacio_cero_social_media.gif",
-              "images/mi-espacio-cero/2_mi_espacio_cero_social_media.jpg",
-              "images/mi-espacio-cero/3_mi_espacio_cero_social_media.jpg",
+              "images/optimized/mi-espacio-cero/2_mi_espacio_cero_social_media-1280.webp",
+              "images/optimized/mi-espacio-cero/3_mi_espacio_cero_social_media-1280.webp",
               "images/mi-espacio-cero/4_mi_espacio_cero_social_media.gif",
-              "images/mi-espacio-cero/5_mi_espacio_cero_social_media.jpg",
+              "images/optimized/mi-espacio-cero/5_mi_espacio_cero_social_media-1280.webp",
               "images/mi-espacio-cero/6_mi_espacio_cero_social_media.gif",
-              { group: "trio", src: "images/mi-espacio-cero/7_mi_espacio_cero_social_media.png" },
-              { group: "trio", src: "images/mi-espacio-cero/8_mi_espacio_cero_social_media.png" },
-              { group: "trio", src: "images/mi-espacio-cero/9_mi_espacio_cero_social_media.png" },
-              "images/mi-espacio-cero/10_mi_espacio_cero_social_media.jpg",
-              "images/mi-espacio-cero/11_mi_espacio_cero_social_media.jpg",
-              "images/mi-espacio-cero/12_mi_espacio_cero_social_media.jpg"
+              { group: "trio", src: "images/optimized/mi-espacio-cero/7_mi_espacio_cero_social_media-750.webp" },
+              { group: "trio", src: "images/optimized/mi-espacio-cero/8_mi_espacio_cero_social_media-750.webp" },
+              { group: "trio", src: "images/optimized/mi-espacio-cero/9_mi_espacio_cero_social_media-750.webp" },
+              "images/optimized/mi-espacio-cero/10_mi_espacio_cero_social_media-1280.webp",
+              "images/optimized/mi-espacio-cero/11_mi_espacio_cero_social_media-1280.webp",
+              "images/optimized/mi-espacio-cero/12_mi_espacio_cero_social_media-1280.webp"
             ] }
           ]
         },
@@ -1110,27 +1131,27 @@
           backgroundColor: "#3C2A20",
           cursorColor: "#F6D087",
           projects: [
-            { title: "Bathroom Model 3D", label: "BATHROOM", detail: "3D render", tone: "bathroom-3d", cover: "images/bathroom-3d/2_bathroom_3d_render.png", mobileCover: "images/mobile-covers/bathroom-3d.jpg", gallery: [
-              "images/bathroom-3d/1_bathroom_3d_render.png",
-              "images/bathroom-3d/2_bathroom_3d_render.png",
-              "images/bathroom-3d/3_bathroom_3d_render.png"
+            { title: "Bathroom Model 3D", label: "BATHROOM", detail: "3D render", tone: "bathroom-3d", cover: "images/optimized/bathroom-3d/2_bathroom_3d_render-1280.webp", mobileCover: "images/optimized/mobile-covers/bathroom-3d-869.webp", gallery: [
+              "images/optimized/bathroom-3d/1_bathroom_3d_render-1280.webp",
+              "images/optimized/bathroom-3d/2_bathroom_3d_render-1280.webp",
+              "images/optimized/bathroom-3d/3_bathroom_3d_render-1280.webp"
             ] },
-            { title: "Bedroom Model 3D", label: "BEDROOM", detail: "3D render", tone: "bedroom-3d", cover: "images/bedroom-3d/1_bedroom_3d_render.png", mobileCover: "images/mobile-covers/bedroom-3d.jpg", gallery: [
-              "images/bedroom-3d/1_bedroom_3d_render.png",
-              "images/bedroom-3d/2_bedroom_3d_render.png",
-              "images/bedroom-3d/3_bedroom_3d_render.png",
-              "images/bedroom-3d/4_bedroom_3d_render.png",
-              "images/bedroom-3d/5_bedroom_3d_render.png",
-              "images/bedroom-3d/6_bedroom_3d_render.png",
-              "images/bedroom-3d/7_bedroom_3d_render.png",
-              "images/bedroom-3d/8_bedroom_3d_render.png",
-              "images/bedroom-3d/9_bedroom_3d_render.png"
+            { title: "Bedroom Model 3D", label: "BEDROOM", detail: "3D render", tone: "bedroom-3d", cover: "images/optimized/bedroom-3d/1_bedroom_3d_render-1280.webp", mobileCover: "images/optimized/mobile-covers/bedroom-3d-1007.webp", gallery: [
+              "images/optimized/bedroom-3d/1_bedroom_3d_render-1280.webp",
+              "images/optimized/bedroom-3d/2_bedroom_3d_render-1280.webp",
+              "images/optimized/bedroom-3d/3_bedroom_3d_render-1280.webp",
+              "images/optimized/bedroom-3d/4_bedroom_3d_render-1280.webp",
+              "images/optimized/bedroom-3d/5_bedroom_3d_render-1280.webp",
+              "images/optimized/bedroom-3d/6_bedroom_3d_render-1672.webp",
+              "images/optimized/bedroom-3d/7_bedroom_3d_render-1402.webp",
+              "images/optimized/bedroom-3d/8_bedroom_3d_render-1448.webp",
+              "images/optimized/bedroom-3d/9_bedroom_3d_render-1448.webp"
             ] },
-            { title: "Kitchen Model 3D", label: "KITCHEN", detail: "3D render", tone: "kitchen-3d", cover: "images/kitchen-3d/1_kitchen_3d_render.png", mobileCover: "images/mobile-covers/kitchen-3d.jpg", gallery: [
-              "images/kitchen-3d/1_kitchen_3d_render.png",
-              "images/kitchen-3d/2_kitchen_3d_render.png",
-              "images/kitchen-3d/3_kitchen_3d_render.png",
-              "images/kitchen-3d/4_kitchen_3d_render.png"
+            { title: "Kitchen Model 3D", label: "KITCHEN", detail: "3D render", tone: "kitchen-3d", cover: "images/optimized/kitchen-3d/1_kitchen_3d_render-1280.webp", mobileCover: "images/optimized/mobile-covers/kitchen-3d-839.webp", gallery: [
+              "images/optimized/kitchen-3d/1_kitchen_3d_render-1280.webp",
+              "images/optimized/kitchen-3d/2_kitchen_3d_render-1086.webp",
+              "images/optimized/kitchen-3d/3_kitchen_3d_render-1280.webp",
+              "images/optimized/kitchen-3d/4_kitchen_3d_render-1280.webp"
             ] }
           ]
         }
@@ -1169,7 +1190,7 @@
       const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
       // Projects without a dedicated cover use one neutral fallback so the
       // carousel geometry and interaction remain consistent.
-      const orbitDefaultCover = "images/beyourpacker/portada beyourpacke.jpg";
+      const orbitDefaultCover = "images/optimized/beyourpacker/portada-beyourpacke-1280.webp";
       const items = categories.flatMap((category) => category.projects
         .filter((project) => !project.hidden)
         .map((project) => ({
@@ -1190,7 +1211,7 @@
         const name = workHeadingShowsProject && project
           ? project.title.toUpperCase()
           : "MY WORK";
-        projectsHeadingTitle.textContent = `[${name}]`;
+        projectsHeadingTitle.innerHTML = `<span aria-hidden="true">[</span>${name}<span aria-hidden="true">]</span>`;
       };
       const lastIndex = Math.max(items.length - 1, 0);
       const introUnits = 2.55;
@@ -1379,10 +1400,10 @@
             <h2 id="project-view-title"></h2>
             <p></p>
           </div>
-          <button class="project-view-close" type="button" aria-label="Cerrar proyecto"><span class="close-brace close-brace-left">[</span><span class="close-word">CLOSE</span><span class="close-brace close-brace-right">]</span></button>
-          <div class="project-view-navigation" aria-label="Navegación de proyectos">
-            <button class="project-view-nav project-view-prev" type="button" aria-label="Proyecto anterior">PREVIOUS</button>
-            <button class="project-view-nav project-view-next" type="button" aria-label="Proyecto siguiente">NEXT</button>
+          <button class="project-view-close" type="button" aria-label="Close project"><span class="close-brace close-brace-left">[</span><span class="close-word">CLOSE</span><span class="close-brace close-brace-right">]</span></button>
+          <div class="project-view-navigation" aria-label="Project navigation">
+            <button class="project-view-nav project-view-prev" type="button" aria-label="Previous project">PREVIOUS</button>
+            <button class="project-view-nav project-view-next" type="button" aria-label="Next project">NEXT</button>
           </div>
         `;
         document.body.append(projectOverlay);
@@ -1460,13 +1481,13 @@
           if (typeof entry !== "string" && entry.type === "video") {
             const ratio = entry.width && entry.height ? `${entry.width} / ${entry.height}` : "16 / 9";
             if (imageIndex === 0) {
-              galleryHtml += `<iframe class="project-gallery-video" src="${assetSrc}" title="${project.title} — vídeo ${imageIndex + 1}" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" frameborder="0" sandbox="allow-same-origin allow-scripts allow-pointer-lock allow-forms allow-popups allow-popups-to-escape-sandbox" style="aspect-ratio: ${ratio};"></iframe>`;
+              galleryHtml += `<iframe class="project-gallery-video" src="${assetSrc}" title="${project.title} — video ${imageIndex + 1}" loading="lazy" allow="autoplay; fullscreen; picture-in-picture" frameborder="0" sandbox="allow-same-origin allow-scripts allow-pointer-lock allow-forms allow-popups allow-popups-to-escape-sandbox" style="aspect-ratio: ${ratio};"></iframe>`;
             } else {
-              galleryHtml += `<div class="project-gallery-video project-gallery-video-placeholder" data-video-src="${assetSrc}" data-video-title="${project.title} — vídeo ${imageIndex + 1}" style="aspect-ratio: ${ratio};" aria-hidden="true"></div>`;
+              galleryHtml += `<div class="project-gallery-video project-gallery-video-placeholder" data-video-src="${assetSrc}" data-video-title="${project.title} — video ${imageIndex + 1}" style="aspect-ratio: ${ratio};" aria-hidden="true"></div>`;
             }
           } else {
             const loading = imageIndex === 0 ? "eager" : "lazy";
-            galleryHtml += `<img src="${assetSrc}" alt="${project.title} — imagen ${imageIndex + 1}" loading="${loading}" decoding="async" data-gallery-group="${group}" />`;
+            galleryHtml += `<img src="${assetSrc}" alt="${project.title} — image ${imageIndex + 1}" loading="${loading}" decoding="async" data-gallery-group="${group}" />`;
           }
         });
         if (inCollage) galleryHtml += "</div>";

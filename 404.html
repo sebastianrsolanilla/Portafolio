@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Page not found — Sebastian Solanilla</title>
+    <meta name="robots" content="noindex" />
+    <link rel="icon" href="/images/ss-logo.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,700&amp;display=swap" rel="stylesheet" />
+    <style>
+      @font-face { font-family: "Thunder Black LC"; src: url("/assets/fonts/Thunder-BlackLC.woff2") format("woff2"); font-weight: 900; font-display: swap; }
+      *, *::before, *::after { box-sizing: border-box; }
+      html, body { height: 100%; margin: 0; }
+      body {
+        display: grid;
+        place-items: center;
+        padding: 24px;
+        background: #333333;
+        color: #fffcf8;
+        font-family: "DM Sans", Arial, sans-serif;
+        text-align: center;
+      }
+      main { display: grid; gap: 24px; justify-items: center; max-width: 560px; }
+      .code {
+        margin: 0;
+        color: #f6d087;
+        font-family: "Thunder Black LC", Impact, sans-serif;
+        font-size: clamp(120px, 34vw, 260px);
+        line-height: .8;
+        letter-spacing: .02em;
+      }
+      h1 { margin: 0; font-size: clamp(18px, 2.4vw, 22px); font-weight: 700; }
+      p { margin: 0; font-size: 16px; line-height: 1.5; color: rgba(255, 252, 248, .8); }
+      nav { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 8px; }
+      nav a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+        padding: 0 18px;
+        border: 1px solid currentColor;
+        color: #f6d087;
+        font-size: 13px;
+        font-weight: 700;
+        letter-spacing: .08em;
+        text-decoration: none;
+        text-transform: uppercase;
+      }
+      nav a:hover, nav a:focus-visible { background: #f6d087; color: #333333; outline: none; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p class="code" aria-hidden="true">404</p>
+      <h1>This page doesn’t exist (yet).</h1>
+      <p>Maybe the link is old or there’s a typo. Good ideas deserve to exist — this one just isn’t here.</p>
+      <nav aria-label="Useful links">
+        <a href="/#work">See my work</a>
+        <a href="/#contact">Get in touch</a>
+        <a href="/">Home</a>
+      </nav>
+    </main>
+  </body>
+</html>
