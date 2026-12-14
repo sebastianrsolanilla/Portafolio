@@ -2772,7 +2772,7 @@ main,
   }
 
   .about.is-editorial .about-stage::before {
-    content: "MORE\A THAN\A WORDS";
+    content: "MORE\A THAN\A PIXELS";
     top: 72px;
     left: 50%;
     width: calc(100% - 48px);
@@ -3854,4 +3854,24 @@ summary:focus-visible,
 /* Las animaciones de entrada se desactivan si el sistema pide menos movimiento. */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
+}
+
+/* Contacto: LinkedIn y CV descargable. */
+.contact-details .contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 28px;
+  margin: 6px 0 0;
+  font-family: var(--font-ui);
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: .06em;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+.contact-details .contact-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  font-size: clamp(15px, 1.2vw, 18px);
 }
