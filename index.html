@@ -1224,20 +1224,34 @@
           backgroundColor: category.backgroundColor,
           cursorColor: category.cursorColor
         })));
+      // Pila → rejilla por categoría: cada proyecto sabe en qué categoría está
+      // y su posición dentro de ella.
+      const visibleCategories = categories.filter((category) => category.projects.some((project) => !project.hidden));
+      const lastCategory = Math.max(visibleCategories.length - 1, 0);
+      const categoryCounts = visibleCategories.map(() => 0);
+      items.forEach((item) => {
+        item.categoryIndex = visibleCategories.findIndex((category) => category.name === item.category);
+        item.localIndex = categoryCounts[item.categoryIndex]++;
+      });
+      const firstItemOfCategory = (categoryIndex) => Math.max(items.findIndex((item) => item.categoryIndex === categoryIndex), 0);
+      const cardSeed = (index, salt) => {
+        const value = Math.sin(index * 12.9898 + salt * 78.233) * 43758.5453;
+        return value - Math.floor(value);
+      };
       let workHeadingShowsProject = false;
       let hoveredProjectIndex = null;
       const syncWorkHeading = () => {
         if (!projectsHeadingTitle) return;
-        const project = items[hoveredProjectIndex ?? activeIndex];
+        const project = hoveredProjectIndex !== null ? items[hoveredProjectIndex] : null;
         const name = workHeadingShowsProject && project
           ? project.title.toUpperCase()
           : "MY WORK";
         projectsHeadingTitle.innerHTML = `<span aria-hidden="true">[</span>${name}<span aria-hidden="true">]</span>`;
       };
       const lastIndex = Math.max(items.length - 1, 0);
-      const introUnits = 2.55;
+      const introUnits = 1.7;
       const exitUnits = .9;
-      const timelineMax = introUnits + lastIndex + exitUnits;
+      const timelineMax = introUnits + lastCategory + exitUnits;
       let targetPosition = 0;
       let currentPosition = 0;
       let activeIndex = -1;
@@ -1249,8 +1263,8 @@
       let activeFluidPalette = "";
       const changeProject = (direction) => {
         const mobileProjects = window.matchMedia("(max-width: 700px)").matches;
-        const currentIndex = clamp(Math.round(targetPosition - introUnits), 0, lastIndex);
-        const nextIndex = clamp(currentIndex + direction, 0, lastIndex);
+        const currentIndex = clamp(Math.round(targetPosition - introUnits), 0, lastCategory);
+        const nextIndex = clamp(currentIndex + direction, 0, lastCategory);
         if (nextIndex === currentIndex) return;
         targetPosition = introUnits + nextIndex;
         if (!mobileProjects) updateScrollFromPosition(targetPosition);
@@ -1278,8 +1292,8 @@
           setAboutHandoffFluidPalette();
           return;
         }
-        const index = clamp(Math.round(clamp(position - introUnits, 0, lastIndex)), 0, lastIndex);
-        const item = items[index];
+        const categoryIndex = clamp(Math.round(position - introUnits), 0, lastCategory);
+        const item = items[firstItemOfCategory(categoryIndex)];
         const palette = item ? `${item.backgroundColor}:${item.cursorColor}` : "";
         if (!item || palette === activeFluidPalette) return;
         activeFluidPalette = palette;
@@ -1947,7 +1961,7 @@
       const dragProxy = document.createElement("div");
 
       const measure = () => {
-        const step = Math.max(window.innerHeight * 0.62, 500);
+        const step = Math.max(window.innerHeight * 0.85, 560);
         orbit.style.height = `${stage.offsetHeight + timelineMax * step}px`;
         const handoffTitleHeight = Math.max(
           handoffAboutCopy.offsetHeight,
@@ -1966,7 +1980,16 @@
         const project = items[nearestIndex];
         if (!project || nearestIndex === activeIndex) return;
         activeIndex = nearestIndex;
-        indexLabel.textContent = `(${String(nearestIndex + 1).padStart(2, "0")})`;
+        const categoryNumber = (project.categoryIndex ?? 0) + 1;
+        indexLabel.textContent = `${String(categoryNumber).padStart(2, "0")} / ${String(lastCategory + 1).padStart(2, "0")}`;
+        if (mobilePreviousButton) {
+          const previousCategory = visibleCategories[(project.categoryIndex ?? 0) - 1];
+          mobilePreviousButton.textContent = previousCategory ? `← ${previousCategory.headline}` : "PREVIOUS";
+        }
+        if (mobileNextButton) {
+          const nextCategory = visibleCategories[(project.categoryIndex ?? 0) + 1];
+          mobileNextButton.textContent = nextCategory ? `${nextCategory.headline} →` : "NEXT";
+        }
         syncWorkHeading();
         if (project.category !== activeCategory) {
           activeCategory = project.category;
@@ -1994,14 +2017,13 @@
         };
         const mix = (from, to, progress) => from + (to - from) * progress;
 
-        // Four readable chapters tied directly to scroll: deck, aligned row,
-        // horizontal opening, then a focused project rail.
-        const deckToRow = smoothStep((currentPosition - .2) / .72);
-        const rowOpening = smoothStep((currentPosition - .86) / .78);
-        const focusReveal = smoothStep((currentPosition - 1.55) / .82);
-        const focusPosition = clamp(currentPosition - introUnits, 0, lastIndex);
-        const workTitleProgress = smoothStep((currentPosition - .22) / 1.42);
-        const categoryFade = smoothStep((focusReveal - .26) / .74);
+        // Tres momentos ligados al scroll: pila de portadas, reparto en la
+        // rejilla de la primera categoría y paso de una categoría a otra.
+        const deal = smoothStep((currentPosition - .62) / .95);
+        const categoryPosition = clamp(currentPosition - introUnits, 0, lastCategory);
+        const focusReveal = deal;
+        const workTitleProgress = smoothStep((currentPosition - .22) / 1.3);
+        const categoryFade = smoothStep((deal - .5) / .5);
         const nextWorkHeadingShowsProject = focusReveal >= .96;
         if (nextWorkHeadingShowsProject !== workHeadingShowsProject) {
           workHeadingShowsProject = nextWorkHeadingShowsProject;
@@ -2049,103 +2071,123 @@
           projectsHeading.style.setProperty("--projects-heading-side-x", `${(1 - categoryFade) * 22}px`);
         }
 
-        const compactSpacing = mobile ? Math.min(viewportWidth * .075, 26) : Math.min(viewportWidth * .068, 88);
-        // Desktop covers follow the Codrops DOM gallery proportions: 4:3 media
-        // at 60vh high, with a fixed editorial gutter between each visual.
-        const galleryCardWidth = Math.min(stage.clientHeight * .8, viewportWidth * .8);
-        const galleryGap = Math.min(Math.max(viewportWidth * .022, 18), 32);
-        const openSpacing = mobile ? Math.min(viewportWidth * .27, 108) : galleryCardWidth + galleryGap;
-        const focusSpacing = mobile ? Math.min(viewportWidth * .61, 238) : galleryCardWidth + galleryGap;
+        const stageWidth = viewportWidth;
+        const stageHeight = stage.clientHeight;
+        const baseCard = cards[0];
+        const baseWidth = Math.max(baseCard?.offsetWidth || 1, 1);
+        const baseMedia = baseCard?.querySelector(".orbit-card-media");
+        const mediaRatio = baseMedia?.offsetHeight ? baseMedia.offsetHeight / Math.max(baseMedia.offsetWidth, 1) : .75;
+        const anchorY = baseCard?.offsetTop || stageHeight / 2;
+        const areaWidth = stageWidth * (mobile ? .9 : .8);
+        const areaTop = stageHeight * (mobile ? .16 : .25);
+        const areaBottom = stageHeight * (mobile ? .72 : .72);
+        const areaHeight = areaBottom - areaTop;
+        const gridGap = mobile ? 12 : clamp(stageWidth * .02, 18, 36);
+        const gridSlot = (categoryIndex, localIndex) => {
+          const count = categoryCounts[categoryIndex] || 1;
+          const columns = Math.min(count, mobile ? 2 : 3);
+          const rows = Math.ceil(count / columns);
+          let cellWidth = (areaWidth - gridGap * (columns - 1)) / columns;
+          cellWidth = Math.min(cellWidth, (areaHeight - gridGap * (rows - 1)) / rows / mediaRatio);
+          if (count === 1) cellWidth = Math.min(cellWidth, areaWidth * (mobile ? .86 : .46));
+          const row = Math.floor(localIndex / columns);
+          const column = localIndex % columns;
+          const inRow = Math.min(columns, count - row * columns);
+          const cellHeight = cellWidth * mediaRatio;
+          const gridHeight = rows * cellHeight + (rows - 1) * gridGap;
+          return {
+            x: (column - (inRow - 1) / 2) * (cellWidth + gridGap),
+            y: areaTop + areaHeight / 2 - anchorY - gridHeight / 2 + row * (cellHeight + gridGap) + cellHeight / 2,
+            scale: cellWidth / baseWidth,
+            rotation: 0,
+            opacity: 1
+          };
+        };
+        const blend = (from, to, progress) => ({
+          x: mix(from.x, to.x, progress),
+          y: mix(from.y, to.y, progress),
+          scale: mix(from.scale, to.scale, progress),
+          rotation: mix(from.rotation, to.rotation, progress),
+          opacity: mix(from.opacity, to.opacity, progress)
+        });
+        const stackWidth = mobile ? stageWidth * .62 : Math.min(stageWidth * .3, 430);
+        const deckWidth = mobile ? stageWidth * .26 : Math.min(stageWidth * .13, 190);
 
         cards.forEach((card, index) => {
-          const isFirstProject = index === 0;
-          const stackX = isFirstProject ? 0 : ((index % 5) - 2) * (mobile ? 1.8 : 3.5);
-          const stackY = isFirstProject ? 0 : ((index % 4) - 1.5) * (mobile ? 2.4 : 4.5);
-          const stackScale = clamp(.98 - index * .008, .9, .98);
-          const stackRotation = isFirstProject ? 0 : ((index % 5) - 2) * (mobile ? 1.05 : 1.45);
-          const stackOpacity = clamp(.96 - index * .035, .62, .96);
+          const project = items[index];
+          const categoryIndex = project.categoryIndex ?? 0;
+          const localIndex = project.localIndex ?? 0;
+          const grid = gridSlot(categoryIndex, localIndex);
+          const stack = {
+            x: (cardSeed(index, 1) - .5) * (mobile ? 46 : 110),
+            y: areaTop + areaHeight / 2 - anchorY + (cardSeed(index, 2) - .5) * (mobile ? 40 : 70),
+            scale: stackWidth / baseWidth,
+            rotation: (cardSeed(index, 3) - .5) * 20,
+            opacity: 1
+          };
+          const deck = {
+            // En móvil la pila queda fuera de pantalla a la derecha: las tarjetas
+            // entran deslizándose, como al pasar con el dedo.
+            x: mobile ? stageWidth * .9 : stageWidth / 2 - deckWidth * .55 + (cardSeed(index, 4) - .5) * 16,
+            y: areaBottom - anchorY - deckWidth * mediaRatio * (mobile ? .2 : .85) + (cardSeed(index, 5) - .5) * 14,
+            scale: deckWidth / baseWidth,
+            rotation: 4 + (cardSeed(index, 6) - .5) * 16,
+            opacity: mobile ? 0 : .96
+          };
+          const discard = {
+            x: grid.x - stageWidth * (mobile ? .9 : .62),
+            y: grid.y - stageHeight * .06,
+            scale: grid.scale * .9,
+            rotation: -7,
+            opacity: 0
+          };
+
+          // Distancia a la categoría visible: 0 en la rejilla, 1 en la pila de la
+          // derecha (aún por ver), -1 fuera por la izquierda (ya vista).
+          const distance = categoryIndex - categoryPosition;
+          const stagger = localIndex * .07;
+          let placed;
+          if (distance >= 1) placed = deck;
+          else if (distance <= -1) placed = discard;
+          else if (distance > 0) placed = blend(grid, deck, smoothStep((distance - stagger) / (1 - .2)));
+          else placed = blend(grid, discard, smoothStep((-distance - stagger) / (1 - .2)));
+
+          const dealProgress = smoothStep((deal - (categoryIndex === 0 ? localIndex * .08 : .12)) / .8);
+          const state = blend(stack, placed, dealProgress);
           const stackZ = 340 + cards.length - index;
+          const placedZ = distance > .5 ? 120 + cards.length - index : distance < -.5 ? 80 : 300 - localIndex;
+          const isActive = deal > .9 && Math.abs(distance) < .45;
 
-          // The first project anchors the opening; every following card unfolds to its right.
-          const rowDistance = index;
-          const compactX = rowDistance * compactSpacing;
-          const openX = rowDistance * openSpacing;
-          const compactScale = mobile ? .62 : .5;
-          const openScale = mobile ? .72 : 1;
+          card.style.transform = `translate3d(calc(-50% + ${state.x.toFixed(2)}px), calc(-50% + ${state.y.toFixed(2)}px), 0) scale(${state.scale.toFixed(4)}) rotateZ(${state.rotation.toFixed(2)}deg)`;
+          card.style.setProperty("--orbit-card-opacity", state.opacity.toFixed(3));
+          card.style.zIndex = Math.round(mix(stackZ, placedZ, dealProgress));
+          card.style.pointerEvents = isActive ? "auto" : "none";
+          card.tabIndex = isActive ? 0 : -1;
+          card.querySelector(".orbit-card-link")?.setAttribute("tabindex", isActive ? "0" : "-1");
+          card.setAttribute("aria-hidden", isActive ? "false" : "true");
 
-          const focusedDistance = index - focusPosition;
-          const absoluteFocusDistance = Math.abs(focusedDistance);
-          const sideScale = mobile ? .66 : 1;
-          const focusScale = mobile ? .80 : 1.08;
-          const focusedScale = sideScale + (focusScale - sideScale) * Math.exp(-absoluteFocusDistance * 2.5);
-          const focusedX = focusedDistance * focusSpacing;
-          const focusedY = mobile ? Math.min(absoluteFocusDistance * 9, 18) : 0;
-          const focusedRotation = Math.tanh(focusedDistance) * (mobile ? -1 : 0);
-          const focusedTurn = Math.tanh(focusedDistance) * (mobile ? -2.5 : 0);
-          const focusedOpacity = mobile ? clamp(.18 + .82 * Math.exp(-absoluteFocusDistance * .68), .16, 1) : 1;
-          const focusedZ = Math.round(300 - absoluteFocusDistance * 18);
-
-          const alignedX = mix(stackX, compactX, deckToRow);
-          const alignedY = mix(stackY, 0, deckToRow);
-          const alignedScale = mix(stackScale, compactScale, deckToRow);
-          const alignedRotation = mix(stackRotation, 0, deckToRow);
-          const alignedOpacity = mix(stackOpacity, .78, deckToRow);
-          const alignedZ = Math.round(mix(stackZ, 220 - Math.abs(rowDistance), deckToRow));
-
-          const openedX = mix(alignedX, openX, rowOpening);
-          const openedScale = mix(alignedScale, openScale, rowOpening);
-          const openedOpacity = mix(alignedOpacity, .84, rowOpening);
-
-          const finalX = mix(openedX, focusedX, focusReveal);
-          const finalY = mix(alignedY, focusedY, focusReveal);
-          const finalScale = mix(openedScale, focusedScale, focusReveal);
-          const finalRotation = mix(alignedRotation, focusedRotation, focusReveal);
-          const finalTurn = focusedTurn * focusReveal;
-          const finalOpacity = mix(openedOpacity, focusedOpacity, focusReveal);
-          const finalZ = Math.round(mix(alignedZ, focusedZ, focusReveal));
-          const titleProgress = focusReveal * clamp(1 - absoluteFocusDistance * 2.2, 0, 1);
+          // Nombre del proyecto bajo cada portada de la rejilla, compensando la
+          // escala de la tarjeta para que se lea siempre al mismo tamaño.
+          const titleProgress = isActive ? smoothStep((deal - .9) / .1) * clamp(1 - Math.abs(distance) * 3, 0, 1) : 0;
           const titleName = cardVisuals[index].title;
-          const coverImage = cardVisuals[index].image;
-
-          card.style.transform = `translate3d(calc(-50% + ${finalX}px + var(--project-neighbor-x, 0px)), calc(-50% + ${finalY}px), 0) scale(calc(${finalScale} * var(--project-neighbor-scale, 1))) rotateZ(${finalRotation}deg) rotateY(${finalTurn}deg)`;
-          card.style.setProperty("--orbit-card-opacity", finalOpacity);
-          card.style.zIndex = finalZ;
           card.style.setProperty("--project-title-opacity", titleProgress);
+          card.style.setProperty("--grid-title-size", `${(mobile ? 13 : 15) / Math.max(state.scale, .05)}px`);
           titleName.style.maxWidth = `${titleProgress * 32}ch`;
           titleName.style.marginInline = `${titleProgress * 0.28}em`;
           titleName.style.opacity = titleProgress;
 
-          // Adapted from Codrops' CSS gallery: each cover counter-moves according
-          // to its horizontal distance from the viewport centre. The card and its
-          // title keep their existing transforms; only the image gets parallax.
-          if (coverImage) {
-            const centreDistance = clamp(finalX / Math.max(viewportWidth * .5, 1), -1, 1);
-            const maxCoverShift = mobile ? 5.5 : 10;
-            coverImage.style.setProperty("--cover-parallax-x", `${(-centreDistance * maxCoverShift).toFixed(3)}%`);
-          }
-
-          const isActive = focusReveal > .78 && absoluteFocusDistance < .5;
           card.classList.toggle("is-active", isActive);
           card.setAttribute("aria-current", isActive ? "true" : "false");
         });
 
-        if (mobile && activeDescription) {
-          const mobileProjectIndex = clamp(Math.round(focusPosition), 0, lastIndex);
-          const mobileProject = items[mobileProjectIndex];
-          activeDescription.querySelector("strong").textContent = mobileProject.title;
-          activeDescription.querySelector("span").textContent = mobileProject.description;
-          activeDescription.classList.add("is-visible");
-          stage.classList.add("has-active-description");
-          revealedProjectIndex = mobileProjectIndex;
-          if (mobilePreviousButton) mobilePreviousButton.disabled = mobileProjectIndex <= 0;
-          if (mobileNextButton) mobileNextButton.disabled = mobileProjectIndex >= lastIndex;
-        } else if (revealedProjectIndex !== null && Math.abs(revealedProjectIndex - focusPosition) >= .5) {
+        if (revealedProjectIndex !== null && !cards[revealedProjectIndex]?.classList.contains("is-active")) {
           hideProjectDescription();
         }
 
-        const currentProjectIndex = clamp(Math.round(focusPosition), 0, lastIndex);
-        if (mobilePreviousButton) mobilePreviousButton.disabled = currentProjectIndex <= 0;
-        if (mobileNextButton) mobileNextButton.disabled = currentProjectIndex >= lastIndex;
+        const currentCategoryIndex = clamp(Math.round(categoryPosition), 0, lastCategory);
+        const currentProjectIndex = firstItemOfCategory(currentCategoryIndex);
+        if (mobilePreviousButton) mobilePreviousButton.disabled = currentCategoryIndex <= 0;
+        if (mobileNextButton) mobileNextButton.disabled = currentCategoryIndex >= lastCategory;
 
         updateCategory(currentProjectIndex);
         if (isWorkFluidActive) syncWorkFluidColor(currentPosition);
@@ -2177,14 +2219,23 @@
         const mobileProjects = window.matchMedia("(max-width: 700px)").matches;
         if (mobileProjects) {
           orbit.style.height = `${stage.offsetHeight}px`;
-          targetPosition = introUnits;
-          currentPosition = introUnits;
+          // En móvil la sección mide una pantalla: al entrar, la pila se reparte
+          // sola en la rejilla de la primera categoría.
+          if (!orbit.dataset.dealt) {
+            targetPosition = 0;
+            currentPosition = 0;
+          }
           previousRenderTime = 0;
           render();
 
           mobileWorkObserver = new IntersectionObserver(([entry]) => {
             setWorkFluidState(entry.isIntersecting);
-          }, { threshold: .01 });
+            if (entry.isIntersecting && !orbit.dataset.dealt) {
+              orbit.dataset.dealt = "true";
+              targetPosition = introUnits;
+              if (!rafId) rafId = requestAnimationFrame(render);
+            }
+          }, { threshold: .35 });
           mobileWorkObserver.observe(workSection);
         }
 
@@ -2194,6 +2245,17 @@
           start: "top top",
           end: "bottom bottom",
           invalidateOnRefresh: true,
+          // Al soltar el scroll entre dos categorías, se asienta en la más cercana.
+          snap: {
+            snapTo: (value) => {
+              const position = value * timelineMax;
+              if (position < introUnits - .45 || position > introUnits + lastCategory + .45) return value;
+              return (introUnits + clamp(Math.round(position - introUnits), 0, lastCategory)) / timelineMax;
+            },
+            duration: { min: .25, max: .7 },
+            delay: .08,
+            ease: "power2.inOut"
+          },
           onEnter: () => setWorkFluidState(true),
           onEnterBack: () => setWorkFluidState(true),
           onLeave: () => { isWorkFluidActive = false; },
@@ -2223,9 +2285,9 @@
             setWorkFluidState(true);
           },
           onDrag() {
-            const sensitivity = Math.max(stage.clientWidth * .16, 210);
+            const sensitivity = Math.max(stage.clientWidth * .45, 260);
             const minPosition = mobileProjects ? introUnits : 0;
-            const maxPosition = mobileProjects ? introUnits + lastIndex : timelineMax;
+            const maxPosition = mobileProjects ? introUnits + lastCategory : timelineMax;
             const nextPosition = clamp(this.startPosition - this.x / sensitivity, minPosition, maxPosition);
             targetPosition = nextPosition;
             if (!mobileProjects) updateScrollFromPosition(nextPosition);
@@ -2233,6 +2295,13 @@
           },
           onRelease() {
             stage.classList.remove("is-dragging");
+            // Al soltar, se asienta en la categoría más cercana.
+            const settled = clamp(Math.round(targetPosition - introUnits), 0, lastCategory) + introUnits;
+            if (Math.abs(targetPosition - settled) < .5) {
+              targetPosition = settled;
+              if (!mobileProjects) updateScrollFromPosition(settled);
+              if (!rafId) rafId = requestAnimationFrame(render);
+            }
           }
         })[0];
       };
