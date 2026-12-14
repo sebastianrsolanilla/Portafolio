@@ -80,7 +80,23 @@
         <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
       </button>
       <nav id="main-navigation" aria-label="Main navigation">
-        <a href="#work">WORK</a>
+        <!-- nav-projects:start -->
+        <div class="nav-item nav-item--projects">
+          <a href="#work" class="nav-item__link">WORK</a>
+          <ul class="nav-submenu" aria-label="Projects">
+            <li><a href="/work/be-your-packer/">Be Your Packer</a></li>
+            <li><a href="/work/donuts/">Donuts</a></li>
+            <li><a href="/work/luxenter/">Luxenter</a></li>
+            <li><a href="/work/suss/">SÜSS</a></li>
+            <li><a href="/work/ciento-dieciocho/">Ciento Dieciocho</a></li>
+            <li><a href="/work/keo/">KEO</a></li>
+            <li><a href="/work/mi-espacio-cero/">Mi Espacio Cero</a></li>
+            <li><a href="/work/bathroom-3d/">Bathroom 3D</a></li>
+            <li><a href="/work/bedroom-3d/">Bedroom 3D</a></li>
+            <li><a href="/work/kitchen-3d/">Kitchen 3D</a></li>
+          </ul>
+        </div>
+        <!-- nav-projects:end -->
         <a href="#about">ABOUT ME</a>
         <a href="#experience">EXPERIENCE</a>
         <a href="#contact">GET IN TOUCH</a>
@@ -288,6 +304,7 @@
   </script>
   <script src="css/js/fluid-background.js?v=8" defer></script>
   <script type="module" src="/js/image-manifest.js"></script>
+    <script type="module" src="/js/nav-projects.js"></script>
   <script type="module">
     import { gsap } from "gsap";
     import { ScrollTrigger } from "gsap/ScrollTrigger";
