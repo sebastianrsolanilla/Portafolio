@@ -4219,10 +4219,25 @@ summary:focus-visible,
   .work-grid--1 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
+/* Móvil: cada categoría es una fila que se desliza en horizontal (con un
+   trozo de la siguiente tarjeta visible), así la sección no ocupa 6 pantallas. */
 @media (max-width: 640px) {
   .work-grid,
   .work-grid--1,
-  .work-grid--2 { grid-template-columns: minmax(0, 1fr); }
+  .work-grid--2 {
+    display: flex;
+    gap: 14px;
+    margin: 0 calc(clamp(20px, 5.5vw, 96px) * -1);
+    padding: 0 clamp(20px, 5.5vw, 96px) 8px;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: clamp(20px, 5.5vw, 96px);
+    scrollbar-width: none;
+  }
+  .work-grid::-webkit-scrollbar { display: none; }
+  .work-card { flex: 0 0 82%; scroll-snap-align: start; }
+  .work-grid--1 .work-card { flex-basis: 100%; }
   .work-category__head { grid-template-columns: 1fr; }
   .work-category__count { grid-column: 1; grid-row: auto; }
   .work-grid__filters { gap: 0 18px; }
