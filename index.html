@@ -2126,14 +2126,16 @@
             opacity: 1
           };
           const deck = {
-            x: stageWidth / 2 - deckWidth * (mobile ? .35 : .55) + (cardSeed(index, 4) - .5) * 16,
+            // En móvil la pila queda fuera de pantalla a la derecha: las tarjetas
+            // entran deslizándose, como al pasar con el dedo.
+            x: mobile ? stageWidth * .9 : stageWidth / 2 - deckWidth * .55 + (cardSeed(index, 4) - .5) * 16,
             y: areaBottom - anchorY - deckWidth * mediaRatio * (mobile ? .2 : .85) + (cardSeed(index, 5) - .5) * 14,
             scale: deckWidth / baseWidth,
             rotation: 4 + (cardSeed(index, 6) - .5) * 16,
-            opacity: .96
+            opacity: mobile ? 0 : .96
           };
           const discard = {
-            x: grid.x - stageWidth * .62,
+            x: grid.x - stageWidth * (mobile ? .9 : .62),
             y: grid.y - stageHeight * .06,
             scale: grid.scale * .9,
             rotation: -7,
